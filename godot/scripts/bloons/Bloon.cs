@@ -93,6 +93,7 @@ public class Bloon : Entity
 
 	public double Radius;
 	public int CollisionCellIndex = -1;
+	public bool SpansNeighbors;
 	public double TargetAddon;
 
 	// effects: iced, glued, stunned
