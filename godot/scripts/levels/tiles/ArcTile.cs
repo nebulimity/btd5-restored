@@ -26,8 +26,8 @@ public class ArcTile : Tile
 		Vec2 endOffset;
 		double radius;
 
-		startOffset = Vec2.Subtract(BaseStart, BaseCenter);
-		endOffset = Vec2.Subtract(BaseEnd, BaseCenter);
+		startOffset = Vec2.Subtract(BaseStart, BaseCenter, new Vec2());
+		endOffset = Vec2.Subtract(BaseEnd, BaseCenter, new Vec2());
 		radius = startOffset.Magnitude;
 		double angle = Math.Acos(startOffset.Dot(endOffset) / (startOffset.Magnitude * endOffset.Magnitude));
 

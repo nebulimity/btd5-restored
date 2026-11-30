@@ -11,20 +11,26 @@ public class Vec2
 		Y = y;
 	}
 
-	public static Vec2 Add(Vec2 a, Vec2 b)
+	public static Vec2 Add(Vec2 a, Vec2 b, Vec2 result)
 	{
-		return new Vec2(a.X + b.X, a.Y + b.Y);
+		result.X = a.X + b.X;
+		result.Y = a.Y + b.Y;
+		return result;
 	}
 
-	public static Vec2 Subtract(Vec2 a, Vec2 b)
+	public static Vec2 Subtract(Vec2 a, Vec2 b, Vec2 result)
 	{
-		return new Vec2(a.X - b.X, a.Y - b.Y);
+		result.X = a.X - b.X;
+		result.Y = a.Y - b.Y;
+		return result;
 	}
 
-	public static Vec2 Project(Vec2 v, Vec2 onto)
+	public static Vec2 Project(Vec2 v, Vec2 onto, Vec2 result)
 	{
-		double scale = v.Dot(onto) / onto.Dot(onto);
-		return new Vec2(onto.X * scale, onto.Y * scale);
+		result.X = onto.X;
+		result.Y = onto.Y;
+		result.ScaleBy(v.Dot(onto) / onto.Dot(onto));
+		return result;
 	}
 
 	public void FromPolar(double angle, double length)
