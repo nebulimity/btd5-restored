@@ -13,13 +13,6 @@ public enum GameMode
 
 public class Level : Scene
 {
-	public TerrainSet TerrainSet;
-	public Tile StartTile;
-	public List<Tile> CurrentTileSet;
-	public List<List<Tile>> TileSets;
-
-	public WaveSet WaveSet;
-
 	public int WaveIndex;
 	public int Health;
 	public double Cash;
@@ -32,19 +25,27 @@ public class Level : Scene
 	private static readonly double[] BloonSpeedModsByMode = [0, 0.05, 0.125, 0, 0, 0];
 	private static readonly int[] RoundsByMode = [50, 65, 85, 300, 300, 300];
 
+	public TerrainSet TerrainSet;
+	public Tile StartTile;
+	public List<Tile> CurrentTileSet;
+	public List<List<Tile>> TileSets;
+
+	public WaveSet WaveSet;
+	public CollisionGrid CollisionGrid = new CollisionGrid();
+
 	public List<Tower> AllTowers = new List<Tower>();
 	public List<Bloon> AllBloons = new List<Bloon>();
 	public event Action<Bloon> BloonAdded;
 	public event Action<Bloon> BloonRemoved;
 
-	public uint NextTowerId; // AS3: Coopinator.§;!$§
-
 	public int UpdateMultiplier = 1;
-	public double RoundTime = 0;
 
+	public double RoundTime = 0;
 	public bool WaveHasCamo;
 
 	public double CashMultiplier;
+
+	public uint NextTowerId; // AS3: Coopinator.§;!$§
 
 	private GameTimer _endWaveTimer;
 	public bool BetweenRounds = true;
@@ -102,6 +103,11 @@ public class Level : Scene
 		Spawner.ApplyRegenToo = null;
 		Spawner.BloonLevelOffsets = null;
 
+		if (def.Music != null)
+		{
+			BGM.Instance.PlayTrack(def.Music);
+		}
+
 		_modeCostMultiplier = ModeCostMultipliers[(int)mode];
 
 		Cash = InitialCashByMode[(int)mode];
@@ -110,6 +116,8 @@ public class Level : Scene
 		Bloon.DifficultySpeedModifier = BloonSpeedModsByMode[(int)mode];
 
 		TerrainSet = terrainSet;
+
+		CollisionGrid.Clear();
 
 		CurrentTileSet = TileSets[0];
 		StartTile = CurrentTileSet[0];
@@ -132,7 +140,7 @@ public class Level : Scene
 		{
 			RoundTime += delta;
 
-			// process collision grid
+			CollisionGrid.Process(delta);
 
 			for (int i = 0; i < AllBloons.Count; i++)
 			{
@@ -148,7 +156,7 @@ public class Level : Scene
 		bloon.Scene = this;
 		AllBloons.Add(bloon);
 		BloonAdded?.Invoke(bloon);
-		// CollisionGrid.AddToCell(bloon, bloon.CollisionCellIndex);
+		CollisionGrid.AddToCell(bloon, bloon.CollisionCellIndex);
 		// menu tips/bloon warning popups
 	}
 
@@ -158,7 +166,7 @@ public class Level : Scene
 		if (index != -1)
 		{
 			AllBloons.RemoveAt(index);
-			// CollisionGrid.RemoveFromCell(bloon, bloon.CollisionCellIndex);
+			CollisionGrid.RemoveFromCell(bloon, bloon.CollisionCellIndex);
 			Cull(bloon);
 			bloon.Tile = null;
 			BloonRemoved?.Invoke(bloon);
@@ -203,7 +211,7 @@ public class Level : Scene
 		if (tower.RootId != TowerFactory.RoadSpikes && tower.RootId != TowerFactory.Pineapple)
 		{
 			TerrainSet.AddTower(tower, AllTowers);
-			// CollisionGrid.RegisterTower(tower);
+			CollisionGrid.RegisterTower(tower);
 		}
 
 		TowerAdded?.Invoke(tower);
@@ -219,7 +227,7 @@ public class Level : Scene
 			if (tower.Def != null && tower.RootId != TowerFactory.RoadSpikes && tower.RootId != TowerFactory.Pineapple)
 			{
 				TerrainSet.RemoveTower(tower, AllTowers);
-				// CollisionGrid.DeregisterTower(tower);
+				CollisionGrid.DeregisterTower(tower);
 			}
 
 			TowerRemoved?.Invoke(tower);

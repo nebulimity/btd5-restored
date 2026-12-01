@@ -120,6 +120,7 @@ public class Bloon : Entity
 		OverallProgress = 0;
 		WasWhite = false;
 		_tile = tile;
+		CollisionCellIndex = Main.Instance.Level.CollisionGrid.GetCellIndex(X, Y);
 		TileProgress = tileProgress;
 		ParentIds.Clear();
 
@@ -275,7 +276,13 @@ public class Bloon : Entity
 			}
 		}
 
-		// collision grid stuff
+		int currentCellIndex = Main.Instance.Level.CollisionGrid.GetCellIndex(X, Y);
+		if (CollisionCellIndex != currentCellIndex)
+		{
+			Main.Instance.Level.CollisionGrid.SwitchCells(this, CollisionCellIndex, currentCellIndex);
+			CollisionCellIndex = currentCellIndex;
+		}
+
 		// if (IsRegen)
 
 		//base.Process(delta);
