@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-public class CollisionGrid
+public class CollisionGrid : IProcessable
 {
 	public const double CellSize = 40;
 	public const double GridOrigin = -60;
@@ -16,8 +16,7 @@ public class CollisionGrid
 	public readonly List<Bloon>[][] AdjacencyData;
 
 	private List<Bloon> _sharedTargets = new List<Bloon>();
-	private List<Bloon> _seenBloons = new List<Bloon>();
-	private List<Bloon> _detectedBloons = new List<Bloon>();
+	private readonly List<Bloon> _bloonsInRange = new List<Bloon>();
 
 	private Vec2 _u = new Vec2();
 	private Vec2 _v = new Vec2();
@@ -191,5 +190,115 @@ public class CollisionGrid
 	{
 		RemoveFromCell(bloon, fromIndex);
 		AddToCell(bloon, toIndex);
+	}
+
+	public List<List<Bloon>> GetCellsInRange(double x, double y, double radius, List<List<Bloon>> result)
+	{
+		result.Clear();
+
+		if (radius > 999)
+		{
+			result.AddRange(Cells);
+			return result;
+		}
+
+		int minRow = Math.Max((int)((y - radius - GridOrigin) / CellSize), 0);
+		int maxRow = Math.Min((int)((y + radius - GridOrigin) / CellSize), Rows - 1);
+		int minCol = Math.Max((int)((x - radius - GridOrigin) / CellSize), 0);
+		int maxCol = Math.Min((int)((x + radius - GridOrigin) / CellSize), Columns - 1);
+
+		for (int col = minCol; col <= maxCol; col++)
+		{
+			double cellLeft = col * CellSize + GridOrigin;
+			double cellRight = cellLeft + CellSize;
+
+			for (int row = minRow; row <= maxRow; row++)
+			{
+				double cellTop = row * CellSize + GridOrigin;
+				double cellBottom = cellTop + CellSize;
+
+				if ((x - radius < cellLeft && x + radius > cellRight && y - radius < cellTop && y + radius > cellBottom) || Intersection.CircleIntersectsRect(x, y, radius, cellLeft, cellTop, CellSize, CellSize))
+				{
+					result.Add(Cells[row * Columns + col]);
+				}
+			}
+		}
+
+		return result;
+	}
+
+	public void RegisterTower(Tower tower)
+	{
+		if (tower == null || tower.Def == null)
+		{
+			return;
+		}
+
+		tower.CollisionTestCells = GetCellsInRange(tower.X, tower.Y, tower.Def.RangeOfVisibility, tower.CollisionTestCells);
+	}
+
+	public void DeregisterTower(Tower tower)
+	{
+		tower.CollisionTestCells.Clear();
+	}
+
+	public void Process(double delta)
+	{
+		UpdateVisibility();
+		// ProcessProjectileCollisions(delta);
+	}
+
+	private void UpdateVisibility()
+	{
+		Level level = Main.Instance.Level;
+
+		foreach (var bloon in level.AllBloons)
+		{
+			bloon.IsDetected = false;
+		}
+
+		foreach (var tower in level.AllTowers)
+		{
+			if ((Immunities.NoDetection & tower.TargetMask) != 0)
+			{
+				continue;
+			}
+
+			double detectRadius = tower.Def.RangeOfVisibility;
+
+			if (IsGlobalRangeTower(tower))
+			{
+				if (ScalesDetectRadius(tower))
+				{
+					detectRadius = _globalTowerDetectRadius * (tower.Def.RangeOfVisibility / tower.BaseDef.RangeOfVisibility);
+				}
+				else
+				{
+					detectRadius = _globalTowerDetectRadius;
+				}
+			}
+
+			List<Bloon> bloonsInRange = level.GetBloonsInRange(tower.X, tower.Y, detectRadius, _bloonsInRange);
+
+			foreach (var bloon in bloonsInRange)
+			{
+				bloon.IsDetected = true;
+			}
+		}
+	}
+
+	private static bool ContributesVision(Tower tower)
+	{
+		return tower.RootId != "BananaFarm" && tower.RootId != "BloonberryBush" && tower.RootId != "BloonberryBushPro" && tower.RootId != "PortableLake" && tower.RootId != "PortableLakePro" && tower.RootId != "Pontoon" && tower.RootId != "PontoonPro" && tower.RootId != "BloonsdayDevice" && tower.RootId != "BloonsdayDevicePro" && tower.RootId != "DartlingGun" && tower.RootId != "SniperMonkey" && tower.RootId != "MortarTower" && tower.RootId != "MonkeyAce" && tower.Def.Id != "AircraftCarrier";
+	}
+
+	private static bool IsGlobalRangeTower(Tower tower)
+	{
+		return tower.RootId == "DartlingGun" || tower.RootId == "SniperMonkey" || tower.RootId == "MortarTower" || tower.RootId == "MonkeyAce" || tower.Def.Id == "AircraftCarrier";
+	}
+
+	private static bool ScalesDetectRadius(Tower tower)
+	{
+		return tower.RootId != "DartlingGun" && tower.RootId != "MortarTower" && tower.RootId != "SniperMonkey" && tower.RootId != "Meerkat" && tower.RootId != "MeerkatPro" && tower.Def.Id != "Spectre";
 	}
 }
