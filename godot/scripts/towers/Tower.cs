@@ -1,6 +1,14 @@
 using System;
 using System.Collections.Generic;
 
+public enum TargetPriority
+{
+    First = 0,
+    Last = 1,
+    Strong = 2,
+    Close = 3
+}
+
 public class Tower : Entity
 {
     public TowerDef Def;
@@ -16,6 +24,10 @@ public class Tower : Entity
     public OccupiedSpace OccupiedSpace;
 
     public double SpentOn;
+
+    public Immunities TargetMask;
+
+    public List<List<Bloon>> CollisionTestCells = new List<List<Bloon>>();
 
     public List<Tower> ChildTowers;
 

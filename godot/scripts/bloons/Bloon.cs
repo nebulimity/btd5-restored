@@ -105,6 +105,7 @@ public class Bloon : Entity
 	public List<uint> ParentIds = new List<uint>();
 
 	public int SpawnOrderIndex;
+	public bool IsDetected;
 
 	private Vec2 _lastPosition = new Vec2();
 	public double PrevX;
@@ -278,6 +279,32 @@ public class Bloon : Entity
 		// if (IsRegen)
 
 		//base.Process(delta);
+	}
+
+	public bool IsInTunnel
+	{
+		get
+		{
+			if (Tile == null)
+			{
+				return false;
+			}
+			if (Type >= BloonType.MOAB)
+			{
+				return false;
+			}
+
+			if (Tile.TransitionType == TransitionType.Underpass)
+			{
+				return true;
+			}
+			if (Tile.TransitionType == TransitionType.Teleport)
+			{
+				return true;
+			}
+
+			return false;
+		}
 	}
 
 	public override void Destroy()

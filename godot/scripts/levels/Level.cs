@@ -444,6 +444,29 @@ public class Level : Scene
 		return CalcPrePlaceCostMods(cost, towerId) <= Cash;
 	}
 
+	public List<Bloon> GetBloonsInRange(double x, double y, double radius, List<Bloon> result)
+	{
+		result.Clear();
+		double radiusSquared = radius * radius;
+
+		foreach (var bloon in AllBloons)
+		{
+			if (!bloon.IsInTunnel)
+			{
+				double dx = bloon.X - x;
+				double dy = bloon.Y - y;
+				double distSquared = dx * dx + dy * dy;
+
+				if (distSquared <= radiusSquared)
+				{
+					result.Add(bloon);
+				}
+			}
+		}
+
+		return result;
+	}
+
 	public int GetReserveCount(string param1)
 	{
 		// var InventoryCount _loc2_ = null;
