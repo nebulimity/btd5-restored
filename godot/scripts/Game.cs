@@ -26,11 +26,6 @@ public partial class Game : Node2D
 		Node2D map = mapScene.Instantiate<Node2D>();
 		AddChild(map);
 
-		if (levelDef.Music != null)
-		{
-			BGM.Instance.PlayTrack(levelDef.Music);
-		}
-
 		_bloonLayer.Initialize(Level);
 		_towerLayer.Initialize(Level);
 		_inGameMenu.Initialize(Level);
