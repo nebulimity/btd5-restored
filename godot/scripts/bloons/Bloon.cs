@@ -321,4 +321,14 @@ public class Bloon : Entity
 
 		//base.Destroy();
 	}
+
+	public double GetDistanceToEnd()
+	{
+		return (_tile.PrecalculatedDistanceToEnd == -1 ? _tile.GetDistanceToEnd() : _tile.PrecalculatedDistanceToEnd) - TileProgress;
+	}
+
+	public double GetDistanceToStart()
+	{
+		return (_tile.PrecalculatedDistanceToStart == -1 ? _tile.GetDistanceToStart() : _tile.PrecalculatedDistanceToStart) - _tile.TileLength + TileProgress;
+	}
 }

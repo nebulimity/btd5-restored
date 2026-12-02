@@ -11,6 +11,11 @@ public class Vec2
 		Y = y;
 	}
 
+	public Vec2()
+	{
+
+	}
+
 	public static Vec2 Add(Vec2 a, Vec2 b, Vec2 result)
 	{
 		result.X = a.X + b.X;

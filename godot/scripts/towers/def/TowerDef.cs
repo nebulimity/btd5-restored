@@ -19,6 +19,7 @@ public class TowerDef
 	public bool CanPriorityTarget { get; set; } = true;
 	public bool CanPlaceOnTrack { get; set; }
 	public bool RequiresTarget { get; set; } = true;
+	public bool UsesSharedVision { get; set; }
 
 	public TerrainChange ChangesTerrain { get; set; }
 	public bool IsPlatform { get; set; }
