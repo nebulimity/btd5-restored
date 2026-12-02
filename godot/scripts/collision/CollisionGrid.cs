@@ -15,7 +15,7 @@ public class CollisionGrid : IProcessable
 	public readonly List<Bloon>[] Cells;
 	public readonly List<Bloon>[][] AdjacencyData;
 
-	private List<Bloon> _sharedTargets = new List<Bloon>();
+	private readonly List<Bloon> _sharedTargets = new List<Bloon>();
 	private readonly List<Bloon> _bloonsInRange = new List<Bloon>();
 	private readonly List<List<Bloon>> _cellsInRadius = new List<List<Bloon>>();
 	private readonly List<Bloon> _globalTargets = new List<Bloon>();
