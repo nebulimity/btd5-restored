@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-public enum TargetPriority
+public enum Priority
 {
     First = 0,
     Last = 1,
@@ -26,6 +26,8 @@ public class Tower : Entity
     public double SpentOn;
 
     public Immunities TargetMask;
+    public Priority TargetPriority;
+    public List<Bloon> TargetsByPriority = new List<Bloon>();
 
     public List<List<Bloon>> CollisionTestCells = new List<List<Bloon>>();
 

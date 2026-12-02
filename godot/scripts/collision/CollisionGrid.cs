@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Reflection.Metadata;
 
 public class CollisionGrid : IProcessable
 {
@@ -17,6 +18,8 @@ public class CollisionGrid : IProcessable
 
 	private List<Bloon> _sharedTargets = new List<Bloon>();
 	private readonly List<Bloon> _bloonsInRange = new List<Bloon>();
+	private readonly List<List<Bloon>> _cellsInRadius = new List<List<Bloon>>();
+	private readonly List<Bloon> _globalTargets = new List<Bloon>();
 
 	private Vec2 _u = new Vec2();
 	private Vec2 _v = new Vec2();
@@ -285,6 +288,260 @@ public class CollisionGrid : IProcessable
 				bloon.IsDetected = true;
 			}
 		}
+	}
+
+	public void UpdateTargets(Tower tower)
+	{
+		if (tower.Def != null && tower.Def.UsesSharedVision)
+		{
+			FindSharedTargets(tower);
+		}
+		else
+		{
+			FindTargets(tower);
+		}
+	}
+
+	public void FindTargets(Tower tower)
+	{
+		tower.TargetsByPriority.Clear();
+
+		if (Main.Instance.Level.AllBloons.Count == 0)
+		{
+			return;
+		}
+
+		Vec2 towerPosition = Pool<Vec2>.Get();
+		towerPosition.X = tower.X;
+		towerPosition.Y = tower.Y;
+
+		foreach (var cell in tower.CollisionTestCells)
+		{
+			if (cell.Count > 0)
+			{
+				GetTargets(towerPosition, tower.Def.RangeOfVisibility, tower.TargetMask, tower.TargetsByPriority, cell);
+			}
+		}
+
+		SortTargetsByPriority(tower.TargetPriority, tower.TargetsByPriority, towerPosition);
+		Pool<Vec2>.Release(towerPosition);
+	}
+
+	public void FindSharedTargets(Tower tower)
+	{
+		List<Tower> towers = Main.Instance.Level.AllTowers;
+
+		if (Main.Instance.Level.AllBloons.Count == 0)
+		{
+			return;
+		}
+
+		_sharedTargets.Clear();
+
+		Vec2 position = Pool<Vec2>.Get();
+		List<Bloon> targets = tower.TargetsByPriority;
+		targets.Clear();
+
+		foreach (var visionTower in towers)
+		{
+			position.X = visionTower.X;
+			position.Y = visionTower.Y;
+
+			if (ContributesVision(visionTower))
+			{
+				foreach (var cell in visionTower.CollisionTestCells)
+				{
+					if (cell.Count > 0)
+					{
+						Immunities mask = tower.TargetMask;
+						if ((Immunities.NoDetection & visionTower.TargetMask) == 0 || (Immunities.NoDetection & tower.TargetMask) == 0)
+						{
+							mask &= ~Immunities.NoDetection;
+						}
+
+						GetTargets(position, visionTower.Def.RangeOfVisibility, mask, _sharedTargets, cell);
+					}
+				}
+			}
+			else if (IsGlobalRangeTower(visionTower))
+			{
+				Immunities mask = tower.TargetMask;
+				if ((Immunities.NoDetection & visionTower.TargetMask) == 0 || (Immunities.NoDetection & tower.TargetMask) == 0)
+				{
+					mask &= ~Immunities.NoDetection;
+				}
+
+				List<Bloon> globalTargets = GetTargetsInRadius(position, _globalTowerDetectRadius, mask, visionTower.TargetPriority, _globalTargets);
+				foreach (var bloon in globalTargets)
+				{
+					_sharedTargets.Add(bloon);
+				}
+			}
+		}
+
+		position.X = tower.X;
+		position.Y = tower.Y;
+		SortTargetsByPriority(tower.TargetPriority, _sharedTargets, position);
+
+		foreach (var bloon in _sharedTargets)
+		{
+			targets.Add(bloon);
+		}
+
+		Pool<Vec2>.Release(position);
+	}
+
+	private void GetTargets(Vec2 position, double range, Immunities mask, List<Bloon> targets, List<Bloon> cell)
+	{
+		foreach (var bloon in cell)
+		{
+			if ((mask & bloon.Immunity) == 0)
+			{
+				if (bloon.Type != BloonType.Invalid)
+				{
+					if (!bloon.IsInTunnel)
+					{
+						if (range >= 1200)
+						{
+							targets.Add(bloon);
+						}
+						else
+						{
+							double dx = position.X - bloon.X;
+							double dy = position.Y - bloon.Y;
+							double distSquared = dx * dx + dy * dy;
+
+							double reach = range + bloon.TargetAddon;
+							double reachSquared = reach * reach;
+
+							if (distSquared < reachSquared)
+							{
+								targets.Add(bloon);
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+
+	public List<Bloon> GetTargetsInRadius(Vec2 position, double radius, Immunities mask, Priority priority, List<Bloon> result, List<Bloon> exclude = null)
+	{
+		result.Clear();
+
+		List<List<Bloon>> cells = GetCellsInRange(position.X, position.Y, radius, _cellsInRadius);
+
+		foreach (var cell in cells)
+		{
+			foreach (var bloon in cell)
+			{
+				if (bloon.Type != BloonType.Invalid)
+				{
+					if ((mask & bloon.Immunity) == 0)
+					{
+						if (!bloon.IsInTunnel)
+						{
+							if (exclude == null || !exclude.Contains(bloon))
+							{
+								result.Add(bloon);
+							}
+						}
+					}
+				}
+			}
+		}
+
+		_v.X = position.X;
+		_v.Y = position.Y;
+
+		SortTargetsByPriority(priority, result, _v);
+
+		return result;
+	}
+
+	private void SortTargetsByPriority(Priority priority, List<Bloon> targets, Vec2 position)
+	{
+		switch (priority)
+		{
+			case Priority.First:
+				FlashSort.Sort(targets, SortFirstToLast);
+				break;
+			case Priority.Last:
+				FlashSort.Sort(targets, SortLastToFirst);
+				break;
+			case Priority.Close:
+				_testPosition.X = position.X;
+				_testPosition.Y = position.Y;
+				FlashSort.Sort(targets, SortByCloseness);
+				break;
+			case Priority.Strong:
+				FlashSort.Sort(targets, SortByStrength);
+				break;
+		}
+	}
+
+	public int SortFirstToLast(Bloon a, Bloon b)
+	{
+		if (a.GetDistanceToEnd() < b.GetDistanceToEnd())
+		{
+			return 1;
+		}
+
+		return -1;
+	}
+
+	public int SortLastToFirst(Bloon a, Bloon b)
+	{
+		if (a.GetDistanceToStart() < b.GetDistanceToStart())
+		{
+			return 1;
+		}
+
+		return -1;
+	}
+
+	public int SortByCloseness(Bloon a, Bloon b)
+	{
+		double dx = _testPosition.X - a.X;
+		double dy = _testPosition.Y - a.Y;
+		double distSquaredA = dx * dx + dy * dy;
+
+		dx = _testPosition.X - b.X;
+		dy = _testPosition.Y - b.Y;
+		double distSquaredB = dx * dx + dy * dy;
+
+		if (distSquaredA > distSquaredB)
+		{
+			return -1;
+		}
+
+		return 1;
+	}
+
+	public int SortByStrength(Bloon a, Bloon b)
+	{
+		if (a.Type > b.Type)
+		{
+			return 1;
+		}
+		if (b.Type > a.Type)
+		{
+			return -1;
+		}
+		if (a.Health > b.Health)
+		{
+			return 1;
+		}
+		if (b.Health > a.Health)
+		{
+			return -1;
+		}
+		if (a.OverallProgress > b.OverallProgress)
+		{
+			return 1;
+		}
+
+		return -1;
 	}
 
 	private static bool ContributesVision(Tower tower)
