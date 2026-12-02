@@ -414,7 +414,7 @@ public class CollisionGrid : IProcessable
 							double reach = range + bloon.TargetAddon;
 							double reachSquared = reach * reach;
 
-							if (distSquared < reachSquared)
+							if (distSquared <= reachSquared)
 							{
 								targets.Add(bloon);
 							}
