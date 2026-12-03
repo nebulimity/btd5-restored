@@ -24,6 +24,7 @@ public class Tower : Entity
     public OccupiedSpace OccupiedSpace;
 
     public double SpentOn;
+    public int PopCount;
 
     public Immunities TargetMask;
     public Priority TargetPriority;
@@ -71,5 +72,10 @@ public class Tower : Entity
         ChildTowers.RemoveAt(index);
         // TODO: RemovePlatformEffects(tower); and the rest of AS3's ifRemovedChildTower after the splice
         return true;
+    }
+
+    public void AddPops(int popCount) // AS3: §]!&§
+    {
+        PopCount += popCount;
     }
 }
