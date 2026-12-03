@@ -5,9 +5,9 @@
 		"reloadTime": 2.2,
 		"projectile": {
 			"display": "dart",
-			"pierce": 1.0,
+			"pierce": 1,
 			"damageEffect": {
-				"damage": 2.0,
+				"damage": 2,
 				"cantBreak": [
 					"Lead"
 				]
@@ -20,12 +20,12 @@
 		"reloadTime": 0.5,
 		"projectile": {
 			"display": "dart",
-			"pierce": 1.0,
+			"pierce": 1,
 			"effectMask": [
 				"None"
 			],
 			"damageEffect": {
-				"damage": 2.0
+				"damage": 2
 			}
 		}
 	},
@@ -35,9 +35,9 @@
 		"reloadTime": 2.2,
 		"projectile": {
 			"display": "dart",
-			"pierce": 1.0,
+			"pierce": 1,
 			"damageEffect": {
-				"damage": 18.0
+				"damage": 18
 			}
 		}
 	},
@@ -47,12 +47,12 @@
 		"reloadTime": 2.2,
 		"projectile": {
 			"display": "dart",
-			"pierce": 1.0,
+			"pierce": 1,
 			"damageEffect": {
-				"damage": 18.0
+				"damage": 18
 			},
 			"stunEffect": {
-				"lifespan": 3.0,
+				"lifespan": 3,
 				"inherit": false,
 				"cantEffect": [
 					"Red",
@@ -73,52 +73,52 @@
 	"tackWeapon": {
 		"$type": "Circular",
 		"id": "tackWeapon",
-		"range": 70.0,
-		"power": 350.0,
+		"range": 70,
+		"power": 350,
 		"reloadTime": 1.66,
 		"projectile": {
 			"display": "tack",
-			"pierce": 1.0,
+			"pierce": 1,
 			"damageEffect": {
-				"damage": 1.0,
+				"damage": 1,
 				"cantBreak": [
 					"Lead"
 				],
 				"canBreakIce": false
 			}
 		},
-		"count": 8.0
+		"count": 8
 	},
 	"tackSprayerWeapon": {
 		"$type": "Circular",
 		"id": "tackSprayerWeapon",
-		"range": 70.0,
-		"power": 350.0,
+		"range": 70,
+		"power": 350,
 		"reloadTime": 0.66,
 		"projectile": {
 			"display": "tack",
-			"pierce": 1.0,
+			"pierce": 1,
 			"damageEffect": {
-				"damage": 1.0,
+				"damage": 1,
 				"cantBreak": [
 					"Lead"
 				],
 				"canBreakIce": false
 			}
 		},
-		"count": 16.0
+		"count": 16
 	},
 	"ringOfFireWeapon": {
 		"$type": "Surround",
 		"id": "ringOfFireWeapon",
-		"range": 80.0,
+		"range": 80,
 		"reloadTime": 0.33,
 		"projectile": {
 			"display": "ring_of_fire",
-			"pierce": 60.0,
-			"radius": 80.0,
+			"pierce": 60,
+			"radius": 80,
 			"damageEffect": {
-				"damage": 1.0,
+				"damage": 1,
 				"canBreakIce": true
 			}
 		},
@@ -127,21 +127,21 @@
 	"bladeShooterWeapon": {
 		"$type": "Circular",
 		"id": "bladeShooterWeapon",
-		"range": 88.0,
-		"power": 490.0,
+		"range": 88,
+		"power": 490,
 		"reloadTime": 1.51,
 		"projectile": {
 			"display": "blade_maelstrom",
-			"pierce": 2.0,
-			"radius": 5.0,
+			"pierce": 2,
+			"radius": 5,
 			"damageEffect": {
-				"damage": 1.0,
+				"damage": 1,
 				"cantBreak": [
 					"Lead"
 				],
 				"canBreakIce": false
 			}
 		},
-		"count": 8.0
+		"count": 8
 	}
 }
