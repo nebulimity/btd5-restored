@@ -60,7 +60,7 @@ public class Spawner
 	{
 		while (CurrentIndex < SpawnTimes.Length && time > SpawnTimes[CurrentIndex])
 		{
-			Spawn(time - SpawnTimes[CurrentIndex], SpawnOrderOffset + Bloon.SpawnOrderStrideByType[(int)Type] * CurrentIndex);
+			Spawn(time - SpawnTimes[CurrentIndex], SpawnOrderOffset + Bloon.LeafCountByType[(int)Type] * CurrentIndex);
 			++CurrentIndex;
 		}
 	}

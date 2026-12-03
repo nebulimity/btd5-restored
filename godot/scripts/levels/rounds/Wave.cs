@@ -66,7 +66,7 @@ public class Wave
 		{
 			Spawner spawner = _activeSpawners[i];
 			spawner.SpawnOrderOffset = offset;
-			offset += Bloon.SpawnOrderStrideByType[(int)spawner.Type] * spawner.SpawnTimes.Length;
+			offset += Bloon.LeafCountByType[(int)spawner.Type] * spawner.SpawnTimes.Length;
 		}
 	}
 

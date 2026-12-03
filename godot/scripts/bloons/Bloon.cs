@@ -40,6 +40,8 @@ public class Bloon : Entity
 {
 	public const int BloonCount = 14;
 
+	public static int BurstsThisProcess;
+
 	public static readonly BloonType[] AllBloonTypes = [BloonType.Red, BloonType.Blue, BloonType.Green, BloonType.Yellow, BloonType.Pink, BloonType.Black, BloonType.White, BloonType.Lead, BloonType.Zebra, BloonType.Rainbow, BloonType.Ceramic, BloonType.MOAB, BloonType.BFB, BloonType.Boss];
 
 	public static bool WeakMoabs;
@@ -61,9 +63,13 @@ public class Bloon : Entity
 	public const int MoabLayer = 1200;
 
 	public static uint Counter = 0;
+	public static double CashMultiplier = 1; // AS3: §&q§
 
-	public static readonly int[] SpawnOrderStrideByType = [1, 1, 1, 1, 1, 2, 2, 4, 4, 8, 16, 64, 256, 1024];
+	public static readonly int[] LeafCountByType = [1, 1, 1, 1, 1, 2, 2, 4, 4, 8, 16, 64, 256, 1024]; // AS3: §8!,§
+	public static int NextNegativeSpawnIndex; // AS3: §60§
+
 	public bool Sabotaged;
+	public static bool Sabotage;
 	public double SpawnTime;
 
 	private Tile _tile;
@@ -97,6 +103,9 @@ public class Bloon : Entity
 	public double TargetAddon;
 
 	// effects: iced, glued, stunned
+	public bool Iced;
+
+	private bool[] _cashAwarded = new bool[BloonCount];
 
 	public bool WasWhite;
 
@@ -105,7 +114,10 @@ public class Bloon : Entity
 	public List<uint> ParentIds = new List<uint>();
 
 	public int SpawnOrderIndex;
-	public bool IsDetected;
+	private bool HasRegrown; // AS3; §0!5§
+	public bool GivesNoCash; // AS3: § O§
+	public bool IsDetected; // AS3: §%!D§
+	public int SpawnIndex; // AS3: §2>§
 
 	private Vec2 _lastPosition = new Vec2();
 	public double PrevX;
@@ -116,8 +128,11 @@ public class Bloon : Entity
 	{
 		Id = Counter++;
 		LifetimeId = Id;
+		GivesNoCash = false;
 		SpawnTime = spawnTime;
 		OverallProgress = 0;
+		Sabotaged = Sabotage;
+		HasRegrown = false;
 		WasWhite = false;
 		_tile = tile;
 		CollisionCellIndex = Main.Instance.Level.CollisionGrid.GetCellIndex(X, Y);
@@ -126,6 +141,7 @@ public class Bloon : Entity
 
 		IsCamo = camo && type < BloonType.MOAB;
 		IsRegen = regen && type < BloonType.MOAB;
+		ResetStatusEffects();
 		RegenCeiling = type;
 		SetType(type);
 
@@ -137,6 +153,10 @@ public class Bloon : Entity
 		PrevX = X;
 		PrevY = Y;
 		PrevRot = Rotation;
+
+		Array.Clear(_cashAwarded);
+
+		IsDetected = false;
 	}
 
 	public void SetType(BloonType newType)
@@ -207,6 +227,16 @@ public class Bloon : Entity
 		// {
 		// 	Immunity |= Immunities.Glue;
 		// }
+	}
+
+	public void ResetStatusEffects()
+	{
+		ResetIce();
+	}
+
+	public void ResetIce()
+	{
+		Iced = false;
 	}
 
 	public void CompletePath()
@@ -288,6 +318,369 @@ public class Bloon : Entity
 		//base.Process(delta);
 	}
 
+	public bool HitPreviously(Projectile proj)
+	{
+		if (proj.Def.CanMultiEffect)
+		{
+			return false;
+		}
+		if (proj.HitBloons.Contains(Id))
+		{
+			return true;
+		}
+
+		foreach (var parentId in ParentIds)
+		{
+			if (proj.HitBloons.Contains(parentId))
+			{
+				return true;
+			}
+		}
+
+		return false;
+	}
+
+	public void HandleCollision(Projectile proj)
+	{
+		Tower owner = proj.Owner;
+		DamageEffectDef damageEffect = proj.Def.DamageEffect;
+
+		double cashScale = proj.Def.PopCashScale;
+
+		StunEffectDef stunEffect = proj.Def.StunEffect;
+		IceEffectDef iceEffect = null;
+		GlueEffectDef glueEffect = null;
+		BurnEffectDef burnEffect = null;
+		WindEffectDef windEffect = null;
+
+		bool canDamageType = false;
+		bool iceAllowsDamage = false;
+		// bool canBurn = false;
+
+		if (Type < BloonType.MOAB)
+		{
+			iceEffect = proj.Def.IceEffect;
+			glueEffect = proj.Def.GlueEffect;
+			burnEffect = proj.Def.BurnEffect;
+			windEffect = proj.Def.WindEffect;
+		}
+
+		if (damageEffect != null)
+		{
+			canDamageType = damageEffect.CantBreak == null || damageEffect.CantBreak.IndexOf(Type) == -1;
+			iceAllowsDamage = Iced == false || damageEffect.CanBreakIce;
+
+			if (canDamageType && iceAllowsDamage)
+			{
+				proj.HitBloons.Add(Id);
+			}
+			else if (Iced)
+			{
+				// FrozenHitSound.Play();
+				proj.Pierce = 0;
+			}
+			else if (Type == BloonType.Lead)
+			{
+				// LeadHitSound.Play();
+				proj.Pierce = 0;
+			}
+		}
+		else
+		{
+			proj.HitBloons.Add(Id);
+		}
+
+		if (proj.Def.RemoveCamo)
+		{
+			IsCamo = false;
+			CalculateImmunity();
+		}
+		if (proj.Def.RemoveRegen && IsRegen)
+		{
+			IsRegen = false;
+		}
+
+		// if (iceEffect != null)
+		// if (glueEffect != null)
+		// if (burnEffect != null)
+		// if (windEffect != null)
+
+		if (damageEffect != null)
+		{
+			if (canDamageType && iceAllowsDamage)
+			{
+				double damage = damageEffect.Damage;
+
+				if (Type >= BloonType.MOAB)
+				{
+					damage *= damageEffect.BlimpScale;
+				}
+				if (Type == BloonType.Ceramic)
+				{
+					damage *= damageEffect.CeramicScale;
+				}
+
+				if (damageEffect.Kill && Type < BloonType.MOAB)
+				{
+					Kill(cashScale, owner, damageEffect.ShowPop);
+				}
+				else if (damageEffect.PeelLayer && Type < BloonType.MOAB)
+				{
+					Degrade(1, cashScale, owner, damageEffect.ShowPop);
+				}
+				else
+				{
+					Damage((int)damage, cashScale, owner, damageEffect.ShowPop);
+				}
+			}
+		}
+
+		// if (stunEffect != null)
+		// if (iceEffect != null)
+	}
+
+	public void Damage(int amount, double cashScale, Tower tower, bool showPop = true)
+	{
+		int layersPopped = 0;
+		int health = Health;
+
+		while (amount > 0 && (int)Type - layersPopped >= (int)BloonType.Ceramic)
+		{
+			health--;
+			amount--;
+
+			if (health == 0)
+			{
+				layersPopped++;
+				health = MaxHealthByType[(int)Type - layersPopped];
+
+				if (Type >= BloonType.MOAB && WeakMoabs)
+				{
+					health /= 2;
+				}
+			}
+		}
+
+		layersPopped += amount;
+		if (layersPopped != 0)
+		{
+			Degrade(layersPopped, cashScale, tower, showPop);
+		}
+		else
+		{
+			if (Type == BloonType.Ceramic)
+			{
+				// CeramicHitSound.Play();
+			}
+			else if (Type >= BloonType.MOAB)
+			{
+				// MoabHitSounds[Math.Floor(MoabHitSounds.Count * Math.Random())].Play(25);
+			}
+
+			Health = health;
+		}
+	}
+
+	public void Kill(double cashScale, Tower tower, bool showPop = true)
+	{
+		Degrade((int)Type + 1, cashScale, tower, showPop);
+	}
+
+	public void Degrade(int layers, double cashScale, Tower tower, bool showPop = true)
+	{
+		if (Type == BloonType.Invalid)
+		{
+			return;
+		}
+		if (Type == BloonType.Boss && Main.Instance.Level.Mode != GameMode.Sandbox)
+		{
+			// Bro what
+		}
+
+		layers = layers > (int)Type + 1 ? (int)Type + 1 : layers;
+
+		if (showPop && BurstsThisProcess < 15)
+		{
+			// PopSounds[(int)Math.Random() * 4].Play();
+			// bursts
+		}
+
+		if (Type == BloonType.Boss)
+		{
+			// ZomgDestroySound.Play();
+		}
+		else if (Type == BloonType.BFB)
+		{
+			// BFBDestroySound.PLay();
+		}
+		else if (Type == BloonType.MOAB)
+		{
+			// MoabDestroySound.Play();
+		}
+
+		int bloonCount = 1;
+		bool wasZebra = false;
+
+		BloonType newType = Type;
+
+		double cash = 0;
+		double xp = 0;
+
+		int waveIndex = Main.Instance.Level.WaveIndex;
+		int popCount = 0;
+		int popEventCount = 1;
+
+		while (layers > 0)
+		{
+			if (_cashAwarded[(int)newType] == false && !GivesNoCash)
+			{
+				_cashAwarded[(int)newType] = true;
+
+				if (waveIndex >= 85 && newType == BloonType.Ceramic)
+				{
+					cash += cashScale * bloonCount * CashMultiplier * 95;
+					xp += bloonCount * 95;
+				}
+				else
+				{
+					cash += cashScale * bloonCount * CashMultiplier;
+					xp += bloonCount;
+				}
+			}
+
+			popCount += bloonCount;
+			BloonType poppedType = newType;
+
+			if (poppedType == BloonType.Red)
+			{
+				Destroy();
+				PostDegrade(tower, cash, popCount, xp);
+				// eventDispatcher.dispatchEvent(new BloonEvent(BloonEvent.FINAL_POP,this,1,param3));
+				return;
+			}
+
+			if (waveIndex < 85)
+			{
+				bloonCount *= ChildCountByType[(int)newType];
+			}
+			else if (newType >= BloonType.MOAB)
+			{
+				bloonCount *= ChildCountByType[(int)newType];
+			}
+
+			wasZebra = newType == BloonType.Zebra;
+
+			if (newType == BloonType.White || newType == BloonType.Lead || newType == BloonType.Zebra)
+			{
+				newType -= 2;
+			}
+			else
+			{
+				newType--;
+			}
+
+			layers--;
+
+			// if (!GlueSoak)
+			// if (Iced)
+			// if (!StunInherited && Stunned)
+
+			for (int i = 0; i < popEventCount; i++)
+			{
+				// eventDispatcher.dispatchEvent(new BloonEvent(BloonEvent.POP,this,_loc15_,param3));
+			}
+
+			popEventCount *= ChildCountByType[(int)poppedType];
+		}
+
+		SetType(newType);
+
+		if (--bloonCount > 0)
+		{
+			CreateChildren(bloonCount, wasZebra);
+		}
+
+		PostDegrade(tower, cash, popCount, xp);
+		ParentIds.Add(Id);
+		Id = Counter++;
+	}
+
+	public double GetPopValue()
+	{
+		return RBEByType[(int)Type] * CashMultiplier;
+	}
+
+	public void PostDegrade(Tower tower, double cash, int popCount, double xp)
+	{
+		if (cash > 0)
+		{
+			Main.Instance.Level.AddCash(cash);
+		}
+		if (tower != null)
+		{
+			tower.AddPops(popCount);
+		}
+		if (xp > 0 && Main.Instance.Level.Mode != GameMode.Sandbox)
+		{
+			// Main.instance.profile.xp += Profile.scaleXP((Main.instance.level.waveIndex.value >= 70 ? 0.3 : 1) * param4);
+		}
+	}
+
+	public void CreateChildren(int count, bool splitZebra)
+	{
+		for (int i = 0; i < count; i++)
+		{
+			double progressOffset = (i + 1) * Math.Min(60.0 / count, 20);
+
+			Bloon child = Pool<Bloon>.Get();
+			child.SpawnIndex = SpawnIndex + LeafCountByType[(int)Type] * i;
+
+			if (HasRegrown || child.SpawnIndex < 0)
+			{
+				child.SpawnIndex = NextNegativeSpawnIndex = NextNegativeSpawnIndex - 10;
+			}
+
+			if (splitZebra)
+			{
+				child.Initialize(Type - (1 - i % 2), Tile, TileProgress - progressOffset, IsRegen, IsCamo, SpawnTime);
+			}
+			else
+			{
+				child.Initialize(Type, Tile, TileProgress - progressOffset, IsRegen, IsCamo, SpawnTime);
+			}
+
+			if (HasRegrown || GivesNoCash)
+			{
+				child.GivesNoCash = true;
+			}
+
+			Main.Instance.Level.AddBloon(child);
+			child.ParentIds.Add(Id);
+
+			foreach (var id in ParentIds)
+			{
+				child.ParentIds.Add(id);
+			}
+
+			child.Iced = Iced;
+			child.OverallProgress = OverallProgress - progressOffset;
+
+			child.RegenCeiling = RegenCeiling;
+			child._regenInterval = _regenInterval;
+			child._regenCountdown = _regenInterval;
+			child.WasWhite = WasWhite;
+			child.Rotation = Rotation;
+
+			child.CalculateImmunity();
+		}
+	}
+
+	public override void Destroy()
+	{
+		Type = BloonType.Invalid;
+		Main.Instance.Level.RemoveBloon(this);
+	}
+
 	public bool IsInTunnel
 	{
 		get
@@ -312,14 +705,6 @@ public class Bloon : Entity
 
 			return false;
 		}
-	}
-
-	public override void Destroy()
-	{
-		Type = BloonType.Invalid;
-		Main.Instance.Level.RemoveBloon(this);
-
-		//base.Destroy();
 	}
 
 	public double GetDistanceToEnd()
