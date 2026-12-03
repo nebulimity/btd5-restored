@@ -9,6 +9,7 @@ public partial class Main : Node
 	public RoundsDef DefaultRounds;
 	public TowerFactory TowerFactory;
 	public TowerMenuSet TowerMenu;
+	public FrameFactory FrameFactory;
 
 	public Dictionary<string, Footprint> Footprints;
 
@@ -24,6 +25,7 @@ public partial class Main : Node
 		TowerMenu = TowerMenuSet.Load(TowerFactory);
 
 		Footprints = TerrainLoader.LoadFootprints();
+		FrameFactory = FrameFactory.Load();
 	}
 
 	public override void _Input(InputEvent @event)
