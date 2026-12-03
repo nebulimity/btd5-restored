@@ -13,8 +13,8 @@ The GDScript version had performance issues. So much so, that it actually ran wo
 
 ## Building
 
-- Godot 4.5+, **.NET edition**
-- .NET SDK 9.0+
+- Godot 4.7+, **.NET edition**
+- .NET SDK 11.0+
 
 Open `godot/project.godot` in Godot .NET and press Build.
 
