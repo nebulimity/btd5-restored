@@ -12,6 +12,9 @@ public partial class Main : Node
 
 	public Dictionary<string, Footprint> Footprints;
 
+	public int BufferWidth = 800;
+	public int BufferHeight = 600;
+
 	public override void _Ready()
 	{
 		Instance = this;

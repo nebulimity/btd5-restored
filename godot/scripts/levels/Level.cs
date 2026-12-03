@@ -35,6 +35,7 @@ public class Level : Scene
 
 	public List<Tower> AllTowers = new List<Tower>();
 	public List<Bloon> AllBloons = new List<Bloon>();
+	public List<Projectile> AllProjectiles = new List<Projectile>();
 	public event Action<Bloon> BloonAdded;
 	public event Action<Bloon> BloonRemoved;
 
@@ -239,6 +240,22 @@ public class Level : Scene
 		RemoveTower(tower);
 		tower.Destroy();
 		// InGameMenu.SellSound.Play();
+	}
+
+	public void AddProjectile(Projectile proj)
+	{
+		AddEntity(proj);
+		AllProjectiles.Add(proj);
+	}
+
+	public void RemoveProjectile(Projectile proj)
+	{
+		int index = AllProjectiles.IndexOf(proj);
+		if (index != -1)
+		{
+			AllProjectiles.RemoveAt(index);
+			Cull(proj);
+		}
 	}
 
 	public bool IsPlaceable(OccupiedSpace space, bool isBoat = false, bool canPlaceOnTrack = false, bool isAmphibious = false)
