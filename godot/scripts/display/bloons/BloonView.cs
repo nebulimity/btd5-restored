@@ -22,6 +22,18 @@ public partial class BloonView : Sprite2D
 		Visible = true;
 	}
 
+	private void UpdateZIndex(int layer)
+	{
+		if (_lastType >= BloonType.MOAB)
+		{
+			ZIndex = Bloon.MoabLayer;
+		}
+		else
+		{
+			ZIndex = ZIndices.BloonOnLayer(layer);
+		}
+	}
+
 	public void Sync(double alpha)
 	{
 		double x = _bloon.PrevX + (_bloon.X - _bloon.PrevX) * alpha;
@@ -34,19 +46,13 @@ public partial class BloonView : Sprite2D
 		{
 			Texture = GD.Load<Texture2D>($"res://assets/bloons/normal/{(int)_bloon.Type + 1}.svg"); // TODO
 			_lastType = _bloon.Type;
+
+			UpdateZIndex(layer);
 		}
 		if (_lastLayer != layer)
 		{
 			_lastLayer = layer;
-
-			if (_lastType >= BloonType.MOAB)
-			{
-				ZIndex = Bloon.MoabLayer;
-			}
-			else
-			{
-				ZIndex = ZIndices.BloonOnLayer(layer);
-			}
+			UpdateZIndex(layer);
 		}
 		if (_bloon.Type >= BloonType.MOAB)
 		{
