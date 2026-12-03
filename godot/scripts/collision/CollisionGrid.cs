@@ -19,6 +19,7 @@ public class CollisionGrid : IProcessable
 	private readonly List<Bloon> _bloonsInRange = new List<Bloon>();
 	private readonly List<List<Bloon>> _cellsInRadius = new List<List<Bloon>>();
 	private readonly List<Bloon> _globalTargets = new List<Bloon>();
+	private readonly List<List<Bloon>> _projectileCells = new List<List<Bloon>>();
 
 	private Vec2 _u = new Vec2();
 	private Vec2 _v = new Vec2();
@@ -247,7 +248,7 @@ public class CollisionGrid : IProcessable
 	public void Process(double delta)
 	{
 		UpdateVisibility();
-		// ProcessProjectileCollisions(delta);
+		ProcessProjectileCollisions(delta);
 	}
 
 	private void UpdateVisibility()
@@ -424,6 +425,144 @@ public class CollisionGrid : IProcessable
 		}
 	}
 
+	private void ProcessProjectileCollisions(double delta)
+	{
+		IReadOnlyList<List<Bloon>> cells;
+		List<Projectile> projectiles = Main.Instance.Level.AllProjectiles;
+
+		for (int p = 0; p < projectiles.Count; p++)
+		{
+			Projectile proj = projectiles[p];
+
+			if (!(proj.Def == null || proj.Pierce <= 0 || proj.EffectMask == Immunities.All))
+			{
+				double radius = proj.Def.Radius;
+				double speed = proj.Velocity.Magnitude;
+
+				if (proj.IsStationary)
+				{
+					if (proj.CachedCells == null)
+					{
+						proj.CachedCells = GetCellsInRange(proj.X, proj.Y, radius, new List<List<Bloon>>());
+					}
+
+					cells = proj.CachedCells;
+				}
+				else if (radius < 11)
+				{
+					if (Main.Instance.Level.WaveIndex > 69) // haha
+					{
+						_projectileCells.Clear();
+
+						int currentCellIndex = GetCellIndex(proj.X, proj.Y);
+						if (currentCellIndex != -1)
+						{
+							_projectileCells.Add(Cells[currentCellIndex]);
+						}
+
+						int nextCellIndex = GetCellIndex(proj.X + proj.Velocity.X, proj.Y + proj.Velocity.Y);
+						if (nextCellIndex != -1 && nextCellIndex != currentCellIndex)
+						{
+							_projectileCells.Add(Cells[nextCellIndex]);
+						}
+
+						cells = _projectileCells;
+					}
+					else
+					{
+						cells = GetCellAndAdjacentCells(proj.X, proj.Y);
+					}
+				}
+				else
+				{
+					_projectileCells.Clear();
+					cells = GetCellsInRange(proj.X, proj.Y, radius, _projectileCells);
+				}
+
+				for (int i = 0; i < cells.Count; i++)
+				{
+					for (int b = 0; b < cells[i].Count; b++)
+					{
+						Bloon bloon = cells[i][b];
+						if (bloon.Type != BloonType.Invalid)
+						{
+							if (bloon.IsCamo)
+							{
+								if (proj.Owner.Def != null && !(bloon.IsDetected && proj.Owner.Def.UsesSharedVision))
+								{
+									if ((proj.EffectMask & bloon.Immunity) != 0)
+									{
+										continue;
+									}
+								}
+							}
+							else if ((proj.EffectMask & bloon.Immunity) != 0)
+							{
+								continue;
+							}
+
+							if (!bloon.IsInTunnel)
+							{
+								if (!bloon.HitPreviously(proj))
+								{
+									if (!(proj.ForcedTarget != null && proj.ForcedTarget.Type != BloonType.Invalid && proj.ForcedTarget != bloon))
+									{
+										_u.X = proj.X;
+										_u.Y = proj.Y;
+										_v.X = proj.Velocity.X * delta;
+										_v.Y = proj.Velocity.Y * delta;
+										_c.X = bloon.X;
+										_c.Y = bloon.Y;
+
+										if (Intersection.TestCircleCircle(_u, radius + speed, _c, bloon.Radius))
+										{
+											if (Intersection.TestCircleCircle(_u, radius, _c, bloon.Radius) || Intersection.TestCircleLine(_u, _v, _c, bloon.Radius))
+											{
+												bloon.HandleCollision(proj);
+												proj.HandleCollision();
+
+												if (proj.Pierce <= 0 || proj.Def == null)
+												{
+													break;
+												}
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+
+					if (proj.Pierce <= 0 || proj.Def == null)
+					{
+						break;
+					}
+				}
+			}
+		}
+	}
+
+	private void SortTargetsByPriority(Priority priority, List<Bloon> targets, Vec2 position)
+	{
+		switch (priority)
+		{
+			case Priority.First:
+				FlashSort.Sort(targets, SortFirstToLast);
+				break;
+			case Priority.Last:
+				FlashSort.Sort(targets, SortLastToFirst);
+				break;
+			case Priority.Close:
+				_testPosition.X = position.X;
+				_testPosition.Y = position.Y;
+				FlashSort.Sort(targets, SortByCloseness);
+				break;
+			case Priority.Strong:
+				FlashSort.Sort(targets, SortByStrength);
+				break;
+		}
+	}
+
 	public List<Bloon> GetTargetsInRadius(Vec2 position, double radius, Immunities mask, Priority priority, List<Bloon> result, List<Bloon> exclude = null)
 	{
 		result.Clear();
@@ -458,25 +597,14 @@ public class CollisionGrid : IProcessable
 		return result;
 	}
 
-	private void SortTargetsByPriority(Priority priority, List<Bloon> targets, Vec2 position)
+	public int D(Bloon a, Bloon b)
 	{
-		switch (priority)
+		if (a.GetDistanceToEnd() < b.GetDistanceToEnd())
 		{
-			case Priority.First:
-				FlashSort.Sort(targets, SortFirstToLast);
-				break;
-			case Priority.Last:
-				FlashSort.Sort(targets, SortLastToFirst);
-				break;
-			case Priority.Close:
-				_testPosition.X = position.X;
-				_testPosition.Y = position.Y;
-				FlashSort.Sort(targets, SortByCloseness);
-				break;
-			case Priority.Strong:
-				FlashSort.Sort(targets, SortByStrength);
-				break;
+			return 1;
 		}
+
+		return -1;
 	}
 
 	public int SortFirstToLast(Bloon a, Bloon b)
