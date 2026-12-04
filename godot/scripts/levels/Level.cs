@@ -136,6 +136,12 @@ public class Level : Scene
 			bloon.PrevY = bloon.Y;
 			bloon.PrevRot = bloon.Rotation;
 		}
+		for (int i = 0; i < AllTowers.Count; i++) // for TowerView interpolation only
+		{
+			Tower tower = AllTowers[i];
+			tower.PrevRot = tower.Rotation;
+			tower.SmoothRotation = false;
+		}
 
 		for (int tick = 0; tick < UpdateMultiplier; tick++)
 		{
@@ -216,6 +222,7 @@ public class Level : Scene
 		}
 
 		TowerAdded?.Invoke(tower);
+		tower.PrevRot = tower.Rotation; // view only
 	}
 
 	public void RemoveTower(Tower tower)

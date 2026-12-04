@@ -122,9 +122,9 @@ public class Bloon : Entity
 	public int SpawnIndex; // AS3: §2>§
 
 	private Vec2 _lastPosition = new Vec2();
-	public double PrevX;
-	public double PrevY;
-	public double PrevRot;
+	public double PrevX; // view only
+	public double PrevY; // view only
+	public double PrevRot; // view only
 
 	public void Initialize(BloonType type, Tile tile, double tileProgress, bool regen = false, bool camo = false, double spawnTime = 0)
 	{
