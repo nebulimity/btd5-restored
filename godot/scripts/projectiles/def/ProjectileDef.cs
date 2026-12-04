@@ -18,7 +18,7 @@ public class ProjectileDef
 	public WindEffectDef WindEffect { get; set; }
 	public BurnEffectDef BurnEffect { get; set; }
 
-	public BehaviorDef Behavior { get; set; }
+	public ProjectileBehaviorDef Behavior { get; set; }
 
 	public double PopCashScale { get; set; } = 1;
 

@@ -18,6 +18,9 @@ public class TowerDef
 	public string Display { get; set; }
 
 	public List<Immunities> TargetMask { get; set; } = new List<Immunities>([Immunities.NoDetection]);
+
+	public TowerBehaviorDef Behavior { get; set; }
+
 	public bool IsBoat { get; set; }
 	public bool IsLand { get; set; } = true;
 	public bool CanPriorityTarget { get; set; } = true;
