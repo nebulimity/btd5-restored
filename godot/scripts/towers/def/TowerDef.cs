@@ -1,3 +1,5 @@
+using System.Collections.Generic;
+
 public enum TerrainChange : uint
 {
 	No = 0,
@@ -11,16 +13,21 @@ public class TowerDef
 
 	public string OccupiedSpace { get; set; }
 	public double RangeOfVisibility { get; set; }
+	public List<Weapon> Weapons { get; set; }
+	public List<Vec2> WeaponOffsets { get; set; }
 	public string Display { get; set; }
 
-	public bool Rotates { get; set; } = true;
+	public List<Immunities> TargetMask { get; set; } = new List<Immunities>([Immunities.NoDetection]);
 	public bool IsBoat { get; set; }
 	public bool IsLand { get; set; } = true;
 	public bool CanPriorityTarget { get; set; } = true;
 	public bool CanPlaceOnTrack { get; set; }
-	public bool RequiresTarget { get; set; } = true;
+	public bool RequiresTarget { get; set; } = true; // AS3: §#C§
 	public bool UsesSharedVision { get; set; } // AS3: §9C§
 
 	public TerrainChange ChangesTerrain { get; set; }
 	public bool IsPlatform { get; set; }
+
+	public bool Rotates { get; set; } = true;
+	public string SubmergedDisplay { get; set; } // AS3: §`N§
 }
