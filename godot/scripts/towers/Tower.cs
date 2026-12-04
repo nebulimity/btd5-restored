@@ -347,7 +347,15 @@ public class Tower : Entity
         ReadyFire();
         CheckFireFrame();
 
-        // if (Def.Behavior != null)
+        if (Def.Behavior != null)
+        {
+            if (Def.Behavior.Process != null)
+            {
+                Def.Behavior.Process.Process(this, delta);
+            }
+            // if (Def.Behavior.ProcessExtraFirst != null)
+            // if (Def.Behavior.ProcessExtraSecond != null)
+        }
 
         Clip.Process();
         foreach (var clip in AddonClips)
