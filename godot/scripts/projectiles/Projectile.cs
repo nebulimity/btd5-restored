@@ -1,5 +1,4 @@
 using System.Collections.Generic;
-using System.Security.Cryptography;
 
 public class Projectile : Entity
 {
@@ -64,12 +63,44 @@ public class Projectile : Entity
 		Pierce = 0;
 		Owner = null;
 		Target = null;
-		LifespanTimer.Stop();
+		LifespanTimer.Completed -= OnLifespanOver;
+		LifespanTimer.Stop(); // as3 doesn't do this but it's good to clean it up manually
 		EffectMask = Immunities.None;
 		HitBloons.Clear();
 		Main.Instance.Level.RemoveProjectile(this);
 
 		base.Destroy();
+	}
+
+	public double Lifespan
+	{
+		set
+		{
+			LifespanTimer.Delay = value;
+			LifespanTimer.Reset();
+			LifespanTimer.Completed -= OnLifespanOver;
+			LifespanTimer.Completed += OnLifespanOver;
+		}
+	}
+
+	private void OnLifespanOver(GameTimer timer)
+	{
+		LifespanTimer.Completed -= OnLifespanOver;
+
+		if (Def == null)
+		{
+			Destroy();
+			return;
+		}
+
+		if (Def.Behavior != null && Def.Behavior.LifespanOver != null)
+		{
+			Def.Behavior.LifespanOver.Execute(this);
+		}
+		else
+		{
+			Destroy();
+		}
 	}
 
 	public override void Process(double delta)

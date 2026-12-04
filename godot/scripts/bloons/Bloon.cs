@@ -56,6 +56,8 @@ public class Bloon : Entity
 	public static readonly int[] RBEByType = [1, 2, 3, 4, 5, 11, 11, 23, 23, 47, 104, 616, 3164, 16656];
 	private static readonly int[] ChildCountByType = [1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 4, 4, 4];
 	public static readonly double[] TargetRangeAddonsByType = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 60, 110, 140];
+	private static readonly double[] RadiusByType = [14.5, 16, 18, 20, 21, 11.5, 11.5, 18.5, 18, 21.5, 21, 37, 56.5, 63];
+	private static readonly double[] RegenRadiusByType = [19, 19, 19, 19, 19, 19, 19, 19, 19, 18.5, 19];
 
 	// sounds and stuff
 
@@ -200,6 +202,7 @@ public class Bloon : Entity
 		}
 
 		RBE = RBEByType[(int)newType];
+		Radius = IsRegen ? RegenRadiusByType[(int)newType] : RadiusByType[(int)newType];
 		TargetAddon = TargetRangeAddonsByType[(int)newType];
 
 		if (newType == BloonType.White)
@@ -285,7 +288,7 @@ public class Bloon : Entity
 			}
 		}
 
-		if (Type >= BloonType.MOAB && _lastPosition.X != X || _lastPosition.Y != Y)
+		if (Type >= BloonType.MOAB && _lastPosition.X != X || _lastPosition.Y != Y) // all bloons rotate when Y changes (intentional)
 		{
 			double targetRotation = Math.Atan2(Y - _lastPosition.Y, X - _lastPosition.X);
 			while (targetRotation - Rotation > Math.PI)
