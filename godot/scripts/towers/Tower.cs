@@ -40,6 +40,8 @@ public class Tower : Entity
 
     public List<List<Bloon>> CollisionTestCells = new List<List<Bloon>>();
 
+    public bool Pause;
+
     private bool _loop;
     private int _throwSequence;
     private bool _ambient;
@@ -319,7 +321,47 @@ public class Tower : Entity
 
     public override void Process(double delta)
     {
+        if (Main.Instance.Level.IsGameOver)
+        {
+            return;
+        }
 
+        if (Pause)
+        {
+            Clip.Process();
+            foreach (var clip in AddonClips)
+            {
+                clip.Process();
+            }
+
+            return;
+        }
+
+        _timeSinceRetarget += delta;
+
+        if (_loop && (CurrentTarget == null && Def.RequiresTarget == true || Main.Instance.Level.AllBloons.Count == 0))
+        {
+            Clip.GotoAndStop(0);
+        }
+
+        ReadyFire();
+        CheckFireFrame();
+
+        // if (Def.Behavior != null)
+
+        Clip.Process();
+        foreach (var clip in AddonClips)
+        {
+            clip.Process();
+        }
+
+        if (_submergedClip != null)
+        {
+            if (IsSubmerged)
+            {
+                _submergedClip.Process();
+            }
+        }
     }
 
     public bool IsInRange(Bloon bloon)
