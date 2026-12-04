@@ -55,6 +55,10 @@ public class Tower : Entity
     private Clip _submergedClip; // AS3: §%!§
     private double _timeSinceRetarget; // AS3: §`!-§
 
+    public double PrevRot; // view only
+    public double SmoothRotationFrom; // view only
+    public bool SmoothRotation; // view only
+
     public void Initialize(TowerDef def, bool updateBase = true, int seed = -1)
     {
         if (def == null)
@@ -305,6 +309,8 @@ public class Tower : Entity
 
     private void Fire(int weaponIndex)
     {
+        double rotationBeforeFire = Rotation;
+
         Weapon weapon = Def.Weapons[weaponIndex];
 
         if (Def.WeaponOffsets != null && Def.WeaponOffsets.Count > weaponIndex && Def.WeaponOffsets[weaponIndex] != null && Def.Display != "laser_monkey" && Def.Display != "plasma_vision")
@@ -314,6 +320,12 @@ public class Tower : Entity
         else
         {
             weapon.Execute(this, this, CurrentTarget);
+        }
+
+        if (Rotation != rotationBeforeFire && !SmoothRotation)
+        {
+            SmoothRotationFrom = rotationBeforeFire;
+            SmoothRotation = true;
         }
 
         // this.dispatchEvent(new Event(EVENT_FIRE));

@@ -12,6 +12,17 @@ public class RotateToTarget : TowerBehaviorProcess
 		Entity target = tower.TargetsByPriority[tower.TargetsByPriority.Count - 1];
 		_vec.X = target.X - tower.X;
 		_vec.Y = target.Y - tower.Y;
+
+		if (tower.Clip.FrameIndex == 0)
+		{
+			tower.SmoothRotation = false;
+		}
+		else if (!tower.SmoothRotation)
+		{
+			tower.SmoothRotationFrom = tower.Rotation;
+			tower.SmoothRotation = true;
+		}
+
 		tower.Rotation = _vec.Rotation;
 	}
 }
