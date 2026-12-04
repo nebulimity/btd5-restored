@@ -19,6 +19,7 @@ public class TowerFactory
 	private static readonly JsonSerializerOptions JsonOptions = new JsonSerializerOptions
 	{
 		PropertyNameCaseInsensitive = true,
+		IncludeFields = true,
 		Converters = { new JsonStringEnumConverter() },
 	};
 
