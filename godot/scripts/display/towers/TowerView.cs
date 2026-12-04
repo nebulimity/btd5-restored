@@ -19,7 +19,7 @@ public partial class TowerView : Node2D
 
 	public void Sync(double alpha)
 	{
-		// Rotation = Mathf.LerpAngle((float)_tower.PrevRot, (float)_tower.Rotation, (float)alpha);
+		Rotation = (float)_tower.Rotation; //Mathf.LerpAngle((float)_tower.PrevRot, (float)_tower.Rotation, (float)alpha);
 	}
 
 	public void Unbind()

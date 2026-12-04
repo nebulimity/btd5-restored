@@ -1,3 +1,8 @@
+using System.Text.Json.Serialization;
+
+[JsonPolymorphic(IgnoreUnrecognizedTypeDiscriminators = true)]
+[JsonDerivedType(typeof(Standard), "Standard")]
+[JsonDerivedType(typeof(Single), "Single")]
 public class Weapon
 {
 	public bool Proxied { get; set; }

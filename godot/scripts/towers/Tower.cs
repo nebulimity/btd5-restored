@@ -158,10 +158,10 @@ public class Tower : Entity
                     _reloadTimers.Add(timer);
                 }
 
-                // if (weapon is Single)
-                // {
-                //     (weapon as Single).ResetOffsetSequence();
-                // }
+                if (weapon is Single)
+                {
+                    (weapon as Single).ResetOffsetSequence();
+                }
             }
         }
 

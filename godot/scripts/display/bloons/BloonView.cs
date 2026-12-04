@@ -17,7 +17,7 @@ public partial class BloonView : Sprite2D
 		_lastLayer = bloon.Tile.Layer;
 
 		Texture = GD.Load<Texture2D>($"res://assets/bloons/normal/{(int)bloon.Type + 1}.svg"); // TODO: use an asset manager in the future
-		Rotation = (float)bloon.Rotation;
+		Rotation = _lastType >= BloonType.MOAB ? (float)bloon.Rotation : 0;
 		ZIndex = _lastType >= BloonType.MOAB ? Bloon.MoabLayer : ZIndices.BloonOnLayer(_lastLayer);
 		Visible = true;
 	}
@@ -48,6 +48,11 @@ public partial class BloonView : Sprite2D
 			_lastType = _bloon.Type;
 
 			UpdateZIndex(layer);
+
+			if (_bloon.Type < BloonType.MOAB)
+			{
+				Rotation = 0;
+			}
 		}
 		if (_lastLayer != layer)
 		{
