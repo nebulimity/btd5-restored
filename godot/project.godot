@@ -24,6 +24,7 @@ config/icon="res://icon.svg"
 
 Main="*uid://trmyunkadeww"
 BGM="*uid://d26t7njrqsx6f"
+MaxSound="*uid://7uyjuc3xkraj"
 
 [display]
 
