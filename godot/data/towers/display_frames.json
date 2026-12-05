@@ -143,7 +143,11 @@
 			"frameCount": 14,
 			"labels": {
 				"Throw": 1
-			}
+			},
+			"offset": [
+				13.9,
+				-0.2
+			]
 		},
 		"bomb_tower_bigger_range": {
 			"frameCount": 14,
@@ -163,19 +167,31 @@
 			"labels": {
 				"Idle": 0,
 				"Throw": 9
-			}
+			},
+			"offset": [
+				-1.675,
+				8.725
+			]
 		},
 		"buccaneer_cannons_left": {
 			"frameCount": 11,
 			"labels": {
 				"Throw": 3
-			}
+			},
+			"offset": [
+				-7.625,
+				-32.05
+			]
 		},
 		"buccaneer_cannons_right": {
 			"frameCount": 11,
 			"labels": {
 				"Throw": 3
-			}
+			},
+			"offset": [
+				-7.625,
+				32.05
+			]
 		},
 		"buccaneer_fast_grape": {
 			"frameCount": 50,
@@ -269,7 +285,11 @@
 			"frameCount": 11,
 			"labels": {
 				"Throw": 7
-			}
+			},
+			"offset": [
+				-2.15,
+				3.3
+			]
 		},
 		"dart_super_call": {
 			"frameCount": 11,
@@ -444,7 +464,11 @@
 			"frameCount": 12,
 			"labels": {
 				"Throw": 7
-			}
+			},
+			"offset": [
+				-2.55,
+				3.575
+			]
 		},
 		"glue_hose": {
 			"frameCount": 20,
@@ -540,7 +564,11 @@
 		},
 		"ice_tower": {
 			"frameCount": 4,
-			"labels": {}
+			"labels": {},
+			"offset": [
+				-1.6,
+				-0.5
+			]
 		},
 		"intense_fireball": {
 			"frameCount": 14,
@@ -672,7 +700,11 @@
 		},
 		"monkey_buccaneer": {
 			"frameCount": 10,
-			"labels": {}
+			"labels": {},
+			"offset": [
+				0.425,
+				-1.025
+			]
 		},
 		"monkey_fort": {
 			"frameCount": 1,
@@ -747,7 +779,11 @@
 			"frameCount": 10,
 			"labels": {
 				"Throw": 2
-			}
+			},
+			"offset": [
+				0.1,
+				-0.45
+			]
 		},
 		"ninja_discipline": {
 			"frameCount": 10,
@@ -890,7 +926,11 @@
 			"frameCount": 23,
 			"labels": {
 				"Throw": 1
-			}
+			},
+			"offset": [
+				23.05,
+				-3.125
+			]
 		},
 		"sniper_supply": {
 			"frameCount": 23,
@@ -900,7 +940,11 @@
 		},
 		"snow_flakes": {
 			"frameCount": 81,
-			"labels": {}
+			"labels": {},
+			"offset": [
+				-2.35,
+				-7.6
+			]
 		},
 		"sonic_boom": {
 			"frameCount": 12,
@@ -1060,7 +1104,11 @@
 			"labels": {
 				"Idle": 0,
 				"Loop": 1
-			}
+			},
+			"offset": [
+				-0.65,
+				1.775
+			]
 		},
 		"super_monkey_range": {
 			"frameCount": 5,
@@ -1087,7 +1135,11 @@
 			"frameCount": 9,
 			"labels": {
 				"Throw": 4
-			}
+			},
+			"offset": [
+				0.275,
+				0.0
+			]
 		},
 		"tack_tower_even_faster": {
 			"frameCount": 9,
@@ -1229,7 +1281,11 @@
 		},
 		"bomb": {
 			"frameCount": 15,
-			"labels": {}
+			"labels": {},
+			"offset": [
+				-1.6,
+				-2.175
+			]
 		},
 		"bomb_cluster": {
 			"frameCount": 15,
@@ -1237,11 +1293,19 @@
 		},
 		"boomerang": {
 			"frameCount": 1,
-			"labels": {}
+			"labels": {},
+			"offset": [
+				-5.2,
+				-2.6
+			]
 		},
 		"buccaneer_dart": {
 			"frameCount": 1,
-			"labels": {}
+			"labels": {},
+			"offset": [
+				-15.325,
+				0.45
+			]
 		},
 		"burny_large_explosion": {
 			"frameCount": 9,
@@ -1261,7 +1325,11 @@
 		},
 		"dart": {
 			"frameCount": 1,
-			"labels": {}
+			"labels": {},
+			"offset": [
+				-11.75,
+				0.375
+			]
 		},
 		"disslover_shot": {
 			"frameCount": 10,
@@ -1285,7 +1353,11 @@
 		},
 		"glue_shot": {
 			"frameCount": 10,
-			"labels": {}
+			"labels": {},
+			"offset": [
+				-10.125,
+				0.0
+			]
 		},
 		"glue_splat": {
 			"frameCount": 10,
@@ -1309,7 +1381,11 @@
 		},
 		"ice_burst": {
 			"frameCount": 8,
-			"labels": {}
+			"labels": {},
+			"offset": [
+				0.0,
+				0.725
+			]
 		},
 		"ice_burst_large": {
 			"frameCount": 8,
@@ -1345,7 +1421,11 @@
 		},
 		"medium_explosion": {
 			"frameCount": 9,
-			"labels": {}
+			"labels": {},
+			"offset": [
+				-0.175,
+				0.075
+			]
 		},
 		"missile": {
 			"frameCount": 4,
@@ -1394,7 +1474,11 @@
 		},
 		"shuriken": {
 			"frameCount": 1,
-			"labels": {}
+			"labels": {},
+			"offset": [
+				0.1,
+				0.125
+			]
 		},
 		"slightly_larger_explosion": {
 			"frameCount": 9,
@@ -1438,7 +1522,11 @@
 		},
 		"tack": {
 			"frameCount": 1,
-			"labels": {}
+			"labels": {},
+			"offset": [
+				-6.65,
+				0.0
+			]
 		},
 		"tempest": {
 			"frameCount": 16,
