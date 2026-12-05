@@ -43,6 +43,7 @@ public partial class Game : Node2D
 		_alpha = _accumulator / TickLength;
 		_bloonLayer.SyncAll(_alpha);
 		_towerLayer.SyncAll(_alpha);
+		_inGameMenu.TowerHighlight.Sync(_towerLayer.GetView(_inGameMenu.TowerHighlight.Tower));
 	}
 
 	public override void _ExitTree()
