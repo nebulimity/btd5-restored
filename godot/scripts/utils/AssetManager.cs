@@ -17,6 +17,8 @@ public class AssetManager
 	public readonly ClipFrames NormalBloons;
 	public readonly ClipFrames RegenBloons;
 
+	public readonly ClipFrames Burst;
+
 	public AssetManager(FrameFactory frameFactory)
 	{
 		_frameFactory = frameFactory;
@@ -30,6 +32,12 @@ public class AssetManager
 		{
 			Frames = LoadFolder("res://assets/bloons/regen", (int)BloonType.MOAB), // load everything UNDER moabs (no such thing as a regen moab)
 			Offset = Vector2.Zero
+		};
+
+		Burst = new ClipFrames
+		{
+			Frames = [GD.Load<Texture2D>("res://assets/bloons/burst.svg")],
+			Offset = new Vector2(2.3f, -0.725f) // burst.svg's registration point
 		};
 	}
 
