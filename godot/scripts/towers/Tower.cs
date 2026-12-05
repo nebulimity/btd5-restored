@@ -58,6 +58,7 @@ public class Tower : Entity
     public double PrevRot; // view only
     public double SmoothRotationFrom; // view only
     public bool SmoothRotation; // view only
+    private const double RotationSnapThreshold = 25 * Math.PI / 180; // view only
 
     public void Initialize(TowerDef def, bool updateBase = true, int seed = -1)
     {
@@ -322,13 +323,27 @@ public class Tower : Entity
             weapon.Execute(this, this, CurrentTarget);
         }
 
-        if (Rotation != rotationBeforeFire && !SmoothRotation)
-        {
-            SmoothRotationFrom = rotationBeforeFire;
-            SmoothRotation = true;
-        }
+        NoteRotationChange(rotationBeforeFire);
 
         // this.dispatchEvent(new Event(EVENT_FIRE));
+    }
+
+    public void NoteRotationChange(double rotationBefore)
+    {
+        if (Rotation != rotationBefore)
+        {
+            double turn = Math.IEEERemainder(Rotation - rotationBefore, 2 * Math.PI);
+
+            if (Math.Abs(turn) > RotationSnapThreshold)
+            {
+                SmoothRotation = false; // snap
+            }
+            else if (!SmoothRotation)
+            {
+                SmoothRotationFrom = rotationBefore;
+                SmoothRotation = true;
+            }
+        }
     }
 
     public override void Process(double delta)

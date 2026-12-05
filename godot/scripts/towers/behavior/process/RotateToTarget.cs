@@ -13,16 +13,16 @@ public class RotateToTarget : TowerBehaviorProcess
 		_vec.X = target.X - tower.X;
 		_vec.Y = target.Y - tower.Y;
 
+		double before = tower.Rotation;
+		tower.Rotation = _vec.Rotation;
+
 		if (tower.Clip.FrameIndex == 0)
 		{
 			tower.SmoothRotation = false;
 		}
-		else if (!tower.SmoothRotation)
+		else
 		{
-			tower.SmoothRotationFrom = tower.Rotation;
-			tower.SmoothRotation = true;
+			tower.NoteRotationChange(before);
 		}
-
-		tower.Rotation = _vec.Rotation;
 	}
 }
