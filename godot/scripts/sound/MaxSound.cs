@@ -7,7 +7,7 @@ public enum SoundId
 	Pop3,
 	Pop4,
 
-	Count
+	Count // should always be last, used for arrays
 }
 
 public partial class MaxSound : Node
@@ -23,6 +23,7 @@ public partial class MaxSound : Node
 	private readonly AudioStream[] _streams = new AudioStream[(int)SoundId.Count];
 
 	private bool _muted;
+	private Level _level;
 
 	public override void _Ready()
 	{
@@ -43,6 +44,17 @@ public partial class MaxSound : Node
 		_streams[(int)SoundId.Pop2] = GD.Load<AudioStream>("res://assets/audio/sfx/pop_2.ogg");
 		_streams[(int)SoundId.Pop3] = GD.Load<AudioStream>("res://assets/audio/sfx/pop_3.ogg");
 		_streams[(int)SoundId.Pop4] = GD.Load<AudioStream>("res://assets/audio/sfx/pop_4.ogg");
+	}
+
+	public void Initialize(Level level)
+	{
+		_level = level;
+		_level.SoundRequested += Play;
+	}
+
+	public void Detach()
+	{
+		_level.SoundRequested -= Play;
 	}
 
 	private void OnPlayerFinished(int index)

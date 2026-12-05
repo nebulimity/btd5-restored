@@ -68,6 +68,7 @@ public class Level : Scene
 	public event Action<Projectile> ProjectileAdded;
 	public event Action<Projectile> ProjectileRemoved;
 	public event Action<double, double, double> BurstSpawned;
+	public event Action<SoundId, double, int> SoundRequested;
 
 	public void Initialize()
 	{
@@ -538,5 +539,10 @@ public class Level : Scene
 		// }
 
 		// return 0;
+	}
+
+	public void PlaySound(SoundId id, double minInterval = 1, int loops = 0)
+	{
+		SoundRequested?.Invoke(id, minInterval, loops);
 	}
 }
