@@ -504,8 +504,10 @@ public class Bloon : Entity
 
 		if (showPop && BurstsThisProcess < 15)
 		{
-			// PopSounds[(int)Math.Random() * 4].Play();
-			// bursts
+			// PopSounds[(wint)Math.Random() * 4].Play();
+			BurstsThisProcess++;
+			double rotation = Random.Shared.NextDouble() * 6.28;
+			Main.Instance.Level.SpawnBurst(X, Y, rotation);
 		}
 
 		if (Type == BloonType.Boss)

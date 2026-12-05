@@ -13,6 +13,7 @@ public partial class Game : Node2D
 	[Export] private BloonLayer _bloonLayer;
 	[Export] private TowerLayer _towerLayer;
 	[Export] private ProjectileLayer _projectileLayer;
+	[Export] private BurstLayer _burstLayer;
 	[Export] private InGameMenu _inGameMenu;
 
 	public override void _Ready()
@@ -31,6 +32,7 @@ public partial class Game : Node2D
 		_bloonLayer.Initialize(Level);
 		_towerLayer.Initialize(Level);
 		_projectileLayer.Initialize(Level);
+		_burstLayer.Initialize(Level);
 		_inGameMenu.Initialize(Level);
 	}
 

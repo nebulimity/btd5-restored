@@ -67,6 +67,7 @@ public class Level : Scene
 	public event Action<Tower> TowerRemoved;
 	public event Action<Projectile> ProjectileAdded;
 	public event Action<Projectile> ProjectileRemoved;
+	public event Action<double, double, double> BurstSpawned;
 
 	public void Initialize()
 	{
@@ -153,7 +154,7 @@ public class Level : Scene
 		}
 
 		RoundTime += delta;
-
+		Bloon.BurstsThisProcess = 0;
 		CollisionGrid.Process(delta);
 
 		for (int i = 0; i < AllBloons.Count; i++)
@@ -186,6 +187,11 @@ public class Level : Scene
 			Pool<Bloon>.Release(bloon);
 			CheckForRoundOver();
 		}
+	}
+
+	public void SpawnBurst(double x, double y, double rotation)
+	{
+		BurstSpawned?.Invoke(x, y, rotation);
 	}
 
 	public void CheckForRoundOver()
