@@ -16,10 +16,16 @@ public partial class BloonView : Sprite2D
 		_wasRegen = bloon.IsRegen;
 		_lastLayer = bloon.Tile.Layer;
 
-		Texture = GD.Load<Texture2D>($"res://assets/bloons/normal/{(int)bloon.Type + 1}.svg"); // TODO: use an asset manager in the future
 		Rotation = _lastType >= BloonType.MOAB ? (float)bloon.Rotation : 0;
-		ZIndex = _lastType >= BloonType.MOAB ? Bloon.MoabLayer : ZIndices.BloonOnLayer(_lastLayer);
 		Visible = true;
+
+		UpdateTexture();
+		UpdateZIndex(_lastLayer);
+	}
+
+	private void UpdateTexture()
+	{
+		Texture = _wasRegen ? Main.Instance.AssetManager.RegenBloons.Frames[(int)_bloon.Type] : Main.Instance.AssetManager.NormalBloons.Frames[(int)_bloon.Type];
 	}
 
 	private void UpdateZIndex(int layer)
@@ -44,15 +50,20 @@ public partial class BloonView : Sprite2D
 
 		if (_lastType != _bloon.Type)
 		{
-			Texture = GD.Load<Texture2D>($"res://assets/bloons/normal/{(int)_bloon.Type + 1}.svg"); // TODO
 			_lastType = _bloon.Type;
 
+			UpdateTexture();
 			UpdateZIndex(layer);
 
 			if (_bloon.Type < BloonType.MOAB)
 			{
 				Rotation = 0;
 			}
+		}
+		if (_wasRegen != _bloon.IsRegen)
+		{
+			_wasRegen = _bloon.IsRegen;
+			UpdateTexture();
 		}
 		if (_lastLayer != layer)
 		{

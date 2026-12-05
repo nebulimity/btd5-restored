@@ -10,6 +10,7 @@ public partial class Main : Node
 	public TowerFactory TowerFactory;
 	public TowerMenuSet TowerMenu;
 	public FrameFactory FrameFactory;
+	public AssetManager AssetManager;
 
 	public Dictionary<string, Footprint> Footprints;
 
@@ -26,6 +27,7 @@ public partial class Main : Node
 
 		Footprints = TerrainLoader.LoadFootprints();
 		FrameFactory = FrameFactory.Load();
+		AssetManager = new AssetManager(FrameFactory);
 	}
 
 	public override void _Input(InputEvent @event)

@@ -10,14 +10,18 @@ public class FrameFactory
 		public Dictionary<string, DisplayFrames> Projectiles { get; set; }
 	}
 
-	private class DisplayFrames
+	public class DisplayFrames
 	{
 		public int FrameCount { get; set; }
 		public Dictionary<string, int> Labels { get; set; }
+		public double[] Offset { get; set; }
 	}
 
 	private readonly Dictionary<string, string[]> _towerLabels = new Dictionary<string, string[]>();
+	private readonly Dictionary<string, DisplayFrames> _towerFrames = new Dictionary<string, DisplayFrames>();
 	private readonly Dictionary<string, string[]> _projectileLabels = new Dictionary<string, string[]>();
+	private readonly Dictionary<string, DisplayFrames> _projectileFrames = new Dictionary<string, DisplayFrames>();
+
 
 	private static readonly JsonSerializerOptions JsonOptions = new JsonSerializerOptions
 	{
@@ -59,11 +63,31 @@ public class FrameFactory
 		return null;
 	}
 
+	public DisplayFrames GetTowerFrameInfo(string display)
+	{
+		if (_towerFrames.TryGetValue(display, out DisplayFrames frames))
+		{
+			return frames;
+		}
+
+		return null;
+	}
+
 	public string[] GetProjectileLabels(string display)
 	{
 		if (_projectileLabels.TryGetValue(display, out string[] labels))
 		{
 			return labels;
+		}
+
+		return null;
+	}
+
+	public DisplayFrames GetProjectileFrameInfo(string display)
+	{
+		if (_projectileFrames.TryGetValue(display, out DisplayFrames frames))
+		{
+			return frames;
 		}
 
 		return null;
