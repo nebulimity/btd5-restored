@@ -15,7 +15,10 @@ public partial class TowerPlaceView : Node2D
         _def = def;
         _occupiedSpace = space;
 
-        _tower.Texture = GD.Load<Texture2D>($"res://assets/towers/{def.Display}/1.svg");
+        AssetManager.ClipFrames clip = Main.Instance.AssetManager.GetTowerFrames(def.Display);
+
+        _tower.Texture = clip.Frames[0];
+        _tower.Offset = clip.Offset;
         _glow.Texture = _tower.Texture;
         _glow.Offset = _tower.Offset;
 

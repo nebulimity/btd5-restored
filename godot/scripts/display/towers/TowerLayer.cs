@@ -22,6 +22,21 @@ public partial class TowerLayer : Node2D
 		}
 	}
 
+	public TowerView GetView(Tower tower)
+	{
+		if (tower == null)
+		{
+			return null;
+		}
+
+		if (_views.TryGetValue(tower, out TowerView view))
+		{
+			return view;
+		}
+
+		return null;
+	}
+
 	private void OnTowerAdded(Tower tower)
 	{
 		TowerView view = new TowerView();

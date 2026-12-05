@@ -103,10 +103,12 @@ public class FrameFactory
 		foreach (var entry in file.Towers)
 		{
 			factory._towerLabels[entry.Key] = BuildLabels(entry.Value);
+			factory._towerFrames[entry.Key] = entry.Value;
 		}
 		foreach (var entry in file.Projectiles)
 		{
 			factory._projectileLabels[entry.Key] = BuildLabels(entry.Value);
+			factory._projectileFrames[entry.Key] = entry.Value;
 		}
 
 		return factory;

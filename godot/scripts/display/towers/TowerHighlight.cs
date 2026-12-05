@@ -4,7 +4,6 @@ public partial class TowerHighlight : CanvasGroup
 {
 	public Tower Tower { get; private set; }
 	private Sprite2D _main;
-	private string _sourceDisplay;
 
 	private Vector2 _blur;
 	private int _quality;
@@ -40,7 +39,7 @@ public partial class TowerHighlight : CanvasGroup
 
 	public void SetTower(Tower tower)
 	{
-		if (tower != null && tower == Tower && tower.Def != null && tower.Def.Display == _sourceDisplay)
+		if (tower != null && tower == Tower && tower.Def != null)
 		{
 			return;
 		}
@@ -53,24 +52,21 @@ public partial class TowerHighlight : CanvasGroup
 			return;
 		}
 
-		_sourceDisplay = tower.Def.Display;
-		_main.Texture = GD.Load<Texture2D>($"res://assets/towers/{_sourceDisplay}/1.svg"); // TODO: use an asset manager in the future
 		Visible = true;
 	}
 
-	public override void _Process(double delta)
+	public void Sync(TowerView view)
 	{
-		if (Tower == null || Tower.Def == null)
+		if (Tower == null || view == null)
 		{
 			return;
 		}
-		if (Tower.Def.Display != _sourceDisplay)
-		{
-			SetTower(Tower);
-		}
 
-		Position = new Vector2((float)Tower.X, (float)Tower.Y);
-		Rotation = (float)Tower.Rotation;
+		Position = view.Position;
+		Rotation = view.Rotation;
+		_main.Texture = view.CurrentTexture;
+		_main.Offset = view.CurrentOffset;
+
 		UpdateOutlineParams();
 	}
 }
