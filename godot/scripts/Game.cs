@@ -6,11 +6,13 @@ public partial class Game : Node2D
 	public Level Level;
 
 	private double _accumulator;
+	private double _lastMultiplier = 1;
 	const double TickLength = 1.0 / 30.0;
 	private double _alpha;
 
 	[Export] private BloonLayer _bloonLayer;
 	[Export] private TowerLayer _towerLayer;
+	[Export] private ProjectileLayer _projectileLayer;
 	[Export] private InGameMenu _inGameMenu;
 
 	public override void _Ready()
@@ -28,11 +30,18 @@ public partial class Game : Node2D
 
 		_bloonLayer.Initialize(Level);
 		_towerLayer.Initialize(Level);
+		_projectileLayer.Initialize(Level);
 		_inGameMenu.Initialize(Level);
 	}
 
 	public override void _Process(double delta)
 	{
+		if (_lastMultiplier != Level.UpdateMultiplier)
+		{
+			_accumulator *= _lastMultiplier / Level.UpdateMultiplier; // prevent a stutter when toggling fast forward
+			_lastMultiplier = Level.UpdateMultiplier;
+		}
+
 		_accumulator += Math.Min(delta, TickLength);
 		double stepInterval = TickLength / Level.UpdateMultiplier;
 
@@ -45,6 +54,7 @@ public partial class Game : Node2D
 		_alpha = _accumulator / stepInterval;
 		_bloonLayer.SyncAll(_alpha);
 		_towerLayer.SyncAll(_alpha);
+		_projectileLayer.SyncAll(_alpha);
 		_inGameMenu.TowerHighlight.Sync(_towerLayer.GetView(_inGameMenu.TowerHighlight.Tower));
 	}
 

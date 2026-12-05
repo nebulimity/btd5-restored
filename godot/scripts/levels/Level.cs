@@ -36,8 +36,6 @@ public class Level : Scene
 	public List<Tower> AllTowers = new List<Tower>();
 	public List<Bloon> AllBloons = new List<Bloon>();
 	public List<Projectile> AllProjectiles = new List<Projectile>();
-	public event Action<Bloon> BloonAdded;
-	public event Action<Bloon> BloonRemoved;
 
 	public int UpdateMultiplier = 1;
 
@@ -63,8 +61,12 @@ public class Level : Scene
 	public event Action CashChanged;
 	public event Action HealthChanged;
 
+	public event Action<Bloon> BloonAdded;
+	public event Action<Bloon> BloonRemoved;
 	public event Action<Tower> TowerAdded;
 	public event Action<Tower> TowerRemoved;
+	public event Action<Projectile> ProjectileAdded;
+	public event Action<Projectile> ProjectileRemoved;
 
 	public void Initialize()
 	{
@@ -141,6 +143,13 @@ public class Level : Scene
 			Tower tower = AllTowers[i];
 			tower.PrevRot = tower.Rotation;
 			tower.SmoothRotation = false;
+		}
+		for (int i = 0; i < AllProjectiles.Count; i++) // for ProjectileView interpolation only
+		{
+			Projectile proj = AllProjectiles[i];
+			proj.PrevX = proj.X;
+			proj.PrevY = proj.Y;
+			proj.PrevRot = proj.Rotation;
 		}
 
 		RoundTime += delta;
@@ -219,7 +228,7 @@ public class Level : Scene
 		}
 
 		TowerAdded?.Invoke(tower);
-		tower.PrevRot = tower.Rotation; // view only
+		tower.PrevRot = tower.Rotation;
 	}
 
 	public void RemoveTower(Tower tower)
@@ -250,6 +259,12 @@ public class Level : Scene
 	{
 		AddEntity(proj);
 		AllProjectiles.Add(proj);
+
+		proj.PrevX = proj.X;
+		proj.PrevY = proj.Y;
+		proj.PrevRot = proj.Rotation;
+
+		ProjectileAdded?.Invoke(proj);
 	}
 
 	public void RemoveProjectile(Projectile proj)
@@ -260,6 +275,8 @@ public class Level : Scene
 			AllProjectiles.RemoveAt(index);
 			Cull(proj);
 		}
+
+		ProjectileRemoved?.Invoke(proj);
 	}
 
 	public bool IsPlaceable(OccupiedSpace space, bool isBoat = false, bool canPlaceOnTrack = false, bool isAmphibious = false)

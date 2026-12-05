@@ -23,6 +23,10 @@ public class Projectile : Entity
 	public Bloon ForcedTarget; // AS3: §8!C§
 	public HashSet<uint> HitBloons = new HashSet<uint>();
 
+	public double PrevX; // view only
+	public double PrevY; // view only
+	public double PrevRot; // view only
+
 	public void Initialize(ProjectileDef def)
 	{
 		HitBloons.Clear();

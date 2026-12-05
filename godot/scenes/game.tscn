@@ -10,6 +10,7 @@
 [ext_resource type="Script" uid="uid://djh6dehsdso1" path="res://scripts/display/towers/TowerHighlight.cs" id="4_n8ral"]
 [ext_resource type="Script" uid="uid://dj5hpf6pytn4b" path="res://scripts/gui/ingame/InGameMenu.cs" id="4_o8ni1"]
 [ext_resource type="Texture2D" uid="uid://bmn0ag000gmv5" path="res://assets/ui/bottom_panel.svg" id="5_p57ef"]
+[ext_resource type="Script" uid="uid://8l4kt61j1ikc" path="res://scripts/display/projectiles/ProjectileLayer.cs" id="6_66xif"]
 [ext_resource type="Texture2D" uid="uid://ln6lpeyp7xmn" path="res://assets/ui/big_button/default.svg" id="6_kvuet"]
 [ext_resource type="Texture2D" uid="uid://dtk7cjaao34sq" path="res://assets/ui/big_button/outlined.svg" id="7_trtic"]
 [ext_resource type="FontFile" uid="uid://br002hhqta44a" path="res://assets/fonts/oetztype.ttf" id="7_u5sy4"]
@@ -3719,10 +3720,11 @@ shader_parameter/glow_color = Color(0, 0, 0, 0.3)
 shader_parameter/knockout = true
 shader_parameter/scale_blur_with_oversampling = true
 
-[node name="Game" type="Node2D" unique_id=75469830 node_paths=PackedStringArray("_bloonLayer", "_towerLayer", "_inGameMenu")]
+[node name="Game" type="Node2D" unique_id=75469830 node_paths=PackedStringArray("_bloonLayer", "_towerLayer", "_projectileLayer", "_inGameMenu")]
 script = ExtResource("1_458eo")
 _bloonLayer = NodePath("BloonLayer")
 _towerLayer = NodePath("TowerLayer")
+_projectileLayer = NodePath("ProjectileLayer")
 _inGameMenu = NodePath("UILayer/InGameMenu")
 
 [node name="TowerLayer" type="Node2D" parent="." unique_id=2069125850]
@@ -3738,6 +3740,10 @@ script = ExtResource("4_n8ral")
 
 [node name="BloonLayer" type="Node2D" parent="." unique_id=49594363]
 script = ExtResource("2_458eo")
+
+[node name="ProjectileLayer" type="Node2D" parent="." unique_id=2074168924]
+z_index = 4
+script = ExtResource("6_66xif")
 
 [node name="SelectedRange" type="Node2D" parent="." unique_id=1105042998]
 visible = false
