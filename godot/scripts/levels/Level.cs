@@ -212,6 +212,11 @@ public class Level : Scene
 	{
 		Tower tower = new Tower { Owner = owner, Id = id, X = x, Y = y, SpentOn = spentOn, RootId = def.Id, BaseDef = def };
 
+		if (def.Id != TowerFactory.RoadSpikes && def.Id != TowerFactory.Pineapple)
+		{
+			PlaySound(SoundId.Place);
+		}
+
 		tower.Initialize(def, true, unchecked((int)seed));
 		tower.Rotation = rotation;
 
