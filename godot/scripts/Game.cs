@@ -34,13 +34,15 @@ public partial class Game : Node2D
 	public override void _Process(double delta)
 	{
 		_accumulator += Math.Min(delta, TickLength);
-		while (_accumulator >= TickLength)
+		double stepInterval = TickLength / Level.UpdateMultiplier;
+
+		while (_accumulator >= stepInterval)
 		{
 			Level.Process(TickLength);
-			_accumulator -= TickLength;
+			_accumulator -= stepInterval;
 		}
 
-		_alpha = _accumulator / TickLength;
+		_alpha = _accumulator / stepInterval;
 		_bloonLayer.SyncAll(_alpha);
 		_towerLayer.SyncAll(_alpha);
 		_inGameMenu.TowerHighlight.Sync(_towerLayer.GetView(_inGameMenu.TowerHighlight.Tower));

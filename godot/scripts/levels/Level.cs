@@ -143,19 +143,16 @@ public class Level : Scene
 			tower.SmoothRotation = false;
 		}
 
-		for (int tick = 0; tick < UpdateMultiplier; tick++)
+		RoundTime += delta;
+
+		CollisionGrid.Process(delta);
+
+		for (int i = 0; i < AllBloons.Count; i++)
 		{
-			RoundTime += delta;
-
-			CollisionGrid.Process(delta);
-
-			for (int i = 0; i < AllBloons.Count; i++)
-			{
-				AllBloons[i].Process(delta);
-			}
-
-			base.Process(delta);
+			AllBloons[i].Process(delta);
 		}
+
+		base.Process(delta);
 	}
 
 	public void AddBloon(Bloon bloon)
