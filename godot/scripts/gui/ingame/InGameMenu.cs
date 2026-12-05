@@ -64,7 +64,13 @@ public partial class InGameMenu : Control
 		{
 			if (buttonsByName.TryGetValue(def.Button, out TextureButton textureButton) && textureButton is TowerButton button)
 			{
-				button.Pressed += () => Place(def);
+				button.Pressed += () =>
+				{
+					if (button.Valid)
+					{
+						Place(def);
+					}
+				};
 				_towerPickers.Add((button, def));
 			}
 		}
@@ -108,11 +114,14 @@ public partial class InGameMenu : Control
 
 	private void OnPlayButtonPressed()
 	{
+		MaxSound.Instance.Play(SoundId.Select);
 		_level.StartRound();
 	}
 
 	private void OnFastForwardButtonPressed()
 	{
+		MaxSound.Instance.Play(SoundId.Select);
+
 		bool isFastForward = _level.UpdateMultiplier != 3;
 		_level.UpdateMultiplier = isFastForward ? 3 : 1;
 

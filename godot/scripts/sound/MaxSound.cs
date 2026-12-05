@@ -3,6 +3,7 @@ using Godot;
 public enum SoundId
 {
 	Select,
+	NonSelect,
 	Place,
 	Pop1,
 	Pop2,
@@ -42,8 +43,9 @@ public partial class MaxSound : Node
 			player.Finished += () => OnPlayerFinished(index);
 		}
 
-		_streams[(int)SoundId.Select] = GD.Load<AudioStream>("res://assets/audio/sfx/select.mp3");
-		_streams[(int)SoundId.Place] = GD.Load<AudioStream>("res://assets/audio/sfx/place.mp3");
+		_streams[(int)SoundId.Select] = GD.Load<AudioStream>("res://assets/audio/sfx/select.ogg");
+		_streams[(int)SoundId.NonSelect] = GD.Load<AudioStream>("res://assets/audio/sfx/non_select.ogg");
+		_streams[(int)SoundId.Place] = GD.Load<AudioStream>("res://assets/audio/sfx/place.ogg");
 		_streams[(int)SoundId.Pop1] = GD.Load<AudioStream>("res://assets/audio/sfx/pop_1.ogg");
 		_streams[(int)SoundId.Pop2] = GD.Load<AudioStream>("res://assets/audio/sfx/pop_2.ogg");
 		_streams[(int)SoundId.Pop3] = GD.Load<AudioStream>("res://assets/audio/sfx/pop_3.ogg");

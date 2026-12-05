@@ -13,7 +13,7 @@ public class TowerSelectedState : InGameMenuState
 
 	public override void Enter(Message message)
 	{
-		// play select sound
+		MaxSound.Instance.Play(SoundId.Select);
 		Tower = ((GameStateMessage)message).Tower;
 
 		_selectedRange.Position = new Vector2((float)Tower.X, (float)Tower.Y);
