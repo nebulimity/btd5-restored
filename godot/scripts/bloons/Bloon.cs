@@ -59,6 +59,8 @@ public class Bloon : Entity
 	private static readonly double[] RadiusByType = [14.5, 16, 18, 20, 21, 11.5, 11.5, 18.5, 18, 21.5, 21, 37, 56.5, 63];
 	private static readonly double[] RegenRadiusByType = [19, 19, 19, 19, 19, 19, 19, 19, 19, 18.5, 19];
 
+	private static readonly SoundId[] PopSounds = [SoundId.Pop1, SoundId.Pop2, SoundId.Pop3, SoundId.Pop4];
+
 	// sounds and stuff
 
 	public const int WindLayer = 3;
@@ -504,7 +506,7 @@ public class Bloon : Entity
 
 		if (showPop && BurstsThisProcess < 15)
 		{
-			// PopSounds[(wint)Math.Random() * 4].Play();
+			Main.Instance.Level.PlaySound(PopSounds[(int)(Random.Shared.NextDouble() * 4)]);
 			BurstsThisProcess++;
 			double rotation = Random.Shared.NextDouble() * 6.28;
 			Main.Instance.Level.SpawnBurst(X, Y, rotation);

@@ -34,6 +34,8 @@ public partial class Game : Node2D
 		_projectileLayer.Initialize(Level);
 		_burstLayer.Initialize(Level);
 		_inGameMenu.Initialize(Level);
+
+		MaxSound.Instance.Initialize(Level);
 	}
 
 	public override void _Process(double delta)
@@ -62,6 +64,8 @@ public partial class Game : Node2D
 
 	public override void _ExitTree()
 	{
+		MaxSound.Instance.Detach();
+
 		Main.Instance.Level = null;
 	}
 }
