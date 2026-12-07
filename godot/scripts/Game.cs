@@ -1,5 +1,6 @@
 using Godot;
 using System;
+using System.Collections.Generic;
 
 public partial class Game : Node2D
 {
@@ -9,6 +10,9 @@ public partial class Game : Node2D
 	private double _lastMultiplier = 1;
 	const double TickLength = 1.0 / 30.0;
 	private double _alpha;
+
+	private List<AnimatedSprite2D> _mapSprites = new List<AnimatedSprite2D>();
+	private List<AnimationPlayer> _mapPlayers = new List<AnimationPlayer>();
 
 	[Export] private BloonLayer _bloonLayer;
 	[Export] private TowerLayer _towerLayer;
@@ -29,6 +33,15 @@ public partial class Game : Node2D
 		Node2D map = mapScene.Instantiate<Node2D>();
 		AddChild(map);
 
+		foreach (var child in map.FindChildren("*", "AnimatedSprite2D", true))
+		{
+			_mapSprites.Add((AnimatedSprite2D)child);
+		}
+		foreach (var child in map.FindChildren("*", "AnimationPlayer", true))
+		{
+			_mapPlayers.Add((AnimationPlayer)child);
+		}
+
 		_bloonLayer.Initialize(Level);
 		_towerLayer.Initialize(Level);
 		_projectileLayer.Initialize(Level);
@@ -38,12 +51,26 @@ public partial class Game : Node2D
 		MaxSound.Instance.Initialize(Level);
 	}
 
+	private void UpdateMapAnimationSpeed()
+	{
+		foreach (var animSprite in _mapSprites)
+		{
+			animSprite.SpeedScale = Level.UpdateMultiplier;
+		}
+		foreach (var player in _mapPlayers)
+		{
+			player.SpeedScale = Level.UpdateMultiplier;
+		}
+	}
+
 	public override void _Process(double delta)
 	{
 		if (_lastMultiplier != Level.UpdateMultiplier)
 		{
 			_accumulator *= _lastMultiplier / Level.UpdateMultiplier; // prevent a stutter when toggling fast forward
 			_lastMultiplier = Level.UpdateMultiplier;
+
+			UpdateMapAnimationSpeed();
 		}
 
 		_accumulator += Math.Min(delta, TickLength);
