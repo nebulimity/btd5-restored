@@ -84,6 +84,7 @@ public partial class InGameMenu : Control
 		_fastForwardButton.Visible = true;
 		_blueArrowsDefault.Visible = true;
 		_blueArrowsPressed.Visible = false;
+		GetViewport().CallDeferred(Viewport.MethodName.UpdateMouseCursorState); // temp, HACK
 
 		if (_level.WaveIndex + 1 <= _level.EndRound)
 		{
@@ -97,6 +98,7 @@ public partial class InGameMenu : Control
 	{
 		_playButton.Visible = true;
 		_fastForwardButton.Visible = false;
+		GetViewport().CallDeferred(Viewport.MethodName.UpdateMouseCursorState); // temp, HACK
 
 		_level.UpdateMultiplier = 1;
 	}
