@@ -318,7 +318,18 @@ public class Bloon : Entity
 			CollisionCellIndex = currentCellIndex;
 		}
 
-		// if (IsRegen)
+		if (IsRegen)
+		{
+			if (!Iced)
+			{
+				_regenCountdown -= delta;
+				if (_regenCountdown <= 0)
+				{
+					_regenCountdown += _regenInterval;
+					Regenerate();
+				}
+			}
+		}
 
 		//base.Process(delta);
 	}
@@ -633,6 +644,12 @@ public class Bloon : Entity
 		}
 	}
 
+	public override void Destroy()
+	{
+		Type = BloonType.Invalid;
+		Main.Instance.Level.RemoveBloon(this);
+	}
+
 	public void CreateChildren(int count, bool splitZebra)
 	{
 		for (int i = 0; i < count; i++)
@@ -682,10 +699,30 @@ public class Bloon : Entity
 		}
 	}
 
-	public override void Destroy()
+	public void Regenerate()
 	{
-		Type = BloonType.Invalid;
-		Main.Instance.Level.RemoveBloon(this);
+		if (Type < RegenCeiling)
+		{
+			if (Type == BloonType.Pink && WasWhite || Type == BloonType.White)
+			{
+				Type++;
+			}
+			else if (Type == BloonType.Black)
+			{
+				if (RegenCeiling == BloonType.Lead)
+				{
+					++Type;
+				}
+				else
+				{
+					Type += 2;
+				}
+			}
+
+			SetType(++Type);
+			_cashAwarded[(int)Type] = true;
+			HasRegrown = true;
+		}
 	}
 
 	public bool IsInTunnel
