@@ -3778,35 +3778,29 @@ TowerHighlight = NodePath("../../TowerHighlight")
 TowerPlaceView = NodePath("../../TowerPlaceView")
 SelectedRange = NodePath("../../SelectedRange")
 _selectionArea = NodePath("SelectionArea")
-_cashValue = NodePath("SidePanel/UI/Cash/Value")
-_healthValue = NodePath("SidePanel/UI/Health/Value")
-_playButton = NodePath("SidePanel/UI/PlayButton")
-_fastForwardButton = NodePath("SidePanel/UI/FastForwardButton")
-_blueArrowsDefault = NodePath("SidePanel/UI/FastForwardButton/BlueArrowsDefault")
-_blueArrowsPressed = NodePath("SidePanel/UI/FastForwardButton/BlueArrowsPressed")
+_cashValue = NodePath("SidePanel/Cash/Value")
+_healthValue = NodePath("SidePanel/Health/Value")
+_playButton = NodePath("SidePanel/PlayButton")
+_fastForwardButton = NodePath("SidePanel/FastForwardButton")
+_blueArrowsDefault = NodePath("SidePanel/FastForwardButton/BlueArrowsDefault")
+_blueArrowsPressed = NodePath("SidePanel/FastForwardButton/BlueArrowsPressed")
 _roundValue = NodePath("BottomPanel/Default/RoundValue")
 _modeValue = NodePath("BottomPanel/Default/ModeValue")
 _rbeValue = NodePath("BottomPanel/Default/RBEValue")
-_towerButtons = [NodePath("SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/DartTower"), NodePath("SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/TackTower"), NodePath("SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/SniperMonkey"), NodePath("SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/BoomerangTower"), NodePath("SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/NinjaMonkey"), NodePath("SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/BombTower"), NodePath("SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/IceTower"), NodePath("SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/GlueTower"), NodePath("SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/BuccaneerTower"), NodePath("SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/AceTower"), NodePath("SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/SuperTower"), NodePath("SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/WizardTower"), NodePath("SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/VillageTower"), NodePath("SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/FarmTower"), NodePath("SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/MortarTower"), NodePath("SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/DartlingTower"), NodePath("SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/SpikeFactory"), NodePath("SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/MonkeySub")]
+_towerButtons = [NodePath("SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/DartTower"), NodePath("SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/TackTower"), NodePath("SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/SniperMonkey"), NodePath("SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/BoomerangTower"), NodePath("SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/NinjaMonkey"), NodePath("SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/BombTower"), NodePath("SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/IceTower"), NodePath("SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/GlueTower"), NodePath("SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/BuccaneerTower"), NodePath("SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/AceTower"), NodePath("SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/SuperTower"), NodePath("SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/WizardTower"), NodePath("SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/VillageTower"), NodePath("SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/FarmTower"), NodePath("SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/MortarTower"), NodePath("SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/DartlingTower"), NodePath("SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/SpikeFactory"), NodePath("SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/MonkeySub")]
 
-[node name="SelectionArea" type="Control" parent="UILayer/InGameMenu" unique_id=294946457]
+[node name="SidePanel" type="Control" parent="UILayer/InGameMenu" unique_id=1595776714]
 anchors_preset = 0
-offset_right = 700.0
-offset_bottom = 520.0
+offset_left = 700.0
+offset_right = 803.0
+offset_bottom = 523.0
 
-[node name="SidePanel" type="Sprite2D" parent="UILayer/InGameMenu" unique_id=18149238]
-position = Vector2(700, 0)
+[node name="Background" type="Sprite2D" parent="UILayer/InGameMenu/SidePanel" unique_id=18149238]
 texture = ExtResource("4_iywne")
 centered = false
 offset = Vector2(-1.5, -1.5)
 
-[node name="UI" type="Control" parent="UILayer/InGameMenu/SidePanel" unique_id=1595776714]
-layout_mode = 3
-anchors_preset = 0
-offset_right = 103.0
-offset_bottom = 523.0
-
-[node name="PlayButton" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/UI" unique_id=702816261]
+[node name="PlayButton" type="TextureButton" parent="UILayer/InGameMenu/SidePanel" unique_id=702816261]
 layout_mode = 0
 offset_left = -0.05
 offset_top = 450.75
@@ -3817,7 +3811,7 @@ texture_normal = ExtResource("6_kvuet")
 texture_hover = ExtResource("7_trtic")
 texture_click_mask = ExtResource("11_twgab")
 
-[node name="Label" type="Label" parent="UILayer/InGameMenu/SidePanel/UI/PlayButton" unique_id=163411914]
+[node name="Label" type="Label" parent="UILayer/InGameMenu/SidePanel/PlayButton" unique_id=163411914]
 layout_mode = 0
 offset_left = 21.05
 offset_top = 1.25
@@ -3828,17 +3822,17 @@ label_settings = SubResource("LabelSettings_gee14")
 horizontal_alignment = 1
 vertical_alignment = 2
 
-[node name="GreenArrow" type="Sprite2D" parent="UILayer/InGameMenu/SidePanel/UI/PlayButton" unique_id=1701358159]
+[node name="GreenArrow" type="Sprite2D" parent="UILayer/InGameMenu/SidePanel/PlayButton" unique_id=1701358159]
 material = SubResource("ShaderMaterial_264po")
 position = Vector2(32.05, 32.95)
 texture = ExtResource("8_gee14")
 centered = false
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="UILayer/InGameMenu/SidePanel/UI/PlayButton" unique_id=1315148532]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="UILayer/InGameMenu/SidePanel/PlayButton" unique_id=1315148532]
 libraries/ = SubResource("AnimationLibrary_vtaks")
 autoplay = &"arrow"
 
-[node name="FastForwardButton" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/UI" unique_id=733961887]
+[node name="FastForwardButton" type="TextureButton" parent="UILayer/InGameMenu/SidePanel" unique_id=733961887]
 visible = false
 layout_mode = 0
 offset_left = -0.05
@@ -3850,21 +3844,21 @@ texture_normal = ExtResource("6_kvuet")
 texture_hover = ExtResource("7_trtic")
 texture_click_mask = ExtResource("11_twgab")
 
-[node name="BlueArrowsDefault" type="Sprite2D" parent="UILayer/InGameMenu/SidePanel/UI/FastForwardButton" unique_id=1616509918]
+[node name="BlueArrowsDefault" type="Sprite2D" parent="UILayer/InGameMenu/SidePanel/FastForwardButton" unique_id=1616509918]
 material = SubResource("ShaderMaterial_js0lu")
 texture = ExtResource("11_v2yb1")
 centered = false
 metadata/default_texture = ExtResource("11_v2yb1")
 metadata/pressed_texture = ExtResource("12_js0lu")
 
-[node name="BlueArrowsPressed" type="Sprite2D" parent="UILayer/InGameMenu/SidePanel/UI/FastForwardButton" unique_id=1329563849]
+[node name="BlueArrowsPressed" type="Sprite2D" parent="UILayer/InGameMenu/SidePanel/FastForwardButton" unique_id=1329563849]
 visible = false
 texture = ExtResource("12_js0lu")
 centered = false
 metadata/default_texture = ExtResource("11_v2yb1")
 metadata/pressed_texture = ExtResource("12_js0lu")
 
-[node name="Cash" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/UI" unique_id=1988631090]
+[node name="Cash" type="TextureButton" parent="UILayer/InGameMenu/SidePanel" unique_id=1988631090]
 z_index = 1
 layout_mode = 0
 offset_left = 0.9
@@ -3875,7 +3869,7 @@ mouse_default_cursor_shape = 2
 texture_normal = ExtResource("14_trtic")
 texture_hover = ExtResource("15_ir15t")
 
-[node name="Value" type="Label" parent="UILayer/InGameMenu/SidePanel/UI/Cash" unique_id=1593342742]
+[node name="Value" type="Label" parent="UILayer/InGameMenu/SidePanel/Cash" unique_id=1593342742]
 z_index = 5
 z_as_relative = false
 layout_mode = 0
@@ -3887,7 +3881,7 @@ text = "1234567"
 label_settings = SubResource("LabelSettings_ca42v")
 vertical_alignment = 2
 
-[node name="Health" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/UI" unique_id=622140715]
+[node name="Health" type="TextureButton" parent="UILayer/InGameMenu/SidePanel" unique_id=622140715]
 z_index = 1
 layout_mode = 0
 offset_left = 0.75
@@ -3898,7 +3892,7 @@ mouse_default_cursor_shape = 2
 texture_normal = ExtResource("12_rysoc")
 texture_hover = ExtResource("13_ssvqc")
 
-[node name="Value" type="Label" parent="UILayer/InGameMenu/SidePanel/UI/Health" unique_id=2074960684]
+[node name="Value" type="Label" parent="UILayer/InGameMenu/SidePanel/Health" unique_id=2074960684]
 z_index = 5
 z_as_relative = false
 layout_mode = 0
@@ -3910,7 +3904,7 @@ text = "12345"
 label_settings = SubResource("LabelSettings_ca42v")
 vertical_alignment = 2
 
-[node name="SmoothScrollContainer" type="ScrollContainer" parent="UILayer/InGameMenu/SidePanel/UI" unique_id=1098413746]
+[node name="SmoothScrollContainer" type="ScrollContainer" parent="UILayer/InGameMenu/SidePanel" unique_id=1098413746]
 layout_mode = 0
 offset_left = 2.2
 offset_top = 79.9
@@ -3926,14 +3920,14 @@ allow_horizontal_scroll = false
 allow_overdragging = false
 metadata/_custom_type_script = "uid://bgqglerkcylxx"
 
-[node name="MarginContainer" type="MarginContainer" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer" unique_id=743107883]
+[node name="MarginContainer" type="MarginContainer" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer" unique_id=743107883]
 layout_mode = 2
 theme_override_constants/margin_left = -2
 theme_override_constants/margin_top = -2
 theme_override_constants/margin_bottom = 3
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="GridContainer" type="GridContainer" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer" unique_id=1174628144]
+[node name="GridContainer" type="GridContainer" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer" unique_id=1174628144]
 layout_mode = 2
 theme = SubResource("Theme_1kice")
 theme_override_constants/h_separation = -1
@@ -3941,7 +3935,7 @@ theme_override_constants/v_separation = 1
 columns = 2
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="DartTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=1963882556 node_paths=PackedStringArray("_icon")]
+[node name="DartTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=1963882556 node_paths=PackedStringArray("_icon")]
 layout_mode = 2
 mouse_filter = 1
 mouse_default_cursor_shape = 2
@@ -3952,12 +3946,12 @@ script = ExtResource("26_n8ral")
 _icon = NodePath("Icon")
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="Icon" type="Sprite2D" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/DartTower" unique_id=639145932]
+[node name="Icon" type="Sprite2D" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/DartTower" unique_id=639145932]
 material = ExtResource("26_66xif")
 texture = ExtResource("15_264po")
 centered = false
 
-[node name="TackTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=1876199226]
+[node name="TackTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=1876199226]
 layout_mode = 2
 mouse_filter = 1
 disabled = true
@@ -3966,7 +3960,7 @@ texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/TackTower" unique_id=82895329]
+[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/TackTower" unique_id=82895329]
 layout_mode = 0
 offset_left = 10.0
 offset_top = -1.0
@@ -3979,7 +3973,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="SniperMonkey" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=1863157191]
+[node name="SniperMonkey" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=1863157191]
 layout_mode = 2
 mouse_filter = 1
 disabled = true
@@ -3988,7 +3982,7 @@ texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/SniperMonkey" unique_id=505338446]
+[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/SniperMonkey" unique_id=505338446]
 layout_mode = 0
 offset_left = 10.0
 offset_top = -1.0
@@ -4001,7 +3995,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="BoomerangTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=558366408]
+[node name="BoomerangTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=558366408]
 layout_mode = 2
 mouse_filter = 1
 disabled = true
@@ -4010,7 +4004,7 @@ texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/BoomerangTower" unique_id=392707672]
+[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/BoomerangTower" unique_id=392707672]
 layout_mode = 0
 offset_left = 10.0
 offset_top = -1.0
@@ -4023,7 +4017,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="NinjaMonkey" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=1965595735]
+[node name="NinjaMonkey" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=1965595735]
 layout_mode = 2
 mouse_filter = 1
 disabled = true
@@ -4032,7 +4026,7 @@ texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/NinjaMonkey" unique_id=1812318045]
+[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/NinjaMonkey" unique_id=1812318045]
 layout_mode = 0
 offset_left = 10.0
 offset_top = -1.0
@@ -4045,7 +4039,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="BombTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=2136775923]
+[node name="BombTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=2136775923]
 layout_mode = 2
 mouse_filter = 1
 disabled = true
@@ -4054,7 +4048,7 @@ texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/BombTower" unique_id=655113378]
+[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/BombTower" unique_id=655113378]
 layout_mode = 0
 offset_left = 10.0
 offset_top = -1.0
@@ -4067,7 +4061,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="IceTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=20705111]
+[node name="IceTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=20705111]
 layout_mode = 2
 mouse_filter = 1
 disabled = true
@@ -4076,7 +4070,7 @@ texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/IceTower" unique_id=320162886]
+[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/IceTower" unique_id=320162886]
 layout_mode = 0
 offset_left = 10.0
 offset_top = -1.0
@@ -4089,7 +4083,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="GlueTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=1488052486]
+[node name="GlueTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=1488052486]
 layout_mode = 2
 mouse_filter = 1
 disabled = true
@@ -4098,7 +4092,7 @@ texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/GlueTower" unique_id=1835086079]
+[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/GlueTower" unique_id=1835086079]
 layout_mode = 0
 offset_left = 10.0
 offset_top = -1.0
@@ -4111,7 +4105,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="BuccaneerTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=1479445954]
+[node name="BuccaneerTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=1479445954]
 layout_mode = 2
 mouse_filter = 1
 disabled = true
@@ -4120,7 +4114,7 @@ texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/BuccaneerTower" unique_id=307291539]
+[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/BuccaneerTower" unique_id=307291539]
 layout_mode = 0
 offset_left = 10.0
 offset_top = -1.0
@@ -4133,7 +4127,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="AceTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=88032069]
+[node name="AceTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=88032069]
 layout_mode = 2
 mouse_filter = 1
 disabled = true
@@ -4142,7 +4136,7 @@ texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/AceTower" unique_id=260756424]
+[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/AceTower" unique_id=260756424]
 layout_mode = 0
 offset_left = 10.0
 offset_top = -1.0
@@ -4155,7 +4149,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="SuperTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=2098169429]
+[node name="SuperTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=2098169429]
 layout_mode = 2
 mouse_filter = 1
 disabled = true
@@ -4164,7 +4158,7 @@ texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/SuperTower" unique_id=325142591]
+[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/SuperTower" unique_id=325142591]
 layout_mode = 0
 offset_left = 10.0
 offset_top = -1.0
@@ -4177,7 +4171,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="WizardTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=1001875812]
+[node name="WizardTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=1001875812]
 layout_mode = 2
 mouse_filter = 1
 disabled = true
@@ -4186,7 +4180,7 @@ texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/WizardTower" unique_id=1396038875]
+[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/WizardTower" unique_id=1396038875]
 layout_mode = 0
 offset_left = 10.0
 offset_top = -1.0
@@ -4199,7 +4193,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="VillageTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=1812926887]
+[node name="VillageTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=1812926887]
 layout_mode = 2
 mouse_filter = 1
 disabled = true
@@ -4208,7 +4202,7 @@ texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/VillageTower" unique_id=1520503796]
+[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/VillageTower" unique_id=1520503796]
 layout_mode = 0
 offset_left = 10.0
 offset_top = -1.0
@@ -4221,7 +4215,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="FarmTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=1576221389]
+[node name="FarmTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=1576221389]
 layout_mode = 2
 mouse_filter = 1
 disabled = true
@@ -4230,7 +4224,7 @@ texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/FarmTower" unique_id=1009057999]
+[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/FarmTower" unique_id=1009057999]
 layout_mode = 0
 offset_left = 10.0
 offset_top = -1.0
@@ -4243,7 +4237,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="MortarTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=962375264]
+[node name="MortarTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=962375264]
 layout_mode = 2
 mouse_filter = 1
 disabled = true
@@ -4252,7 +4246,7 @@ texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/MortarTower" unique_id=1889034037]
+[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/MortarTower" unique_id=1889034037]
 layout_mode = 0
 offset_left = 10.0
 offset_top = -1.0
@@ -4265,7 +4259,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="DartlingTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=785645918]
+[node name="DartlingTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=785645918]
 layout_mode = 2
 mouse_filter = 1
 disabled = true
@@ -4274,7 +4268,7 @@ texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/DartlingTower" unique_id=1388586586]
+[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/DartlingTower" unique_id=1388586586]
 layout_mode = 0
 offset_left = 10.0
 offset_top = -1.0
@@ -4287,7 +4281,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="SpikeFactory" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=73172947]
+[node name="SpikeFactory" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=73172947]
 layout_mode = 2
 mouse_filter = 1
 disabled = true
@@ -4296,7 +4290,7 @@ texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/SpikeFactory" unique_id=1740369116]
+[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/SpikeFactory" unique_id=1740369116]
 layout_mode = 0
 offset_left = 10.0
 offset_top = -1.0
@@ -4309,7 +4303,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="MonkeySub" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=417394309]
+[node name="MonkeySub" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer" unique_id=417394309]
 layout_mode = 2
 mouse_filter = 1
 disabled = true
@@ -4318,7 +4312,7 @@ texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/UI/SmoothScrollContainer/MarginContainer/GridContainer/MonkeySub" unique_id=1885245537]
+[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/SmoothScrollContainer/MarginContainer/GridContainer/MonkeySub" unique_id=1885245537]
 layout_mode = 0
 offset_left = 10.0
 offset_top = -1.0
@@ -4331,8 +4325,16 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="BottomPanel" type="Node2D" parent="UILayer/InGameMenu" unique_id=1687022566]
-position = Vector2(0, 520)
+[node name="SelectionArea" type="Control" parent="UILayer/InGameMenu" unique_id=294946457]
+anchors_preset = 0
+offset_right = 700.0
+offset_bottom = 520.0
+
+[node name="BottomPanel" type="Control" parent="UILayer/InGameMenu" unique_id=206149403]
+anchors_preset = 0
+anchor_top = 0.8666667
+anchor_bottom = 0.8666667
+metadata/_edit_use_anchors_ = true
 
 [node name="Background" type="Sprite2D" parent="UILayer/InGameMenu/BottomPanel" unique_id=719191743]
 scale = Vector2(1, 1.022)
@@ -4341,7 +4343,6 @@ centered = false
 offset = Vector2(-52.45, -1.5)
 
 [node name="Default" type="Control" parent="UILayer/InGameMenu/BottomPanel" unique_id=47416990]
-layout_mode = 3
 anchors_preset = 0
 offset_left = 1.05
 offset_top = 3.95
@@ -4435,7 +4436,6 @@ text = "999"
 label_settings = SubResource("LabelSettings_8ool0")
 
 [node name="Misc" type="Control" parent="UILayer/InGameMenu/BottomPanel" unique_id=591304579]
-layout_mode = 3
 anchors_preset = 0
 offset_left = 700.55
 offset_top = 2.6
@@ -4516,7 +4516,6 @@ metadata/pressed_outlined = ExtResource("45_458eo")
 
 [node name="UpgradePanel" type="Control" parent="UILayer/InGameMenu/BottomPanel" unique_id=1543204309]
 visible = false
-layout_mode = 3
 anchors_preset = 0
 offset_left = 3.35
 offset_top = 2.95
@@ -5170,6 +5169,6 @@ metadata/_edit_use_anchors_ = true
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1944019081]
 anchor_mode = 0
 
+[connection signal="pressed" from="UILayer/InGameMenu/SidePanel/PlayButton" to="UILayer/InGameMenu" method="OnPlayButtonPressed"]
+[connection signal="pressed" from="UILayer/InGameMenu/SidePanel/FastForwardButton" to="UILayer/InGameMenu" method="OnFastForwardButtonPressed"]
 [connection signal="gui_input" from="UILayer/InGameMenu/SelectionArea" to="UILayer/InGameMenu" method="OnSelectionAreaGuiInput"]
-[connection signal="pressed" from="UILayer/InGameMenu/SidePanel/UI/PlayButton" to="UILayer/InGameMenu" method="OnPlayButtonPressed"]
-[connection signal="pressed" from="UILayer/InGameMenu/SidePanel/UI/FastForwardButton" to="UILayer/InGameMenu" method="OnFastForwardButtonPressed"]
