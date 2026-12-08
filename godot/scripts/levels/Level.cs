@@ -13,7 +13,7 @@ public enum GameMode
 
 public class Level : Scene
 {
-	public int WaveIndex = 24;
+	public int WaveIndex;
 	public int Health;
 	public double Cash;
 
