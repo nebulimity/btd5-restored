@@ -20,6 +20,10 @@ public partial class InGameMenu : Control
 	[Export] private Label _cashValue;
 	[Export] private Label _healthValue;
 
+	[Export] private TextureButton _upArrow;
+	[Export] private TextureButton _downArrow;
+	[Export] private MarginContainer _marginContainer;
+
 	[Export] private TextureButton _playButton;
 	[Export] private TextureButton _fastForwardButton;
 
@@ -32,6 +36,9 @@ public partial class InGameMenu : Control
 
 	[Export] private TextureButton[] _towerButtons;
 	private List<(TowerButton Button, TowerPickerDef Def)> _towerPickers = new();
+
+	private float _targetScrollY;
+	private const float LowestScrollPos = -147;
 
 	public void Initialize(Level level)
 	{
@@ -180,11 +187,51 @@ public partial class InGameMenu : Control
 		}
 	}
 
+	private void OnUpArrowPressed()
+	{
+		MaxSound.Instance.Play(SoundId.Select);
+		_targetScrollY = 0;
+	}
+
+	private void OnDownArrowPressed()
+	{
+		MaxSound.Instance.Play(SoundId.Select);
+		_targetScrollY = LowestScrollPos;
+	}
+
+	private void ScrollBy(float amount)
+	{
+		_targetScrollY = Mathf.Clamp(_targetScrollY + amount, LowestScrollPos, 0);
+	}
+
 	public override void _Process(double delta)
 	{
 		if (_stateMachine.CurrentState is InGameMenuState state)
 		{
 			state.Process(delta);
+		}
+
+		float alpha = (float)(1 - Mathf.Pow(0.5, delta * 30));
+		_marginContainer.Position = new Vector2(_marginContainer.Position.X, Mathf.Lerp(_marginContainer.Position.Y, _targetScrollY, alpha));
+	}
+
+	public override void _Input(InputEvent e)
+	{
+		if (e is InputEventMouseButton mouse && mouse.Pressed)
+		{
+			int speed = Main.IsWeb ? 20 : 60;
+			if (mouse.ButtonIndex == MouseButton.WheelUp)
+			{
+				ScrollBy(mouse.Factor * speed);
+			}
+			else if (mouse.ButtonIndex == MouseButton.WheelDown)
+			{
+				ScrollBy(-mouse.Factor * speed);
+			}
+		}
+		else if (e is InputEventPanGesture pan) // mac & linux (wayland)
+		{
+			ScrollBy(-pan.Delta.Y * 5);
 		}
 	}
 
