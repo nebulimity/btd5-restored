@@ -16,6 +16,7 @@ public partial class Main : Node
 
 	public int BufferWidth = 800;
 	public int BufferHeight = 600;
+	public static bool IsWeb = OS.HasFeature("web");
 
 	public override void _Ready()
 	{
