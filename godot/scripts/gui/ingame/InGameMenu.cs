@@ -231,7 +231,7 @@ public partial class InGameMenu : Control
 		}
 		else if (e is InputEventPanGesture pan) // mac & linux (wayland)
 		{
-			ScrollBy(-pan.Delta.Y * 5);
+			ScrollBy(-pan.Delta.Y * 0.15f);
 		}
 	}
 
