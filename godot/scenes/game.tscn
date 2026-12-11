@@ -241,7 +241,7 @@ shader_parameter/blur_y = 0.0
 font = ExtResource("7_u5sy4")
 font_size = 14
 font_color = Color(0.93333334, 0.8901961, 0.8392157, 1)
-outline_size = 9
+outline_size = 10
 outline_color = Color(0.17254902, 0.10980392, 0.03137255, 1)
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_37s47"]
@@ -271,75 +271,90 @@ outline_size = 9
 outline_color = Color(0.2, 0.2, 0.2, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_7025r"]
-line_spacing = -5.0
+line_spacing = -6.0
 font = ExtResource("7_u5sy4")
 font_color = Color(1, 0.8, 0, 1)
-outline_size = 9
+outline_size = 10
 outline_color = Color(0.17254902, 0.10980392, 0.03137255, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_m4url"]
 line_spacing = 0.0
 font = ExtResource("7_u5sy4")
 font_color = Color(0.99607843, 0.59607846, 0, 1)
-outline_size = 9
+outline_size = 10
 outline_color = Color(0.4392157, 0.21960784, 0.12156863, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_8ool0"]
 font = ExtResource("7_u5sy4")
 font_size = 14
 font_color = Color(0.9607843, 0.94509804, 0.9254902, 1)
-outline_size = 6
+outline_size = 9
 outline_color = Color(0.17254902, 0.10980392, 0.03137255, 1)
 
 [sub_resource type="FontVariation" id="FontVariation_bhx41"]
 base_font = ExtResource("23_bhx41")
+variation_embolden = 0.4
 spacing_glyph = -1
 
 [sub_resource type="LabelSettings" id="LabelSettings_pr1ej"]
 font = SubResource("FontVariation_bhx41")
 font_color = Color(0, 0.6, 1, 1)
-outline_size = 4
+outline_size = 5
 outline_color = Color(0.1882353, 0.2509804, 0.34509805, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_l6q63"]
+line_spacing = -5.0
 font = ExtResource("7_u5sy4")
 font_size = 12
 font_color = Color(0.25882354, 0.6862745, 0.9764706, 1)
-outline_size = 8
+outline_size = 10
 outline_color = Color(0.078431375, 0.25490198, 0.36862746, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_mmvbu"]
 font = ExtResource("7_u5sy4")
 font_size = 12
 font_color = Color(0.48235294, 0.7019608, 0.1254902, 1)
-outline_size = 8
+outline_size = 10
 outline_color = Color(0.1764706, 0.2627451, 0.02745098, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_weeiq"]
 font = ExtResource("7_u5sy4")
 font_size = 12
 font_color = Color(0.9607843, 0.94509804, 0.9254902, 1)
-outline_size = 6
+outline_size = 8
 outline_color = Color(0.17254902, 0.10980392, 0.03137255, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_uxocx"]
 font = ExtResource("7_u5sy4")
 font_size = 10
 font_color = Color(0.8156863, 0.627451, 0.40392157, 1)
-outline_size = 4
+outline_size = 9
 outline_color = Color(0.25490198, 0.16078432, 0.05490196, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_7nv0b"]
-line_spacing = 0.0
+line_spacing = -1.0
 font = ExtResource("7_u5sy4")
 font_size = 12
 font_color = Color(0.9607843, 0.94509804, 0.9254902, 1)
-outline_size = 8
+outline_size = 9
 outline_color = Color(0.17254902, 0.10980392, 0.03137255, 1)
 
-[sub_resource type="LabelSettings" id="LabelSettings_o8oq8"]
-font = ExtResource("7_u5sy4")
+[sub_resource type="FontVariation" id="FontVariation_flashemb6"]
+base_font = ExtResource("7_u5sy4")
+variation_embolden = 0.6
+
+[sub_resource type="LabelSettings" id="LabelSettings_notupg"]
+font = SubResource("FontVariation_flashemb6")
 font_size = 11
+font_color = Color(0.6, 0.6, 0.6, 1)
+
+[sub_resource type="FontVariation" id="FontVariation_flashemb"]
+base_font = ExtResource("7_u5sy4")
+variation_embolden = 0.3
+
+[sub_resource type="LabelSettings" id="LabelSettings_o8oq8"]
+font = SubResource("FontVariation_flashemb")
+font_size = 12
 font_color = Color(0.6, 0.6, 0.6, 1)
 
 [sub_resource type="Animation" id="Animation_mmvbu"]
@@ -403,11 +418,11 @@ _data = {
 &"bought": SubResource("Animation_l6q63")
 }
 
-[sub_resource type="LabelSettings" id="LabelSettings_2iuns"]
+[sub_resource type="LabelSettings" id="LabelSettings_753oq"]
 font = ExtResource("7_u5sy4")
 font_size = 12
-font_color = Color(0.60784316, 0.8352941, 0, 1)
-outline_size = 8
+font_color = Color(0.6117647, 0.8392157, 0, 1)
+outline_size = 9
 outline_color = Color(0.1764706, 0.2627451, 0.02745098, 1)
 
 [sub_resource type="DPITexture" id="DPITexture_7gkqi"]
@@ -3405,13 +3420,6 @@ _source = "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>
        id=\"use1\" /></g></svg>
 "
 
-[sub_resource type="LabelSettings" id="LabelSettings_753oq"]
-font = ExtResource("7_u5sy4")
-font_size = 12
-font_color = Color(0.6117647, 0.8392157, 0, 1)
-outline_size = 8
-outline_color = Color(0.1764706, 0.2627451, 0.02745098, 1)
-
 [sub_resource type="Animation" id="Animation_n8ral"]
 length = 0.001
 tracks/0/type = "value"
@@ -3461,14 +3469,7 @@ shader_parameter/offsets = Vector4(0, 0, 0, 0)
 font = ExtResource("7_u5sy4")
 font_size = 12
 font_color = Color(1, 0, 0, 1)
-outline_size = 8
-outline_color = Color(0.2901961, 0, 0, 1)
-
-[sub_resource type="LabelSettings" id="LabelSettings_2gnni"]
-font = ExtResource("7_u5sy4")
-font_size = 12
-font_color = Color(1, 0, 0, 1)
-outline_size = 8
+outline_size = 9
 outline_color = Color(0.2901961, 0, 0, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_vgxg3"]
@@ -3476,7 +3477,7 @@ line_spacing = -1.0
 font = ExtResource("7_u5sy4")
 font_size = 12
 font_color = Color(0.8, 0.8, 0.8, 1)
-outline_size = 8
+outline_size = 9
 outline_color = Color(0.2, 0.2, 0.2, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_4nbsr"]
@@ -3484,7 +3485,7 @@ line_spacing = -1.0
 font = ExtResource("7_u5sy4")
 font_size = 12
 font_color = Color(0.4862745, 0.7058824, 0.12941177, 1)
-outline_size = 8
+outline_size = 9
 outline_color = Color(0.1764706, 0.2627451, 0.02745098, 1)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_rlhh2"]
@@ -3595,9 +3596,9 @@ metadata/_edit_use_anchors_ = true
 [node name="Label" type="Label" parent="UILayer/InGameMenu/SidePanel/PlayButton" unique_id=163411914]
 layout_mode = 0
 offset_left = 21.05
-offset_top = 1.25
+offset_top = 0.25
 offset_right = 78.1
-offset_bottom = 41.7
+offset_bottom = 40.7
 text = "GO!"
 label_settings = SubResource("LabelSettings_gee14")
 horizontal_alignment = 1
@@ -3655,10 +3656,10 @@ metadata/_edit_use_anchors_ = true
 z_index = 5
 z_as_relative = false
 layout_mode = 0
-offset_left = 23.55
-offset_top = 1.05
-offset_right = 97.7
-offset_bottom = 23.6
+offset_left = 24.1
+offset_top = 0.5
+offset_right = 98.25
+offset_bottom = 23.05
 text = "1234567"
 label_settings = SubResource("LabelSettings_ca42v")
 vertical_alignment = 2
@@ -3679,10 +3680,10 @@ metadata/_edit_use_anchors_ = true
 z_index = 5
 z_as_relative = false
 layout_mode = 0
-offset_left = 23.55
-offset_top = 1.05
-offset_right = 97.7
-offset_bottom = 23.6
+offset_left = 24.25
+offset_top = 0.6
+offset_right = 98.4
+offset_bottom = 23.15
 text = "12345"
 label_settings = SubResource("LabelSettings_ca42v")
 vertical_alignment = 2
@@ -4210,87 +4211,87 @@ offset_bottom = 78.0
 
 [node name="SpecialAgents" type="Label" parent="UILayer/InGameMenu/BottomPanel/Default" unique_id=1134641947]
 layout_mode = 0
-offset_left = 12.25
-offset_top = 2.5
-offset_right = 76.1
-offset_bottom = 49.5
+offset_left = 13.95
+offset_top = 5.05
+offset_right = 77.8
+offset_bottom = 52.05
 text = "Special
 Agents"
 label_settings = SubResource("LabelSettings_7025r")
 
 [node name="Round" type="Label" parent="UILayer/InGameMenu/BottomPanel/Default" unique_id=1126107485]
 layout_mode = 0
-offset_left = -1.0
-offset_top = 51.0
-offset_right = 61.95
-offset_bottom = 75.8
+offset_left = 2.95
+offset_top = 53.05
+offset_right = 65.9
+offset_bottom = 77.85
 text = "Round"
 label_settings = SubResource("LabelSettings_m4url")
 horizontal_alignment = 2
 
 [node name="RoundValue" type="Label" parent="UILayer/InGameMenu/BottomPanel/Default" unique_id=1278775506]
 layout_mode = 0
-offset_left = 64.5
-offset_top = 52.5
-offset_right = 139.5
-offset_bottom = 75.05
+offset_left = 67.95
+offset_top = 55.05
+offset_right = 142.95
+offset_bottom = 77.6
 text = "12345678"
 label_settings = SubResource("LabelSettings_8ool0")
 
 [node name="Mode" type="Label" parent="UILayer/InGameMenu/BottomPanel/Default" unique_id=442717442]
 layout_mode = 0
-offset_left = 153.95
-offset_top = 50.5
-offset_right = 205.95
-offset_bottom = 75.3
+offset_left = 154.95
+offset_top = 53.05
+offset_right = 206.95
+offset_bottom = 77.85
 text = "Mode"
 label_settings = SubResource("LabelSettings_m4url")
 horizontal_alignment = 1
 
 [node name="ModeValue" type="Label" parent="UILayer/InGameMenu/BottomPanel/Default" unique_id=1450418430]
 layout_mode = 0
-offset_left = 210.05
-offset_top = 52.0
-offset_right = 314.0
-offset_bottom = 75.55
+offset_left = 211.95
+offset_top = 54.05
+offset_right = 315.9
+offset_bottom = 77.6
 text = "fdsfd"
 label_settings = SubResource("LabelSettings_8ool0")
 
 [node name="RBE" type="Label" parent="UILayer/InGameMenu/BottomPanel/Default" unique_id=1495599528]
 layout_mode = 0
-offset_left = 313.95
-offset_top = 50.5
-offset_right = 355.30002
-offset_bottom = 75.3
+offset_left = 316.95
+offset_top = 53.05
+offset_right = 358.3
+offset_bottom = 77.85
 text = "RBE"
 label_settings = SubResource("LabelSettings_m4url")
 horizontal_alignment = 2
 
 [node name="RBEValue" type="Label" parent="UILayer/InGameMenu/BottomPanel/Default" unique_id=754540442]
 layout_mode = 0
-offset_left = 362.45
-offset_top = 52.0
-offset_right = 437.45
-offset_bottom = 75.55
+offset_left = 364.95
+offset_top = 54.05
+offset_right = 439.95
+offset_bottom = 77.6
 text = "1234567"
 label_settings = SubResource("LabelSettings_8ool0")
 
 [node name="Rank" type="Label" parent="UILayer/InGameMenu/BottomPanel/Default" unique_id=928219076]
 layout_mode = 0
-offset_left = 427.95
-offset_top = 51.0
-offset_right = 476.90002
-offset_bottom = 75.8
+offset_left = 430.95
+offset_top = 53.05
+offset_right = 479.9
+offset_bottom = 77.85
 text = "Rank"
 label_settings = SubResource("LabelSettings_m4url")
 horizontal_alignment = 2
 
 [node name="RankValue" type="Label" parent="UILayer/InGameMenu/BottomPanel/Default" unique_id=1583875818]
 layout_mode = 0
-offset_left = 481.95
-offset_top = 53.0
-offset_right = 519.45
-offset_bottom = 76.55
+offset_left = 483.95
+offset_top = 55.05
+offset_right = 521.45
+offset_bottom = 78.6
 text = "999"
 label_settings = SubResource("LabelSettings_8ool0")
 
@@ -4324,10 +4325,10 @@ texture_click_mask = ExtResource("31_nepv3")
 
 [node name="Label" type="Label" parent="UILayer/InGameMenu/BottomPanel/Misc/Default/SaveButton" unique_id=488412549]
 layout_mode = 0
-offset_left = 7.300003
-offset_top = 14.400002
-offset_right = 58.200005
-offset_bottom = 39.350002
+offset_left = 5.8
+offset_top = 14.9
+offset_right = 56.7
+offset_bottom = 39.85
 rotation = -0.1308997
 text = "SAVE"
 label_settings = SubResource("LabelSettings_pr1ej")
@@ -4373,6 +4374,11 @@ metadata/pressed_texture = ExtResource("44_oaba0")
 metadata/default_outlined = ExtResource("27_v2yb1")
 metadata/pressed_outlined = ExtResource("45_458eo")
 
+[node name="CancelBuy" type="Control" parent="UILayer/InGameMenu/BottomPanel/Misc" unique_id=656181847]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
 [node name="UpgradePanel" type="Control" parent="UILayer/InGameMenu/BottomPanel" unique_id=1543204309]
 visible = false
 anchors_preset = 0
@@ -4383,29 +4389,29 @@ offset_bottom = 77.0
 
 [node name="TowerName" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel" unique_id=1022768758]
 layout_mode = 0
-offset_left = 83.26
-offset_top = -0.49
-offset_right = 246.31
-offset_bottom = 36.81
+offset_left = 82.65
+offset_top = 0.05
+offset_right = 245.7
+offset_bottom = 37.35
 text = "Dart Monkey"
 label_settings = SubResource("LabelSettings_l6q63")
 
 [node name="PopCount" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel" unique_id=1334032059]
 layout_mode = 0
-offset_left = 83.26
-offset_top = 24.51
-offset_right = 156.26
-offset_bottom = 44.16
+offset_left = 83.65
+offset_top = 25.05
+offset_right = 156.65
+offset_bottom = 44.7
 text = "Pop Count"
 label_settings = SubResource("LabelSettings_mmvbu")
 vertical_alignment = 1
 
 [node name="Count" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/PopCount" unique_id=995886537]
 layout_mode = 0
-offset_left = 75.0
-offset_top = 3.0
-offset_right = 158.5
-offset_bottom = 22.899998
+offset_left = 72.0
+offset_top = 2.0
+offset_right = 155.5
+offset_bottom = 21.9
 text = "0"
 label_settings = SubResource("LabelSettings_weeiq")
 
@@ -4433,10 +4439,10 @@ texture_hover = ExtResource("41_q8j3a")
 
 [node name="Text" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/First" unique_id=369645202]
 layout_mode = 0
-offset_left = 10.0
-offset_top = 7.0
-offset_right = 50.0
-offset_bottom = 30.0
+offset_left = 9.15
+offset_top = 6.6
+offset_right = 49.15
+offset_bottom = 29.6
 text = "FIRST"
 label_settings = SubResource("LabelSettings_uxocx")
 horizontal_alignment = 1
@@ -4454,10 +4460,10 @@ texture_hover = ExtResource("41_q8j3a")
 
 [node name="Text" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Last" unique_id=1621970747]
 layout_mode = 0
-offset_left = 8.0
-offset_top = 7.0
-offset_right = 48.0
-offset_bottom = 30.0
+offset_left = 6.2
+offset_top = 6.6
+offset_right = 46.2
+offset_bottom = 29.6
 text = "LAST"
 label_settings = SubResource("LabelSettings_uxocx")
 horizontal_alignment = 1
@@ -4475,10 +4481,10 @@ texture_hover = ExtResource("41_q8j3a")
 
 [node name="Text" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Close" unique_id=1679822858]
 layout_mode = 0
-offset_left = 9.0
-offset_top = 7.0
-offset_right = 49.0
-offset_bottom = 30.0
+offset_left = 8.25
+offset_top = 6.6
+offset_right = 48.25
+offset_bottom = 29.6
 text = "CLOSE"
 label_settings = SubResource("LabelSettings_uxocx")
 horizontal_alignment = 1
@@ -4496,10 +4502,10 @@ texture_hover = ExtResource("41_q8j3a")
 
 [node name="Text" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Strong" unique_id=1310383708]
 layout_mode = 0
-offset_left = 7.0
-offset_top = 7.0
-offset_right = 51.0
-offset_bottom = 30.0
+offset_left = 6.3
+offset_top = 6.6
+offset_right = 50.3
+offset_bottom = 29.6
 text = "STRONG"
 label_settings = SubResource("LabelSettings_uxocx")
 horizontal_alignment = 1
@@ -4517,10 +4523,10 @@ texture_hover = ExtResource("43_7ixpq")
 
 [node name="Text" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Sell" unique_id=764375705]
 layout_mode = 0
-offset_left = 4.9999847
-offset_top = 5.0
-offset_right = 70.99997
-offset_bottom = 42.0
+offset_left = 5.05
+offset_top = 4.3
+offset_right = 71.05
+offset_bottom = 41.3
 text = "SELL FOR $327"
 label_settings = SubResource("LabelSettings_7nv0b")
 horizontal_alignment = 1
@@ -4550,28 +4556,28 @@ texture = ExtResource("44_bk1p3")
 
 [node name="NotUpgraded" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/PreviousUpgrade/NotUpgraded" unique_id=225206140]
 layout_mode = 0
-offset_left = 4.450012
-offset_top = 3.0
-offset_right = 89.45001
-offset_bottom = 26.0
+offset_left = 5.05
+offset_top = 3.45
+offset_right = 90.05
+offset_bottom = 26.45
 text = "Not Upgraded"
-label_settings = SubResource("LabelSettings_o8oq8")
+label_settings = SubResource("LabelSettings_notupg")
 
 [node name="Path" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/PreviousUpgrade/NotUpgraded" unique_id=1688917271]
 layout_mode = 0
-offset_left = 4.450012
-offset_top = 47.0
-offset_right = 89.45001
-offset_bottom = 70.0
+offset_left = 4.05
+offset_top = 48.45
+offset_right = 89.05
+offset_bottom = 71.45
 text = "PATH"
 label_settings = SubResource("LabelSettings_o8oq8")
 
 [node name="PathNumber" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/PreviousUpgrade/NotUpgraded" unique_id=564929175]
 layout_mode = 0
-offset_left = 42.450012
-offset_top = 47.0
-offset_right = 75.45001
-offset_bottom = 70.0
+offset_left = 42.05
+offset_top = 48.45
+offset_right = 75.05
+offset_bottom = 71.45
 text = "1"
 label_settings = SubResource("LabelSettings_o8oq8")
 
@@ -4603,12 +4609,12 @@ libraries/ = SubResource("AnimationLibrary_sxt1d")
 
 [node name="Bought" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/PreviousUpgrade/Bought" unique_id=343986834]
 layout_mode = 0
-offset_left = 6.450012
-offset_top = 3.0
-offset_right = 91.45001
-offset_bottom = 26.0
+offset_left = 8.05
+offset_top = 4.45
+offset_right = 93.05
+offset_bottom = 27.45
 text = "BOUGHT"
-label_settings = SubResource("LabelSettings_2iuns")
+label_settings = SubResource("LabelSettings_753oq")
 
 [node name="TierBar" type="Control" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/PreviousUpgrade" unique_id=1478499570]
 anchors_preset = 0
@@ -4643,10 +4649,10 @@ position = Vector2(54.75, 36)
 
 [node name="Buy" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/Buy/Button" unique_id=734426365]
 layout_mode = 0
-offset_left = 17.0
-offset_top = 6.0
-offset_right = 57.0
-offset_bottom = 29.0
+offset_left = 17.5
+offset_top = 7.0
+offset_right = 57.5
+offset_bottom = 30.0
 rotation = -0.1308997
 text = "BUY"
 label_settings = SubResource("LabelSettings_753oq")
@@ -4654,10 +4660,10 @@ horizontal_alignment = 2
 
 [node name="Cost" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/Buy/Button" unique_id=1085326338]
 layout_mode = 0
-offset_left = 24.0
-offset_top = 55.0
-offset_right = 96.0
-offset_bottom = 78.0
+offset_left = 24.55
+offset_top = 55.45
+offset_right = 96.55
+offset_bottom = 78.45
 text = "$140"
 label_settings = SubResource("LabelSettings_753oq")
 horizontal_alignment = 1
@@ -4686,9 +4692,9 @@ position = Vector2(54.75, 36)
 
 [node name="CantAfford" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/CantAfford/Button" unique_id=1050464135]
 layout_mode = 0
-offset_left = 11.0
+offset_left = 10.75
 offset_top = 10.0
-offset_right = 102.0
+offset_right = 101.75
 offset_bottom = 33.0
 rotation = -0.1308997
 text = "CANT AFFORD"
@@ -4697,12 +4703,12 @@ horizontal_alignment = 2
 
 [node name="Cost" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/CantAfford/Button" unique_id=2074894937]
 layout_mode = 0
-offset_left = 24.0
-offset_top = 55.0
-offset_right = 96.0
-offset_bottom = 78.0
+offset_left = 24.55
+offset_top = 55.45
+offset_right = 96.55
+offset_bottom = 78.45
 text = "$140"
-label_settings = SubResource("LabelSettings_2gnni")
+label_settings = SubResource("LabelSettings_s0g06")
 horizontal_alignment = 1
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/CantAfford/Button" unique_id=1796855648]
@@ -4725,10 +4731,10 @@ texture_normal = ExtResource("50_xbak0")
 
 [node name="PathClosed" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/PathClosed/Button" unique_id=1812058429]
 layout_mode = 0
-offset_left = 20.0
-offset_top = 17.0
-offset_right = 92.0
-offset_bottom = 74.0
+offset_left = 20.75
+offset_top = 18.0
+offset_right = 92.75
+offset_bottom = 75.0
 rotation = -0.1308997
 text = "UPGRADE PATH CLOSED"
 label_settings = SubResource("LabelSettings_vgxg3")
@@ -4752,10 +4758,10 @@ texture_normal = ExtResource("52_3x28f")
 
 [node name="PathClosed" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/MaxUpgrades/Button" unique_id=1054781961]
 layout_mode = 0
-offset_left = 17.0
-offset_top = 19.0
-offset_right = 89.0
-offset_bottom = 76.0
+offset_left = 17.5
+offset_top = 21.0
+offset_right = 89.5
+offset_bottom = 78.0
 rotation = -0.1308997
 text = "MAX UPGRADES"
 label_settings = SubResource("LabelSettings_4nbsr")
@@ -4785,28 +4791,28 @@ texture = ExtResource("44_bk1p3")
 
 [node name="NotUpgraded" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/PreviousUpgrade/NotUpgraded" unique_id=1062822367]
 layout_mode = 0
-offset_left = 4.450012
-offset_top = 3.0
-offset_right = 89.45001
-offset_bottom = 26.0
+offset_left = 5.0
+offset_top = 3.45
+offset_right = 90.0
+offset_bottom = 26.45
 text = "Not Upgraded"
-label_settings = SubResource("LabelSettings_o8oq8")
+label_settings = SubResource("LabelSettings_notupg")
 
 [node name="Path" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/PreviousUpgrade/NotUpgraded" unique_id=743182641]
 layout_mode = 0
-offset_left = 4.450012
-offset_top = 47.0
-offset_right = 89.45001
-offset_bottom = 70.0
+offset_left = 4.0
+offset_top = 48.45
+offset_right = 89.0
+offset_bottom = 71.45
 text = "PATH"
 label_settings = SubResource("LabelSettings_o8oq8")
 
 [node name="PathNumber" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/PreviousUpgrade/NotUpgraded" unique_id=434909750]
 layout_mode = 0
-offset_left = 42.450012
-offset_top = 47.0
-offset_right = 75.45001
-offset_bottom = 70.0
+offset_left = 42.0
+offset_top = 48.45
+offset_right = 75.0
+offset_bottom = 71.45
 text = "2"
 label_settings = SubResource("LabelSettings_o8oq8")
 
@@ -4838,12 +4844,12 @@ libraries/ = SubResource("AnimationLibrary_sxt1d")
 
 [node name="Bought" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/PreviousUpgrade/Bought" unique_id=1314134383]
 layout_mode = 0
-offset_left = 6.450012
-offset_top = 3.0
-offset_right = 91.45001
-offset_bottom = 26.0
+offset_left = 8.0
+offset_top = 4.45
+offset_right = 93.0
+offset_bottom = 27.45
 text = "BOUGHT"
-label_settings = SubResource("LabelSettings_2iuns")
+label_settings = SubResource("LabelSettings_753oq")
 
 [node name="TierBar" type="Control" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/PreviousUpgrade" unique_id=1888422513]
 anchors_preset = 0
@@ -4878,10 +4884,10 @@ position = Vector2(54.75, 36)
 
 [node name="Buy" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/Buy/Button" unique_id=917585071]
 layout_mode = 0
-offset_left = 17.0
-offset_top = 6.0
-offset_right = 57.0
-offset_bottom = 29.0
+offset_left = 17.5
+offset_top = 7.0
+offset_right = 57.5
+offset_bottom = 30.0
 rotation = -0.1308997
 text = "BUY"
 label_settings = SubResource("LabelSettings_753oq")
@@ -4889,10 +4895,10 @@ horizontal_alignment = 2
 
 [node name="Cost" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/Buy/Button" unique_id=1311048256]
 layout_mode = 0
-offset_left = 24.0
-offset_top = 55.0
-offset_right = 96.0
-offset_bottom = 78.0
+offset_left = 24.5
+offset_top = 55.45
+offset_right = 96.5
+offset_bottom = 78.45
 text = "$140"
 label_settings = SubResource("LabelSettings_753oq")
 horizontal_alignment = 1
@@ -4921,9 +4927,9 @@ position = Vector2(54.75, 36)
 
 [node name="CantAfford" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/CantAfford/Button" unique_id=472509286]
 layout_mode = 0
-offset_left = 11.0
+offset_left = 10.75
 offset_top = 10.0
-offset_right = 102.0
+offset_right = 101.75
 offset_bottom = 33.0
 rotation = -0.1308997
 text = "CANT AFFORD"
@@ -4932,12 +4938,12 @@ horizontal_alignment = 2
 
 [node name="Cost" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/CantAfford/Button" unique_id=525878555]
 layout_mode = 0
-offset_left = 24.0
-offset_top = 55.0
-offset_right = 96.0
-offset_bottom = 78.0
+offset_left = 24.5
+offset_top = 55.45
+offset_right = 96.5
+offset_bottom = 78.45
 text = "$140"
-label_settings = SubResource("LabelSettings_2gnni")
+label_settings = SubResource("LabelSettings_s0g06")
 horizontal_alignment = 1
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/CantAfford/Button" unique_id=795517160]
@@ -4960,10 +4966,10 @@ texture_normal = ExtResource("50_xbak0")
 
 [node name="PathClosed" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/PathClosed/Button" unique_id=854847710]
 layout_mode = 0
-offset_left = 20.0
-offset_top = 17.0
-offset_right = 92.0
-offset_bottom = 74.0
+offset_left = 20.75
+offset_top = 18.0
+offset_right = 92.75
+offset_bottom = 75.0
 rotation = -0.1308997
 text = "UPGRADE PATH CLOSED"
 label_settings = SubResource("LabelSettings_vgxg3")
@@ -4987,10 +4993,10 @@ texture_normal = ExtResource("52_3x28f")
 
 [node name="PathClosed" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/MaxUpgrades/Button" unique_id=518580514]
 layout_mode = 0
-offset_left = 17.0
-offset_top = 19.0
-offset_right = 89.0
-offset_bottom = 76.0
+offset_left = 17.5
+offset_top = 21.0
+offset_right = 89.5
+offset_bottom = 78.0
 rotation = -0.1308997
 text = "MAX UPGRADES"
 label_settings = SubResource("LabelSettings_4nbsr")
