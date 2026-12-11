@@ -5,7 +5,7 @@ The original **Flash** version of _Bloons TD 5_ ported to Godot 4!
 The main goal of this project is to bring back the old vector artwork that was sadly scrapped in favor of the new png art for the Steam/mobile version of BTD5. It also aims to have some extra quality-of-life features and much better performance than the original flash version.
 
 > [!WARNING]
-> **This is the `csharp` branch: a work-in-progress rewrite in C#.** It is not playable yet.
+> **This is the `csharp` branch: a work-in-progress rewrite in C#.**
 
 ## Why rewrite?
 
