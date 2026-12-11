@@ -27,6 +27,9 @@ public partial class InGameMenu : Control
 	[Export] private TextureButton _playButton;
 	[Export] private TextureButton _fastForwardButton;
 
+	[Export] public Control MiscDefault;
+	[Export] public Control MiscCancelBuy;
+
 	[Export] private Sprite2D _blueArrowsDefault;
 	[Export] private Sprite2D _blueArrowsPressed;
 
@@ -136,6 +139,11 @@ public partial class InGameMenu : Control
 
 		_blueArrowsDefault.Visible = !isFastForward;
 		_blueArrowsPressed.Visible = isFastForward;
+	}
+
+	private void OnCancelButtonPressed()
+	{
+		Cancel();
 	}
 
 	public void Cancel()
