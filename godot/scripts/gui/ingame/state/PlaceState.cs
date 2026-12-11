@@ -37,12 +37,16 @@ public class PlaceState : InGameMenuState
 
 		Menu.TowerPlaceView.ShowView(_pickerDef.Tower, _occupiedSpace, _rotation);
 		Menu.SetHandCursor(true);
+		Menu.MiscDefault.Visible = false;
+		Menu.MiscCancelBuy.Visible = true;
 	}
 
 	public override void Exit()
 	{
 		Menu.TowerPlaceView.HideView();
 		Menu.SetHandCursor(false);
+		Menu.MiscDefault.Visible = true;
+		Menu.MiscCancelBuy.Visible = false;
 	}
 
 	public override State HandleMessage(Message message)
