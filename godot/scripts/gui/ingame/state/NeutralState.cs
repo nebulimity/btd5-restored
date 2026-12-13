@@ -19,6 +19,14 @@ public class NeutralState : InGameMenuState
 
 	}
 
+	public override void Process(double delta)
+	{
+		if (ChildState.CurrentState is InGameMenuState state)
+		{
+			state.Process(delta);
+		}
+	}
+
 	public override void Exit()
 	{
 		if (_minTower != null)

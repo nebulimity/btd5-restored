@@ -37,6 +37,9 @@ public partial class InGameMenu : Control
 	[Export] private Label _modeValue;
 	[Export] private Label _rbeValue;
 
+	[Export] public TowerSelectedPanel TowerSelectedPanel { get; private set; }
+	[Export] public Control DefaultPanel { get; private set; }
+
 	[Export] private TextureButton[] _towerButtons;
 	private List<(TowerButton Button, TowerPickerDef Def)> _towerPickers = new();
 

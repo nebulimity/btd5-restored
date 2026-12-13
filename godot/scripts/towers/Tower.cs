@@ -24,6 +24,7 @@ public class Tower : Entity
     public OccupiedSpace OccupiedSpace;
 
     public double SpentOn;
+    public bool CanSell = true;
     public int PopCount;
 
     public Immunities TargetMask;
@@ -59,6 +60,8 @@ public class Tower : Entity
     public double SmoothRotationFrom; // view only
     public bool SmoothRotation; // view only
     private const double RotationSnapThreshold = 25 * Math.PI / 180; // view only
+
+    public event Action Modified;
 
     public void Initialize(TowerDef def, bool updateBase = true, int seed = -1)
     {
@@ -178,6 +181,8 @@ public class Tower : Entity
                 TargetMask |= maskFlag;
             }
         }
+
+        Modified?.Invoke();
     }
 
     public bool IsSubmerged // AS3: §8!1§
@@ -425,7 +430,8 @@ public class Tower : Entity
     {
         ChildTowers ??= new List<Tower>();
         ChildTowers.Add(tower);
-        // TODO: ApplyPlatformEffects(tower); CanSell = false;
+        // TODO: ApplyPlatformEffects(tower); 
+        CanSell = false;
     }
 
     public bool IfRemovedChildTower(Tower tower)
@@ -443,5 +449,6 @@ public class Tower : Entity
     public void AddPops(int popCount) // AS3: §]!&§
     {
         PopCount += popCount;
+        Modified?.Invoke();
     }
 }

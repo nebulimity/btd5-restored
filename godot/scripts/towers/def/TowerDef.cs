@@ -10,6 +10,8 @@ public enum TerrainChange : uint
 public class TowerDef
 {
 	public string Id { get; set; }
+	public string Label { get; set; }
+	public string DetailSmall { get; set; }
 
 	public string OccupiedSpace { get; set; }
 	public double RangeOfVisibility { get; set; }

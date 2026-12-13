@@ -47,7 +47,7 @@
 [ext_resource type="BitMap" uid="uid://dl5xgg2c5oxnc" path="res://assets/ui/sfx/mask.svg" id="35_7025r"]
 [ext_resource type="Shader" uid="uid://hhv72h2rxkuo" path="res://shaders/adjust_color.gdshader" id="38_nepv3"]
 [ext_resource type="Texture2D" uid="uid://ba887eda0iv3b" path="res://assets/ui/upgrade_panel/background.svg" id="38_pf7vy"]
-[ext_resource type="Texture2D" uid="uid://qqpkgd4alwir" path="res://assets/ui/upgrade_panel/play_ui/dart_monkey.svg" id="39_o8ni1"]
+[ext_resource type="Texture2D" uid="uid://qqpkgd4alwir" path="res://assets/play_ui/dart_monkey.svg" id="39_o8ni1"]
 [ext_resource type="Texture2D" uid="uid://b0bs8ggro2e8o" path="res://assets/ui/upgrade_panel/target_priority/default.svg" id="40_3hbvx"]
 [ext_resource type="Texture2D" uid="uid://cfutrdkf1dwbo" path="res://assets/ui/sfx/off/default.svg" id="40_05nbr"]
 [ext_resource type="Texture2D" uid="uid://bjur1rvi756u5" path="res://assets/ui/sfx/off/outlined.svg" id="41_0sl42"]
@@ -65,6 +65,7 @@
 [ext_resource type="Texture2D" uid="uid://cucu8hytg4w47" path="res://assets/ui/cancel_button/default.svg" id="49_mmvbu"]
 [ext_resource type="Texture2D" uid="uid://bpxu5eapwbc2w" path="res://assets/ui/cancel_button/outlined.svg" id="50_weeiq"]
 [ext_resource type="Texture2D" uid="uid://n2cfvspghp2k" path="res://assets/ui/upgrade_panel/upgrade_button/cantbuy.svg" id="50_xbak0"]
+[ext_resource type="Script" uid="uid://q0merynkklw1" path="res://scripts/gui/ingame/TowerSelectedPanel.cs" id="51_weeiq"]
 [ext_resource type="Texture2D" uid="uid://d2kiggkg6xd6d" path="res://assets/ui/upgrade_panel/upgrade_button/max.svg" id="52_3x28f"]
 [ext_resource type="Shader" uid="uid://ctwq824fqpe0c" path="res://shaders/glow/glow.gdshader" id="62_0rmfi"]
 
@@ -318,6 +319,19 @@ font_color = Color(1, 0, 0, 1)
 outline_size = 8
 outline_color = Color(0.2901961, 0, 0, 1)
 
+[sub_resource type="LabelSettings" id="LabelSettings_3x338"]
+font = ExtResource("7_u5sy4")
+font_size = 10
+font_color = Color(0.8156863, 0.627451, 0.40392157, 1)
+outline_size = 5
+outline_color = Color(0.25490198, 0.16078432, 0.05490196, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_7gkqi"]
+font = ExtResource("7_u5sy4")
+font_size = 10
+outline_size = 5
+outline_color = Color(0.25490198, 0.16078432, 0.05490196, 1)
+
 [sub_resource type="LabelSettings" id="LabelSettings_l6q63"]
 line_spacing = -5.0
 font = ExtResource("7_u5sy4")
@@ -337,14 +351,14 @@ outline_color = Color(0.1764706, 0.2627451, 0.02745098, 1)
 font = ExtResource("7_u5sy4")
 font_size = 12
 font_color = Color(0.9607843, 0.94509804, 0.9254902, 1)
-outline_size = 8
+outline_size = 5
 outline_color = Color(0.17254902, 0.10980392, 0.03137255, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_uxocx"]
 font = ExtResource("7_u5sy4")
 font_size = 10
 font_color = Color(0.8156863, 0.627451, 0.40392157, 1)
-outline_size = 9
+outline_size = 5
 outline_color = Color(0.25490198, 0.16078432, 0.05490196, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_7nv0b"]
@@ -3562,7 +3576,7 @@ script = ExtResource("3_3hbvx")
 
 [node name="UILayer" type="CanvasLayer" parent="." unique_id=1834070986]
 
-[node name="InGameMenu" type="Control" parent="UILayer" unique_id=54588509 node_paths=PackedStringArray("TowerHighlight", "TowerPlaceView", "SelectedRange", "_selectionArea", "_cashValue", "_healthValue", "_upArrow", "_downArrow", "_marginContainer", "_playButton", "_fastForwardButton", "MiscDefault", "MiscCancelBuy", "_blueArrowsDefault", "_blueArrowsPressed", "_roundValue", "_modeValue", "_rbeValue", "_towerButtons")]
+[node name="InGameMenu" type="Control" parent="UILayer" unique_id=54588509 node_paths=PackedStringArray("TowerHighlight", "TowerPlaceView", "SelectedRange", "_selectionArea", "_cashValue", "_healthValue", "_upArrow", "_downArrow", "_marginContainer", "_playButton", "_fastForwardButton", "MiscDefault", "MiscCancelBuy", "_blueArrowsDefault", "_blueArrowsPressed", "_roundValue", "_modeValue", "_rbeValue", "TowerSelectedPanel", "DefaultPanel", "_towerButtons")]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 800.0
@@ -3586,6 +3600,8 @@ _blueArrowsPressed = NodePath("SidePanel/FastForwardButton/BlueArrowsPressed")
 _roundValue = NodePath("BottomPanel/Default/RoundValue")
 _modeValue = NodePath("BottomPanel/Default/ModeValue")
 _rbeValue = NodePath("BottomPanel/Default/RBEValue")
+TowerSelectedPanel = NodePath("BottomPanel/TowerSelectedPanel")
+DefaultPanel = NodePath("BottomPanel/Default")
 _towerButtons = [NodePath("SidePanel/TowerButtons/List/MarginContainer/GridContainer/DartTower")]
 
 [node name="SidePanel" type="Control" parent="UILayer/InGameMenu" unique_id=1595776714]
@@ -4428,15 +4444,31 @@ text = "(ESC)"
 label_settings = SubResource("LabelSettings_1eyxk")
 horizontal_alignment = 2
 
-[node name="UpgradePanel" type="Control" parent="UILayer/InGameMenu/BottomPanel" unique_id=1543204309]
+[node name="TowerSelectedPanel" type="Control" parent="UILayer/InGameMenu/BottomPanel" unique_id=1543204309 node_paths=PackedStringArray("TowerName", "PopCount", "Detail", "First", "Last", "Close", "Strong", "FirstLabel", "LastLabel", "CloseLabel", "StrongLabel", "Sell", "SellText")]
 visible = false
 anchors_preset = 0
 offset_left = 3.35
 offset_top = 2.95
 offset_right = 702.3
 offset_bottom = 77.0
+script = ExtResource("51_weeiq")
+TowerName = NodePath("TowerName")
+PopCount = NodePath("PopCount/Count")
+Detail = NodePath("DetailView/Detail")
+TargetLabelDefault = SubResource("LabelSettings_3x338")
+TargetLabelSelected = SubResource("LabelSettings_7gkqi")
+First = NodePath("First")
+Last = NodePath("Last")
+Close = NodePath("Close")
+Strong = NodePath("Strong")
+FirstLabel = NodePath("First/Text")
+LastLabel = NodePath("Last/Text")
+CloseLabel = NodePath("Close/Text")
+StrongLabel = NodePath("Strong/Text")
+Sell = NodePath("Sell")
+SellText = NodePath("Sell/Text")
 
-[node name="TowerName" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel" unique_id=1022768758]
+[node name="TowerName" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel" unique_id=1022768758]
 layout_mode = 0
 offset_left = 82.65
 offset_top = 0.05
@@ -4445,7 +4477,7 @@ offset_bottom = 37.35
 text = "Dart Monkey"
 label_settings = SubResource("LabelSettings_l6q63")
 
-[node name="PopCount" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel" unique_id=1334032059]
+[node name="PopCount" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel" unique_id=1334032059]
 layout_mode = 0
 offset_left = 83.65
 offset_top = 25.05
@@ -4455,7 +4487,7 @@ text = "Pop Count"
 label_settings = SubResource("LabelSettings_mmvbu")
 vertical_alignment = 1
 
-[node name="Count" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/PopCount" unique_id=995886537]
+[node name="Count" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/PopCount" unique_id=995886537]
 layout_mode = 0
 offset_left = 72.0
 offset_top = 2.0
@@ -4464,7 +4496,7 @@ offset_bottom = 21.9
 text = "0"
 label_settings = SubResource("LabelSettings_weeiq")
 
-[node name="DetailView" type="TextureRect" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel" unique_id=1175597300]
+[node name="DetailView" type="TextureRect" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel" unique_id=1175597300]
 layout_mode = 0
 offset_left = 3.26
 offset_top = 0.96
@@ -4472,11 +4504,11 @@ offset_right = 3.26
 offset_bottom = 0.96
 texture = ExtResource("38_pf7vy")
 
-[node name="Image" type="Sprite2D" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/DetailView" unique_id=1778125575]
+[node name="Detail" type="Sprite2D" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/DetailView" unique_id=1778125575]
 position = Vector2(38.5, 36.5)
 texture = ExtResource("39_o8ni1")
 
-[node name="First" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel" unique_id=716624760]
+[node name="First" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel" unique_id=716624760]
 layout_mode = 0
 offset_left = 77.5
 offset_top = 41.45
@@ -4485,8 +4517,9 @@ offset_bottom = 81.45
 mouse_default_cursor_shape = 2
 texture_normal = ExtResource("40_3hbvx")
 texture_hover = ExtResource("41_q8j3a")
+texture_disabled = ExtResource("41_q8j3a")
 
-[node name="Text" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/First" unique_id=369645202]
+[node name="Text" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/First" unique_id=369645202]
 layout_mode = 0
 offset_left = 9.15
 offset_top = 6.6
@@ -4497,7 +4530,7 @@ label_settings = SubResource("LabelSettings_uxocx")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Last" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel" unique_id=1287114536]
+[node name="Last" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel" unique_id=1287114536]
 layout_mode = 0
 offset_left = 138.45
 offset_top = 41.45
@@ -4506,8 +4539,9 @@ offset_bottom = 81.45
 mouse_default_cursor_shape = 2
 texture_normal = ExtResource("40_3hbvx")
 texture_hover = ExtResource("41_q8j3a")
+texture_disabled = ExtResource("41_q8j3a")
 
-[node name="Text" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Last" unique_id=1621970747]
+[node name="Text" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Last" unique_id=1621970747]
 layout_mode = 0
 offset_left = 6.2
 offset_top = 6.6
@@ -4518,7 +4552,7 @@ label_settings = SubResource("LabelSettings_uxocx")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Close" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel" unique_id=3395456]
+[node name="Close" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel" unique_id=3395456]
 layout_mode = 0
 offset_left = 199.4
 offset_top = 41.45
@@ -4527,8 +4561,9 @@ offset_bottom = 81.45
 mouse_default_cursor_shape = 2
 texture_normal = ExtResource("40_3hbvx")
 texture_hover = ExtResource("41_q8j3a")
+texture_disabled = ExtResource("41_q8j3a")
 
-[node name="Text" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Close" unique_id=1679822858]
+[node name="Text" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Close" unique_id=1679822858]
 layout_mode = 0
 offset_left = 8.25
 offset_top = 6.6
@@ -4539,7 +4574,7 @@ label_settings = SubResource("LabelSettings_uxocx")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Strong" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel" unique_id=2002364323]
+[node name="Strong" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel" unique_id=2002364323]
 layout_mode = 0
 offset_left = 260.35
 offset_top = 41.45
@@ -4548,8 +4583,9 @@ offset_bottom = 81.45
 mouse_default_cursor_shape = 2
 texture_normal = ExtResource("40_3hbvx")
 texture_hover = ExtResource("41_q8j3a")
+texture_disabled = ExtResource("41_q8j3a")
 
-[node name="Text" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Strong" unique_id=1310383708]
+[node name="Text" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Strong" unique_id=1310383708]
 layout_mode = 0
 offset_left = 6.3
 offset_top = 6.6
@@ -4560,7 +4596,7 @@ label_settings = SubResource("LabelSettings_uxocx")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Sell" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel" unique_id=1909931360]
+[node name="Sell" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel" unique_id=1909931360]
 layout_mode = 0
 offset_left = 243.6
 offset_top = -1.25
@@ -4570,7 +4606,7 @@ mouse_default_cursor_shape = 2
 texture_normal = ExtResource("42_ms3bu")
 texture_hover = ExtResource("43_7ixpq")
 
-[node name="Text" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Sell" unique_id=764375705]
+[node name="Text" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Sell" unique_id=764375705]
 layout_mode = 0
 offset_left = 5.05
 offset_top = 4.3
@@ -4582,28 +4618,28 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="Path1" type="Control" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel" unique_id=776454459]
+[node name="Path1" type="Control" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel" unique_id=776454459]
 anchors_preset = 0
 offset_left = 322.6
 offset_top = -0.4
 offset_right = 507.05
 offset_bottom = 73.6
 
-[node name="PreviousUpgrade" type="Control" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1" unique_id=1621809625]
+[node name="PreviousUpgrade" type="Control" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1" unique_id=1621809625]
 anchors_preset = 0
 offset_right = 103.0
 offset_bottom = 74.0
 
-[node name="NotUpgraded" type="Control" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/PreviousUpgrade" unique_id=1807097769]
+[node name="NotUpgraded" type="Control" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/PreviousUpgrade" unique_id=1807097769]
 anchors_preset = 0
 offset_right = 103.0
 offset_bottom = 64.0
 
-[node name="Background" type="TextureRect" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/PreviousUpgrade/NotUpgraded" unique_id=1515517659]
+[node name="Background" type="TextureRect" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/PreviousUpgrade/NotUpgraded" unique_id=1515517659]
 layout_mode = 0
 texture = ExtResource("44_bk1p3")
 
-[node name="NotUpgraded" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/PreviousUpgrade/NotUpgraded" unique_id=225206140]
+[node name="NotUpgraded" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/PreviousUpgrade/NotUpgraded" unique_id=225206140]
 layout_mode = 0
 offset_left = 5.05
 offset_top = 3.45
@@ -4612,7 +4648,7 @@ offset_bottom = 26.45
 text = "Not Upgraded"
 label_settings = SubResource("LabelSettings_notupg")
 
-[node name="Path" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/PreviousUpgrade/NotUpgraded" unique_id=1688917271]
+[node name="Path" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/PreviousUpgrade/NotUpgraded" unique_id=1688917271]
 layout_mode = 0
 offset_left = 4.05
 offset_top = 48.45
@@ -4621,7 +4657,7 @@ offset_bottom = 71.45
 text = "PATH"
 label_settings = SubResource("LabelSettings_o8oq8")
 
-[node name="PathNumber" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/PreviousUpgrade/NotUpgraded" unique_id=564929175]
+[node name="PathNumber" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/PreviousUpgrade/NotUpgraded" unique_id=564929175]
 layout_mode = 0
 offset_left = 42.05
 offset_top = 48.45
@@ -4630,33 +4666,33 @@ offset_bottom = 71.45
 text = "1"
 label_settings = SubResource("LabelSettings_o8oq8")
 
-[node name="Bought" type="Control" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/PreviousUpgrade" unique_id=313976472]
+[node name="Bought" type="Control" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/PreviousUpgrade" unique_id=313976472]
 visible = false
 anchors_preset = 0
 offset_right = 103.0
 offset_bottom = 64.0
 
-[node name="Background" type="TextureRect" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/PreviousUpgrade/Bought" unique_id=1537358133]
+[node name="Background" type="TextureRect" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/PreviousUpgrade/Bought" unique_id=1537358133]
 layout_mode = 0
 texture = ExtResource("45_n8ral")
 
-[node name="Color" type="TextureRect" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/PreviousUpgrade/Bought" unique_id=1383429696]
+[node name="Color" type="TextureRect" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/PreviousUpgrade/Bought" unique_id=1383429696]
 modulate = Color(0.5764706, 0.91764706, 0.16470589, 0.49803922)
 layout_mode = 0
 texture = ExtResource("46_yd4ix")
 
-[node name="ClipMask" type="TextureRect" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/PreviousUpgrade/Bought" unique_id=1669123725]
+[node name="ClipMask" type="TextureRect" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/PreviousUpgrade/Bought" unique_id=1669123725]
 clip_children = 1
 layout_mode = 0
 texture = ExtResource("47_66xif")
 
-[node name="Thumbnail" type="Sprite2D" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/PreviousUpgrade/Bought/ClipMask" unique_id=1145558016]
+[node name="Thumbnail" type="Sprite2D" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/PreviousUpgrade/Bought/ClipMask" unique_id=1145558016]
 position = Vector2(124.7, 36)
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/PreviousUpgrade/Bought/ClipMask" unique_id=223525910]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/PreviousUpgrade/Bought/ClipMask" unique_id=223525910]
 libraries/ = SubResource("AnimationLibrary_sxt1d")
 
-[node name="Bought" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/PreviousUpgrade/Bought" unique_id=343986834]
+[node name="Bought" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/PreviousUpgrade/Bought" unique_id=343986834]
 layout_mode = 0
 offset_left = 8.05
 offset_top = 4.45
@@ -4665,26 +4701,27 @@ offset_bottom = 27.45
 text = "BOUGHT"
 label_settings = SubResource("LabelSettings_753oq")
 
-[node name="TierBar" type="Control" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/PreviousUpgrade" unique_id=1478499570]
+[node name="TierBar" type="Control" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/PreviousUpgrade" unique_id=1478499570]
 anchors_preset = 0
 offset_left = 2.0
 offset_top = 63.0
 offset_right = 99.0
 offset_bottom = 74.0
 
-[node name="Bar" type="TextureRect" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/PreviousUpgrade/TierBar" unique_id=994669528]
+[node name="Bar" type="TextureRect" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/PreviousUpgrade/TierBar" unique_id=994669528]
 layout_mode = 0
 offset_right = 97.0
 offset_bottom = 11.0
 texture = ExtResource("48_bnuda")
 
-[node name="Buy" type="Control" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1" unique_id=624597285]
+[node name="Buy" type="Control" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1" unique_id=624597285]
+visible = false
 anchors_preset = 0
 offset_left = 80.5
 offset_right = 184.5
 offset_bottom = 74.0
 
-[node name="Button" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/Buy" unique_id=8217350]
+[node name="Button" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/Buy" unique_id=8217350]
 clip_contents = true
 layout_mode = 0
 offset_right = 104.0
@@ -4693,10 +4730,10 @@ mouse_default_cursor_shape = 2
 texture_normal = ExtResource("49_0rmfi")
 texture_hover = SubResource("DPITexture_7gkqi")
 
-[node name="Thumbnail" type="Sprite2D" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/Buy/Button" unique_id=1465340556]
+[node name="Thumbnail" type="Sprite2D" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/Buy/Button" unique_id=1465340556]
 position = Vector2(54.75, 36)
 
-[node name="Buy" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/Buy/Button" unique_id=734426365]
+[node name="Buy" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/Buy/Button" unique_id=734426365]
 layout_mode = 0
 offset_left = 17.5
 offset_top = 7.0
@@ -4707,7 +4744,7 @@ text = "BUY"
 label_settings = SubResource("LabelSettings_753oq")
 horizontal_alignment = 2
 
-[node name="Cost" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/Buy/Button" unique_id=1085326338]
+[node name="Cost" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/Buy/Button" unique_id=1085326338]
 layout_mode = 0
 offset_left = 24.55
 offset_top = 55.45
@@ -4717,17 +4754,17 @@ text = "$140"
 label_settings = SubResource("LabelSettings_753oq")
 horizontal_alignment = 1
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/Buy/Button" unique_id=1035209895]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/Buy/Button" unique_id=1035209895]
 libraries/ = SubResource("AnimationLibrary_3x338")
 
-[node name="CantAfford" type="Control" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1" unique_id=486511104]
+[node name="CantAfford" type="Control" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1" unique_id=486511104]
 visible = false
 anchors_preset = 0
 offset_left = 80.5
 offset_right = 184.5
 offset_bottom = 74.0
 
-[node name="Button" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/CantAfford" unique_id=1277430581]
+[node name="Button" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/CantAfford" unique_id=1277430581]
 clip_contents = true
 layout_mode = 0
 offset_right = 104.0
@@ -4735,11 +4772,11 @@ offset_bottom = 74.0
 mouse_default_cursor_shape = 2
 texture_normal = ExtResource("50_xbak0")
 
-[node name="Thumbnail" type="Sprite2D" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/CantAfford/Button" unique_id=1195344555]
+[node name="Thumbnail" type="Sprite2D" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/CantAfford/Button" unique_id=1195344555]
 material = SubResource("ShaderMaterial_1yg85")
 position = Vector2(54.75, 36)
 
-[node name="CantAfford" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/CantAfford/Button" unique_id=1050464135]
+[node name="CantAfford" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/CantAfford/Button" unique_id=1050464135]
 layout_mode = 0
 offset_left = 10.75
 offset_top = 10.0
@@ -4750,7 +4787,7 @@ text = "CANT AFFORD"
 label_settings = SubResource("LabelSettings_s0g06")
 horizontal_alignment = 2
 
-[node name="Cost" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/CantAfford/Button" unique_id=2074894937]
+[node name="Cost" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/CantAfford/Button" unique_id=2074894937]
 layout_mode = 0
 offset_left = 24.55
 offset_top = 55.45
@@ -4760,17 +4797,16 @@ text = "$140"
 label_settings = SubResource("LabelSettings_s0g06")
 horizontal_alignment = 1
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/CantAfford/Button" unique_id=1796855648]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/CantAfford/Button" unique_id=1796855648]
 libraries/ = SubResource("AnimationLibrary_3x338")
 
-[node name="PathClosed" type="Control" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1" unique_id=275015225]
-visible = false
+[node name="PathClosed" type="Control" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1" unique_id=275015225]
 anchors_preset = 0
 offset_left = 80.5
 offset_right = 184.5
 offset_bottom = 74.0
 
-[node name="Button" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/PathClosed" unique_id=1101566269]
+[node name="Button" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/PathClosed" unique_id=1101566269]
 clip_contents = true
 layout_mode = 0
 offset_right = 104.0
@@ -4778,7 +4814,7 @@ offset_bottom = 74.0
 mouse_default_cursor_shape = 2
 texture_normal = ExtResource("50_xbak0")
 
-[node name="PathClosed" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/PathClosed/Button" unique_id=1812058429]
+[node name="PathClosed" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/PathClosed/Button" unique_id=1812058429]
 layout_mode = 0
 offset_left = 20.75
 offset_top = 18.0
@@ -4790,14 +4826,14 @@ label_settings = SubResource("LabelSettings_vgxg3")
 horizontal_alignment = 1
 autowrap_mode = 2
 
-[node name="MaxUpgrades" type="Control" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1" unique_id=603634803]
+[node name="MaxUpgrades" type="Control" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1" unique_id=603634803]
 visible = false
 anchors_preset = 0
 offset_left = 80.5
 offset_right = 184.5
 offset_bottom = 74.0
 
-[node name="Button" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/MaxUpgrades" unique_id=4718424]
+[node name="Button" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/MaxUpgrades" unique_id=4718424]
 clip_contents = true
 layout_mode = 0
 offset_right = 104.0
@@ -4805,7 +4841,7 @@ offset_bottom = 74.0
 mouse_default_cursor_shape = 2
 texture_normal = ExtResource("52_3x28f")
 
-[node name="PathClosed" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path1/MaxUpgrades/Button" unique_id=1054781961]
+[node name="PathClosed" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path1/MaxUpgrades/Button" unique_id=1054781961]
 layout_mode = 0
 offset_left = 17.5
 offset_top = 21.0
@@ -4817,28 +4853,28 @@ label_settings = SubResource("LabelSettings_4nbsr")
 horizontal_alignment = 1
 autowrap_mode = 2
 
-[node name="Path2" type="Control" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel" unique_id=1298853064]
+[node name="Path2" type="Control" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel" unique_id=1298853064]
 anchors_preset = 0
 offset_left = 508.65
 offset_top = -0.4
 offset_right = 693.1
 offset_bottom = 73.6
 
-[node name="PreviousUpgrade" type="Control" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2" unique_id=2099069043]
+[node name="PreviousUpgrade" type="Control" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2" unique_id=2099069043]
 anchors_preset = 0
 offset_right = 103.0
 offset_bottom = 74.0
 
-[node name="NotUpgraded" type="Control" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/PreviousUpgrade" unique_id=1558180198]
+[node name="NotUpgraded" type="Control" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/PreviousUpgrade" unique_id=1558180198]
 anchors_preset = 0
 offset_right = 103.0
 offset_bottom = 64.0
 
-[node name="Background" type="TextureRect" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/PreviousUpgrade/NotUpgraded" unique_id=1790776215]
+[node name="Background" type="TextureRect" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/PreviousUpgrade/NotUpgraded" unique_id=1790776215]
 layout_mode = 0
 texture = ExtResource("44_bk1p3")
 
-[node name="NotUpgraded" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/PreviousUpgrade/NotUpgraded" unique_id=1062822367]
+[node name="NotUpgraded" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/PreviousUpgrade/NotUpgraded" unique_id=1062822367]
 layout_mode = 0
 offset_left = 5.0
 offset_top = 3.45
@@ -4847,7 +4883,7 @@ offset_bottom = 26.45
 text = "Not Upgraded"
 label_settings = SubResource("LabelSettings_notupg")
 
-[node name="Path" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/PreviousUpgrade/NotUpgraded" unique_id=743182641]
+[node name="Path" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/PreviousUpgrade/NotUpgraded" unique_id=743182641]
 layout_mode = 0
 offset_left = 4.0
 offset_top = 48.45
@@ -4856,7 +4892,7 @@ offset_bottom = 71.45
 text = "PATH"
 label_settings = SubResource("LabelSettings_o8oq8")
 
-[node name="PathNumber" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/PreviousUpgrade/NotUpgraded" unique_id=434909750]
+[node name="PathNumber" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/PreviousUpgrade/NotUpgraded" unique_id=434909750]
 layout_mode = 0
 offset_left = 42.0
 offset_top = 48.45
@@ -4865,33 +4901,33 @@ offset_bottom = 71.45
 text = "2"
 label_settings = SubResource("LabelSettings_o8oq8")
 
-[node name="Bought" type="Control" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/PreviousUpgrade" unique_id=1938963298]
+[node name="Bought" type="Control" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/PreviousUpgrade" unique_id=1938963298]
 visible = false
 anchors_preset = 0
 offset_right = 103.0
 offset_bottom = 64.0
 
-[node name="Background" type="TextureRect" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/PreviousUpgrade/Bought" unique_id=1887461355]
+[node name="Background" type="TextureRect" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/PreviousUpgrade/Bought" unique_id=1887461355]
 layout_mode = 0
 texture = ExtResource("45_n8ral")
 
-[node name="Color" type="TextureRect" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/PreviousUpgrade/Bought" unique_id=1482778514]
+[node name="Color" type="TextureRect" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/PreviousUpgrade/Bought" unique_id=1482778514]
 modulate = Color(0.5764706, 0.91764706, 0.16470589, 0.49803922)
 layout_mode = 0
 texture = ExtResource("46_yd4ix")
 
-[node name="ClipMask" type="TextureRect" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/PreviousUpgrade/Bought" unique_id=570215274]
+[node name="ClipMask" type="TextureRect" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/PreviousUpgrade/Bought" unique_id=570215274]
 clip_children = 1
 layout_mode = 0
 texture = ExtResource("47_66xif")
 
-[node name="Thumbnail" type="Sprite2D" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/PreviousUpgrade/Bought/ClipMask" unique_id=1473927221]
+[node name="Thumbnail" type="Sprite2D" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/PreviousUpgrade/Bought/ClipMask" unique_id=1473927221]
 position = Vector2(124.7, 36)
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/PreviousUpgrade/Bought/ClipMask" unique_id=1864520566]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/PreviousUpgrade/Bought/ClipMask" unique_id=1864520566]
 libraries/ = SubResource("AnimationLibrary_sxt1d")
 
-[node name="Bought" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/PreviousUpgrade/Bought" unique_id=1314134383]
+[node name="Bought" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/PreviousUpgrade/Bought" unique_id=1314134383]
 layout_mode = 0
 offset_left = 8.0
 offset_top = 4.45
@@ -4900,26 +4936,27 @@ offset_bottom = 27.45
 text = "BOUGHT"
 label_settings = SubResource("LabelSettings_753oq")
 
-[node name="TierBar" type="Control" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/PreviousUpgrade" unique_id=1888422513]
+[node name="TierBar" type="Control" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/PreviousUpgrade" unique_id=1888422513]
 anchors_preset = 0
 offset_left = 2.0
 offset_top = 63.0
 offset_right = 99.0
 offset_bottom = 74.0
 
-[node name="Bar" type="TextureRect" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/PreviousUpgrade/TierBar" unique_id=485394434]
+[node name="Bar" type="TextureRect" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/PreviousUpgrade/TierBar" unique_id=485394434]
 layout_mode = 0
 offset_right = 97.0
 offset_bottom = 11.0
 texture = ExtResource("48_bnuda")
 
-[node name="Buy" type="Control" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2" unique_id=439095458]
+[node name="Buy" type="Control" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2" unique_id=439095458]
+visible = false
 anchors_preset = 0
 offset_left = 80.5
 offset_right = 184.5
 offset_bottom = 74.0
 
-[node name="Button" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/Buy" unique_id=1442768166]
+[node name="Button" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/Buy" unique_id=1442768166]
 clip_contents = true
 layout_mode = 0
 offset_right = 104.0
@@ -4928,10 +4965,10 @@ mouse_default_cursor_shape = 2
 texture_normal = ExtResource("49_0rmfi")
 texture_hover = SubResource("DPITexture_7gkqi")
 
-[node name="Thumbnail" type="Sprite2D" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/Buy/Button" unique_id=779432623]
+[node name="Thumbnail" type="Sprite2D" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/Buy/Button" unique_id=779432623]
 position = Vector2(54.75, 36)
 
-[node name="Buy" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/Buy/Button" unique_id=917585071]
+[node name="Buy" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/Buy/Button" unique_id=917585071]
 layout_mode = 0
 offset_left = 17.5
 offset_top = 7.0
@@ -4942,7 +4979,7 @@ text = "BUY"
 label_settings = SubResource("LabelSettings_753oq")
 horizontal_alignment = 2
 
-[node name="Cost" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/Buy/Button" unique_id=1311048256]
+[node name="Cost" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/Buy/Button" unique_id=1311048256]
 layout_mode = 0
 offset_left = 24.5
 offset_top = 55.45
@@ -4952,17 +4989,17 @@ text = "$140"
 label_settings = SubResource("LabelSettings_753oq")
 horizontal_alignment = 1
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/Buy/Button" unique_id=1118584634]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/Buy/Button" unique_id=1118584634]
 libraries/ = SubResource("AnimationLibrary_3x338")
 
-[node name="CantAfford" type="Control" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2" unique_id=1131863904]
+[node name="CantAfford" type="Control" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2" unique_id=1131863904]
 visible = false
 anchors_preset = 0
 offset_left = 80.5
 offset_right = 184.5
 offset_bottom = 74.0
 
-[node name="Button" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/CantAfford" unique_id=835077338]
+[node name="Button" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/CantAfford" unique_id=835077338]
 clip_contents = true
 layout_mode = 0
 offset_right = 104.0
@@ -4970,11 +5007,11 @@ offset_bottom = 74.0
 mouse_default_cursor_shape = 2
 texture_normal = ExtResource("50_xbak0")
 
-[node name="Thumbnail" type="Sprite2D" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/CantAfford/Button" unique_id=157828318]
+[node name="Thumbnail" type="Sprite2D" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/CantAfford/Button" unique_id=157828318]
 material = SubResource("ShaderMaterial_1yg85")
 position = Vector2(54.75, 36)
 
-[node name="CantAfford" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/CantAfford/Button" unique_id=472509286]
+[node name="CantAfford" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/CantAfford/Button" unique_id=472509286]
 layout_mode = 0
 offset_left = 10.75
 offset_top = 10.0
@@ -4985,7 +5022,7 @@ text = "CANT AFFORD"
 label_settings = SubResource("LabelSettings_s0g06")
 horizontal_alignment = 2
 
-[node name="Cost" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/CantAfford/Button" unique_id=525878555]
+[node name="Cost" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/CantAfford/Button" unique_id=525878555]
 layout_mode = 0
 offset_left = 24.5
 offset_top = 55.45
@@ -4995,17 +5032,16 @@ text = "$140"
 label_settings = SubResource("LabelSettings_s0g06")
 horizontal_alignment = 1
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/CantAfford/Button" unique_id=795517160]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/CantAfford/Button" unique_id=795517160]
 libraries/ = SubResource("AnimationLibrary_3x338")
 
-[node name="PathClosed" type="Control" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2" unique_id=2086249951]
-visible = false
+[node name="PathClosed" type="Control" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2" unique_id=2086249951]
 anchors_preset = 0
 offset_left = 80.5
 offset_right = 184.5
 offset_bottom = 74.0
 
-[node name="Button" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/PathClosed" unique_id=570359609]
+[node name="Button" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/PathClosed" unique_id=570359609]
 clip_contents = true
 layout_mode = 0
 offset_right = 104.0
@@ -5013,7 +5049,7 @@ offset_bottom = 74.0
 mouse_default_cursor_shape = 2
 texture_normal = ExtResource("50_xbak0")
 
-[node name="PathClosed" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/PathClosed/Button" unique_id=854847710]
+[node name="PathClosed" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/PathClosed/Button" unique_id=854847710]
 layout_mode = 0
 offset_left = 20.75
 offset_top = 18.0
@@ -5025,14 +5061,14 @@ label_settings = SubResource("LabelSettings_vgxg3")
 horizontal_alignment = 1
 autowrap_mode = 2
 
-[node name="MaxUpgrades" type="Control" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2" unique_id=139809768]
+[node name="MaxUpgrades" type="Control" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2" unique_id=139809768]
 visible = false
 anchors_preset = 0
 offset_left = 80.5
 offset_right = 184.5
 offset_bottom = 74.0
 
-[node name="Button" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/MaxUpgrades" unique_id=1675339565]
+[node name="Button" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/MaxUpgrades" unique_id=1675339565]
 clip_contents = true
 layout_mode = 0
 offset_right = 104.0
@@ -5040,7 +5076,7 @@ offset_bottom = 74.0
 mouse_default_cursor_shape = 2
 texture_normal = ExtResource("52_3x28f")
 
-[node name="PathClosed" type="Label" parent="UILayer/InGameMenu/BottomPanel/UpgradePanel/Path2/MaxUpgrades/Button" unique_id=518580514]
+[node name="PathClosed" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Path2/MaxUpgrades/Button" unique_id=518580514]
 layout_mode = 0
 offset_left = 17.5
 offset_top = 21.0

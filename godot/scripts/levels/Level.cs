@@ -17,6 +17,8 @@ public class Level : Scene
 	public int Health;
 	public double Cash;
 
+	public double SellScale = 0.8;
+
 	private static readonly double[] ModeCostMultipliers = [0.85, 1, 1.08, 1, 1, 1];
 	private double _modeCostMultiplier;
 
@@ -260,11 +262,17 @@ public class Level : Scene
 		}
 	}
 
-	public void sellTower(Tower tower)
+	public void SellTower(Tower tower)
 	{
 		RemoveTower(tower);
 		tower.Destroy();
-		// InGameMenu.SellSound.Play();
+		MaxSound.Instance.Play(SoundId.Sell);
+	}
+
+	public void SetTargetPriority(Tower tower, Priority priority) // AS3: §3r§
+	{
+		// TODO: tower.IsSubmerged = Tower.§@!!§ == priority;
+		tower.TargetPriority = priority;
 	}
 
 	public void AddProjectile(Projectile proj)
@@ -401,6 +409,12 @@ public class Level : Scene
 	public void AddCash(double amount)
 	{
 		Cash += amount * CashMultiplier;
+		CashChanged?.Invoke();
+	}
+
+	public void AddCashWithoutMultiply(double amount)
+	{
+		Cash += amount;
 		CashChanged?.Invoke();
 	}
 
