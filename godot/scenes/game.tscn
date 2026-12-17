@@ -25,6 +25,7 @@
 [ext_resource type="Texture2D" uid="uid://c2xwv7c87b3vp" path="res://assets/ui/money/default.svg" id="14_trtic"]
 [ext_resource type="Texture2D" uid="uid://crfhapbcbw8i1" path="res://assets/ui/tower_buttons/dart_tower/default.svg" id="15_264po"]
 [ext_resource type="Texture2D" uid="uid://cgirn0ygc2sr6" path="res://assets/ui/money/outlined.svg" id="15_ir15t"]
+[ext_resource type="Script" uid="uid://biwkaatw56wct" path="res://scripts/gui/FlashTextureButton.cs" id="15_uxocx"]
 [ext_resource type="Texture2D" uid="uid://dnddkj8vxo3d6" path="res://assets/ui/tower_buttons/default.svg" id="17_37s47"]
 [ext_resource type="Texture2D" uid="uid://bbwd3j0o3i3rc" path="res://assets/ui/tower_buttons/outlined.svg" id="18_bt5mj"]
 [ext_resource type="Texture2D" uid="uid://betp47d556be0" path="res://assets/ui/save_button/default.svg" id="21_pl11u"]
@@ -3625,6 +3626,7 @@ mouse_default_cursor_shape = 2
 texture_normal = ExtResource("6_kvuet")
 texture_hover = ExtResource("7_trtic")
 texture_click_mask = ExtResource("11_twgab")
+script = ExtResource("15_uxocx")
 metadata/_edit_use_anchors_ = true
 
 [node name="Label" type="Label" parent="UILayer/InGameMenu/SidePanel/PlayButton" unique_id=163411914]
@@ -3659,6 +3661,7 @@ mouse_default_cursor_shape = 2
 texture_normal = ExtResource("6_kvuet")
 texture_hover = ExtResource("7_trtic")
 texture_click_mask = ExtResource("11_twgab")
+script = ExtResource("15_uxocx")
 
 [node name="BlueArrowsDefault" type="Sprite2D" parent="UILayer/InGameMenu/SidePanel/FastForwardButton" unique_id=1616509918]
 material = SubResource("ShaderMaterial_js0lu")
@@ -3731,6 +3734,7 @@ anchor_bottom = 0.13967496
 mouse_default_cursor_shape = 2
 texture_normal = ExtResource("23_mmvbu")
 texture_hover = ExtResource("24_weeiq")
+script = ExtResource("15_uxocx")
 metadata/_edit_use_anchors_ = true
 
 [node name="DownArrow" type="TextureButton" parent="UILayer/InGameMenu/SidePanel" unique_id=1881968893]
@@ -3743,6 +3747,7 @@ mouse_filter = 1
 mouse_default_cursor_shape = 2
 texture_normal = ExtResource("25_uxocx")
 texture_hover = ExtResource("26_7nv0b")
+script = ExtResource("15_uxocx")
 metadata/_smooth_scroll_default_mouse_filter_set = true
 metadata/_edit_use_anchors_ = true
 
@@ -4423,6 +4428,7 @@ offset_bottom = 74.04999
 mouse_default_cursor_shape = 2
 texture_normal = ExtResource("49_mmvbu")
 texture_hover = ExtResource("50_weeiq")
+script = ExtResource("15_uxocx")
 
 [node name="Text" type="Label" parent="UILayer/InGameMenu/BottomPanel/Misc/CancelBuy/Button" unique_id=1130699774]
 layout_mode = 0
@@ -4518,6 +4524,7 @@ mouse_default_cursor_shape = 2
 texture_normal = ExtResource("40_3hbvx")
 texture_hover = ExtResource("41_q8j3a")
 texture_disabled = ExtResource("41_q8j3a")
+script = ExtResource("15_uxocx")
 
 [node name="Text" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/First" unique_id=369645202]
 layout_mode = 0
@@ -4540,6 +4547,7 @@ mouse_default_cursor_shape = 2
 texture_normal = ExtResource("40_3hbvx")
 texture_hover = ExtResource("41_q8j3a")
 texture_disabled = ExtResource("41_q8j3a")
+script = ExtResource("15_uxocx")
 
 [node name="Text" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Last" unique_id=1621970747]
 layout_mode = 0
@@ -4562,6 +4570,7 @@ mouse_default_cursor_shape = 2
 texture_normal = ExtResource("40_3hbvx")
 texture_hover = ExtResource("41_q8j3a")
 texture_disabled = ExtResource("41_q8j3a")
+script = ExtResource("15_uxocx")
 
 [node name="Text" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Close" unique_id=1679822858]
 layout_mode = 0
@@ -4584,6 +4593,7 @@ mouse_default_cursor_shape = 2
 texture_normal = ExtResource("40_3hbvx")
 texture_hover = ExtResource("41_q8j3a")
 texture_disabled = ExtResource("41_q8j3a")
+script = ExtResource("15_uxocx")
 
 [node name="Text" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Strong" unique_id=1310383708]
 layout_mode = 0
@@ -4605,6 +4615,7 @@ offset_bottom = 39.75
 mouse_default_cursor_shape = 2
 texture_normal = ExtResource("42_ms3bu")
 texture_hover = ExtResource("43_7ixpq")
+script = ExtResource("15_uxocx")
 
 [node name="Text" type="Label" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/Sell" unique_id=764375705]
 layout_mode = 0

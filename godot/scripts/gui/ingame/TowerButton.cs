@@ -1,6 +1,6 @@
 using Godot;
 
-public partial class TowerButton : TextureButton
+public partial class TowerButton : FlashTextureButton
 {
 	private static readonly Texture2D _defaultTexture = GD.Load<Texture2D>("res://assets/ui/tower_buttons/default.svg");
 	private static readonly Texture2D _invalidTexture = GD.Load<Texture2D>("res://assets/ui/tower_buttons/invalid.svg");
@@ -19,15 +19,11 @@ public partial class TowerButton : TextureButton
 			if (_valid == value) return;
 			_valid = value;
 
+			Disabled = !_valid;
 			TextureNormal = _valid ? _defaultTexture : _invalidTexture;
 			TextureHover = _valid ? _hoverTexture : null;
 			_icon.Material = _valid ? _validMaterial : _invalidMaterial;
 			MouseDefaultCursorShape = Valid ? CursorShape.PointingHand : CursorShape.Arrow;
 		}
-	}
-
-	public override void _Pressed()
-	{
-		MaxSound.Instance.Play(_valid ? SoundId.Select : SoundId.NonSelect);
 	}
 }

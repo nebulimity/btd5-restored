@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using Godot;
 
 public class TowerSelectedState : InGameMenuState
@@ -13,17 +14,30 @@ public class TowerSelectedState : InGameMenuState
 
 	private Message _msg;
 
+	private readonly (TextureButton Button, Label Label, Priority Priority)[] _priorityButtons;
+
 	public TowerSelectedState(InGameMenu menu) : base(menu)
 	{
 		_selectedRange = Menu.SelectedRange;
 		_panel = Menu.TowerSelectedPanel;
 		_level = Main.Instance.Level;
 
-		_panel.First.Pressed += () => SetTargetPriority(Priority.First);
-		_panel.Last.Pressed += () => SetTargetPriority(Priority.Last);
-		_panel.Close.Pressed += () => SetTargetPriority(Priority.Close);
-		_panel.Strong.Pressed += () => SetTargetPriority(Priority.Strong);
-		_panel.Sell.Pressed += () => Sell();
+		_priorityButtons =
+		[
+			(_panel.First, _panel.FirstLabel, Priority.First),
+			(_panel.Last, _panel.LastLabel, Priority.Last),
+			(_panel.Close, _panel.CloseLabel, Priority.Close),
+			(_panel.Strong, _panel.StrongLabel, Priority.Strong),
+		];
+
+		foreach (var entry in _priorityButtons)
+		{
+			entry.Button.Pressed += () => SetTargetPriority(entry.Priority);
+			entry.Button.MouseEntered += () => SetTextColor(entry.Label, entry.Priority, true);
+			entry.Button.MouseExited += () => SetTextColor(entry.Label, entry.Priority, false);
+		}
+
+		_panel.Sell.Pressed += Sell;
 	}
 
 	public override void Enter(Message message)
@@ -111,25 +125,20 @@ public class TowerSelectedState : InGameMenuState
 		}
 
 		bool canTarget = Tower.Def.CanPriorityTarget;
-		_panel.First.Visible = canTarget;
-		_panel.Last.Visible = canTarget;
-		_panel.Close.Visible = canTarget;
-		_panel.Strong.Visible = canTarget;
 
-		_panel.First.Disabled = Tower.TargetPriority == Priority.First;
-		_panel.Last.Disabled = Tower.TargetPriority == Priority.Last;
-		_panel.Close.Disabled = Tower.TargetPriority == Priority.Close;
-		_panel.Strong.Disabled = Tower.TargetPriority == Priority.Strong;
+		foreach (var entry in _priorityButtons)
+		{
+			entry.Button.Visible = canTarget;
+			entry.Button.Disabled = Tower.TargetPriority == entry.Priority;
+			entry.Button.MouseDefaultCursorShape = entry.Button.Disabled ? Control.CursorShape.Arrow : Control.CursorShape.PointingHand;
 
-		_panel.First.MouseDefaultCursorShape = _panel.First.Disabled ? Control.CursorShape.Arrow : Control.CursorShape.PointingHand;
-		_panel.Last.MouseDefaultCursorShape = _panel.Last.Disabled ? Control.CursorShape.Arrow : Control.CursorShape.PointingHand;
-		_panel.Close.MouseDefaultCursorShape = _panel.Close.Disabled ? Control.CursorShape.Arrow : Control.CursorShape.PointingHand;
-		_panel.Strong.MouseDefaultCursorShape = _panel.Strong.Disabled ? Control.CursorShape.Arrow : Control.CursorShape.PointingHand;
+			SetTextColor(entry.Label, entry.Priority);
+		}
+	}
 
-		_panel.FirstLabel.LabelSettings = _panel.First.Disabled ? _panel.TargetLabelSelected : _panel.TargetLabelDefault;
-		_panel.LastLabel.LabelSettings = _panel.Last.Disabled ? _panel.TargetLabelSelected : _panel.TargetLabelDefault;
-		_panel.CloseLabel.LabelSettings = _panel.Close.Disabled ? _panel.TargetLabelSelected : _panel.TargetLabelDefault;
-		_panel.StrongLabel.LabelSettings = _panel.Strong.Disabled ? _panel.TargetLabelSelected : _panel.TargetLabelDefault;
+	private void SetTextColor(Label label, Priority priority, bool hovered = false)
+	{
+		label.LabelSettings = hovered || priority == Tower.TargetPriority ? _panel.TargetLabelSelected : _panel.TargetLabelDefault;
 	}
 
 	private void SetTargetPriority(Priority priority)

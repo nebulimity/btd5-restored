@@ -129,14 +129,11 @@ public partial class InGameMenu : Control
 
 	private void OnPlayButtonPressed()
 	{
-		MaxSound.Instance.Play(SoundId.Select);
 		_level.StartRound();
 	}
 
 	private void OnFastForwardButtonPressed()
 	{
-		MaxSound.Instance.Play(SoundId.Select);
-
 		bool isFastForward = _level.UpdateMultiplier != 3;
 		_level.UpdateMultiplier = isFastForward ? 3 : 1;
 
@@ -200,13 +197,11 @@ public partial class InGameMenu : Control
 
 	private void OnUpArrowPressed()
 	{
-		MaxSound.Instance.Play(SoundId.Select);
 		_targetScrollY = 0;
 	}
 
 	private void OnDownArrowPressed()
 	{
-		MaxSound.Instance.Play(SoundId.Select);
 		_targetScrollY = LowestScrollPos;
 	}
 
