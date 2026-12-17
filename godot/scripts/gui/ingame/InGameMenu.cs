@@ -81,7 +81,14 @@ public partial class InGameMenu : Control
 				{
 					if (button.Valid)
 					{
-						Place(def);
+						if (IsTowerCurrentlyBeingPlaced(def.Tower.Id))
+						{
+							Cancel();
+						}
+						else
+						{
+							Place(def);
+						}
 					}
 				};
 				_towerPickers.Add((button, def));
@@ -162,6 +169,16 @@ public partial class InGameMenu : Control
 	{
 		GameStateMessage gameStateMessage = new GameStateMessage(GameStateMessageType.TowerPlaced) { Tower = tower };
 		_stateMachine.Send(gameStateMessage);
+	}
+
+	public bool IsTowerCurrentlyBeingPlaced(string id)
+	{
+		if (PlaceState.LastTowerPlaced == id && _stateMachine.CurrentState is PlaceState)
+		{
+			return true;
+		}
+
+		return false;
 	}
 
 	private void OnSelectionAreaGuiInput(InputEvent e)
