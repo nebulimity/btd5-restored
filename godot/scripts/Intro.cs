@@ -33,7 +33,7 @@ public partial class Intro : Node2D
 	{
 		if (animName.Equals("intro"))
 		{
-			GetTree().ChangeSceneToFile("res://scenes/game.tscn");
+			GetTree().ChangeSceneToFile("res://scenes/title_screen.tscn");
 		}
 	}
 }

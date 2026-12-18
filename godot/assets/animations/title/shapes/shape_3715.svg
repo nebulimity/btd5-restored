@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns:ffdec="https://www.free-decompiler.com/flash" xmlns:xlink="http://www.w3.org/1999/xlink" ffdec:objectType="shape" height="74.05px" width="272.2px" xmlns="http://www.w3.org/2000/svg">
+  <g transform="matrix(1.0, 0.0, 0.0, 1.0, -166.3, -440.95)">
+    <path d="M358.8 450.45 L359.4 456.2 349.05 474.2 342.9 487.55 310.3 491.15 341.05 467.05 347.4 462.85 357.3 453.55 358.8 450.45" fill="#d7b35a" fill-rule="evenodd" stroke="none"/>
+    <path d="M379.35 458.0 L374.8 440.95 Q411.65 470.95 438.5 506.9 L402.8 470.1 379.35 458.0" fill="#aa8d44" fill-rule="evenodd" stroke="none"/>
+    <path d="M282.1 468.7 L166.3 515.0 279.8 449.65 280.1 449.7 282.1 468.7" fill="#a18643" fill-rule="evenodd" stroke="none"/>
+  </g>
+</svg>

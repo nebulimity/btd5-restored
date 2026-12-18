@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://bgxbm8sdmbo1"
+path="res://.godot/imported/mask.svg-82729ef99d402e882ee1b7a398e9678d.res"
+
+[deps]
+
+source_file="res://assets/animations/title/mask.svg"
+dest_files=["res://.godot/imported/mask.svg-82729ef99d402e882ee1b7a398e9678d.res"]
+
+[params]
+
+create_from=1
+threshold=0.5

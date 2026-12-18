@@ -5127,9 +5127,6 @@ R.I.P."
 horizontal_alignment = 1
 metadata/_edit_use_anchors_ = true
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1944019081]
-anchor_mode = 0
-
 [connection signal="pressed" from="UILayer/InGameMenu/SidePanel/PlayButton" to="UILayer/InGameMenu" method="OnPlayButtonPressed"]
 [connection signal="pressed" from="UILayer/InGameMenu/SidePanel/FastForwardButton" to="UILayer/InGameMenu" method="OnFastForwardButtonPressed"]
 [connection signal="pressed" from="UILayer/InGameMenu/SidePanel/UpArrow" to="UILayer/InGameMenu" method="OnUpArrowPressed"]
