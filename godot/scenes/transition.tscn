@@ -1,0 +1,312 @@
+[gd_scene format=3 uid="uid://b6hpgmui4sdga"]
+
+[ext_resource type="Script" uid="uid://bn2mgtpa85l3n" path="res://scripts/display/ui/Transition.cs" id="1_0e1dl"]
+[ext_resource type="Shader" uid="uid://dywvvbmx377ja" path="res://shaders/shadow.gdshader" id="shader_shadow"]
+[ext_resource type="Texture2D" uid="uid://bjtc6shjn22wy" path="res://assets/animations/transition/emblem_bloons.svg" id="tex_bloons"]
+[ext_resource type="Texture2D" uid="uid://cugfipe3wkbtm" path="res://assets/animations/transition/emblem_bloons_glow.png" id="tex_bloons_glow"]
+[ext_resource type="Texture2D" uid="uid://qc805eocfv" path="res://assets/animations/transition/emblem_monkey.svg" id="tex_monkey"]
+[ext_resource type="Texture2D" uid="uid://sgcj4a61rd8j" path="res://assets/animations/transition/panel.svg" id="tex_panel"]
+[ext_resource type="Texture2D" uid="uid://byjhgyfmxtk2y" path="res://assets/animations/transition/emblem_td5.svg" id="tex_td5"]
+[ext_resource type="Texture2D" uid="uid://b1h5v852sa87n" path="res://assets/animations/transition/emblem_td5_glow.png" id="tex_td5_glow"]
+[ext_resource type="Texture2D" uid="uid://bs0jxl5ynqd3r" path="res://assets/animations/transition/loading_text.svg" id="tex_text"]
+[ext_resource type="Texture2D" uid="uid://smeoprkw1x56" path="res://assets/animations/transition/loading_text_glow.png" id="tex_text_glow"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_shadow"]
+shader = ExtResource("shader_shadow")
+shader_parameter/allow_out_of_bounds = true
+shader_parameter/shadow_distance = 5.0
+shader_parameter/shadow_angle = 45.0
+shader_parameter/shadow_strength = 0.34765625
+shader_parameter/shadow_color = Color(0, 0, 0, 1)
+shader_parameter/blur_x = 0.0
+shader_parameter/blur_y = 0.0
+shader_parameter/inner = false
+shader_parameter/knockout = false
+shader_parameter/hide_object = false
+
+[sub_resource type="Animation" id="Animation_close"]
+resource_name = "close"
+length = 0.466667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Panel/Top:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.033333, 0.066667, 0.1, 0.133333, 0.166667, 0.2, 0.233333, 0.266667, 0.3, 0.333333, 0.366667, 0.4, 0.433333, 0.466667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1.95, -631.95), Vector2(1.95, -578.4), Vector2(1.95, -528.8), Vector2(1.95, -483.15), Vector2(1.95, -441.45), Vector2(1.95, -403.75), Vector2(1.95, -370.05), Vector2(1.95, -340.25), Vector2(1.95, -314.5), Vector2(1.95, -292.65), Vector2(1.95, -274.8), Vector2(1.95, -260.9), Vector2(1.95, -251), Vector2(1.95, -245.05), Vector2(1.95, -243.05)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Panel/Bottom:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.033333, 0.066667, 0.1, 0.133333, 0.166667, 0.2, 0.233333, 0.266667, 0.3, 0.333333, 0.366667, 0.4, 0.433333, 0.466667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1.95, 1215.6), Vector2(1.95, 1173.05), Vector2(1.95, 1133.65), Vector2(1.95, 1097.4), Vector2(1.95, 1064.3), Vector2(1.95, 1034.35), Vector2(1.95, 1007.55), Vector2(1.95, 983.9), Vector2(1.95, 963.45), Vector2(1.95, 946.1), Vector2(1.95, 931.9), Vector2(1.95, 920.9), Vector2(1.95, 913), Vector2(1.95, 908.25), Vector2(1.95, 906.7)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Panel/Emblem:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.033333, 0.066667, 0.1, 0.133333, 0.166667, 0.2, 0.233333, 0.266667, 0.3, 0.333333, 0.366667, 0.4, 0.433333, 0.466667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(341.3, -232), Vector2(341.3, -178.15), Vector2(341.3, -128.3), Vector2(341.3, -82.4), Vector2(341.3, -40.5), Vector2(341.3, -2.6), Vector2(341.3, 31.3), Vector2(341.3, 61.2), Vector2(341.3, 87.15), Vector2(341.3, 109.1), Vector2(341.3, 127.05), Vector2(341.3, 141), Vector2(341.3, 150.95), Vector2(341.3, 156.95), Vector2(341.3, 158.95)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Panel/Text:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.033333, 0.066667, 0.1, 0.133333, 0.166667, 0.2, 0.233333, 0.266667, 0.3, 0.333333, 0.366667, 0.4, 0.433333, 0.466667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(85, 730.5), Vector2(85, 687.95), Vector2(85, 648.5), Vector2(85, 612.25), Vector2(85, 579.15), Vector2(85, 549.2), Vector2(85, 522.4), Vector2(85, 498.75), Vector2(85, 478.25), Vector2(85, 460.9), Vector2(85, 446.75), Vector2(85, 435.7), Vector2(85, 427.8), Vector2(85, 423.1), Vector2(85, 421.5)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Panel:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Panel/Text:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Panel/ClickBlocker:visible")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_open"]
+resource_name = "open"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Panel/Top:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.033333, 0.066667, 0.1, 0.133333, 0.166667, 0.2, 0.233333, 0.266667, 0.3, 0.333333, 0.366667, 0.4, 0.433333, 0.466667, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1.95, -243.05), Vector2(1.95, -245.05), Vector2(1.95, -251), Vector2(1.95, -260.9), Vector2(1.95, -274.8), Vector2(1.95, -292.65), Vector2(1.95, -314.5), Vector2(1.95, -340.3), Vector2(1.95, -370.05), Vector2(1.95, -403.75), Vector2(1.95, -441.45), Vector2(1.95, -483.15), Vector2(1.95, -528.75), Vector2(1.95, -578.4), Vector2(1.95, -631.95), Vector2(1.95, -631.95)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Panel/Bottom:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.033333, 0.066667, 0.1, 0.133333, 0.166667, 0.2, 0.233333, 0.266667, 0.3, 0.333333, 0.366667, 0.4, 0.433333, 0.466667, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1.95, 906.7), Vector2(1.95, 908.25), Vector2(1.95, 913), Vector2(1.95, 920.9), Vector2(1.95, 931.9), Vector2(1.95, 946.1), Vector2(1.95, 963.45), Vector2(1.95, 983.95), Vector2(1.95, 1007.55), Vector2(1.95, 1034.35), Vector2(1.95, 1064.3), Vector2(1.95, 1097.4), Vector2(1.95, 1133.65), Vector2(1.95, 1173.05), Vector2(1.95, 1215.6), Vector2(1.95, 1215.6)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Panel/Emblem:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.033333, 0.066667, 0.1, 0.133333, 0.166667, 0.2, 0.233333, 0.266667, 0.3, 0.333333, 0.366667, 0.4, 0.433333, 0.466667, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(341.3, 158.95), Vector2(341.3, 156.95), Vector2(341.3, 151), Vector2(341.3, 141), Vector2(341.3, 127.05), Vector2(341.3, 109.1), Vector2(341.3, 87.15), Vector2(341.3, 61.2), Vector2(341.3, 31.3), Vector2(341.3, -2.6), Vector2(341.3, -40.5), Vector2(341.3, -82.4), Vector2(341.3, -128.3), Vector2(341.3, -178.15), Vector2(341.3, -232), Vector2(341.3, -232)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Panel/Text:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.033333, 0.066667, 0.1, 0.133333, 0.166667, 0.2, 0.233333, 0.266667, 0.3, 0.333333, 0.366667, 0.4, 0.433333, 0.466667, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(85, 421.5), Vector2(85, 423.05), Vector2(85, 427.8), Vector2(85, 435.7), Vector2(85, 446.75), Vector2(85, 460.9), Vector2(85, 478.25), Vector2(85, 498.75), Vector2(85, 522.4), Vector2(85, 549.2), Vector2(85, 579.15), Vector2(85, 612.25), Vector2(85, 648.5), Vector2(85, 687.95), Vector2(85, 730.5), Vector2(85, 730.5)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Panel:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Panel/Text:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Panel/ClickBlocker:visible")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_transition"]
+_data = {
+&"close": SubResource("Animation_close"),
+&"open": SubResource("Animation_open")
+}
+
+[node name="Transition" type="CanvasLayer" unique_id=1925939220 node_paths=PackedStringArray("_animationPlayer", "_text")]
+layer = 100
+script = ExtResource("1_0e1dl")
+_animationPlayer = NodePath("AnimationPlayer")
+_text = NodePath("Panel/Text")
+
+[node name="Panel" type="Node2D" parent="." unique_id=297871606]
+visible = false
+
+[node name="Snapshot" type="TextureRect" parent="Panel" unique_id=631729174]
+visible = false
+offset_right = 800.0
+offset_bottom = 600.0
+mouse_filter = 2
+expand_mode = 1
+
+[node name="Top" type="Sprite2D" parent="Panel" unique_id=62085996]
+position = Vector2(1.95, -631.95)
+texture = ExtResource("tex_panel")
+centered = false
+offset = Vector2(-35.75, 182.85)
+
+[node name="ClickBlocker" type="Control" parent="Panel/Top" unique_id=199567550]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -35.75
+offset_top = 182.85
+offset_right = 852.4
+offset_bottom = 579.0
+
+[node name="Bottom" type="Sprite2D" parent="Panel" unique_id=1897687150]
+position = Vector2(1.95, 1215.6)
+scale = Vector2(1, -1)
+texture = ExtResource("tex_panel")
+centered = false
+offset = Vector2(-35.75, 182.85)
+
+[node name="ClickBlocker" type="Control" parent="Panel/Bottom" unique_id=1560110959]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -35.75
+offset_top = 182.85
+offset_right = 852.4
+offset_bottom = 579.0
+
+[node name="Emblem" type="Node2D" parent="Panel" unique_id=1295599274]
+position = Vector2(341.3, -232)
+
+[node name="Monkey" type="Sprite2D" parent="Panel/Emblem" unique_id=1640457782]
+material = SubResource("ShaderMaterial_shadow")
+texture = ExtResource("tex_monkey")
+centered = false
+offset = Vector2(-25.1, -17.3)
+
+[node name="BloonsGlow" type="Sprite2D" parent="Panel/Emblem" unique_id=1760811894]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("tex_bloons_glow")
+centered = false
+offset = Vector2(-60.4, 493.8)
+
+[node name="Bloons" type="Sprite2D" parent="Panel/Emblem" unique_id=60561691]
+material = SubResource("ShaderMaterial_shadow")
+texture = ExtResource("tex_bloons")
+centered = false
+offset = Vector2(-25.1, -17.3)
+
+[node name="TD5Glow" type="Sprite2D" parent="Panel/Emblem" unique_id=571991630]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("tex_td5_glow")
+centered = false
+offset = Vector2(-67.4, 622.8)
+
+[node name="TD5" type="Sprite2D" parent="Panel/Emblem" unique_id=1818186868]
+material = SubResource("ShaderMaterial_shadow")
+texture = ExtResource("tex_td5")
+centered = false
+offset = Vector2(-25.1, -17.3)
+
+[node name="Text" type="Node2D" parent="Panel" unique_id=943410513]
+position = Vector2(85, 730.5)
+
+[node name="TextGlow" type="Sprite2D" parent="Panel/Text" unique_id=1097582173]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("tex_text_glow")
+centered = false
+offset = Vector2(957, 10)
+
+[node name="Text" type="Sprite2D" parent="Panel/Text" unique_id=648433004]
+material = SubResource("ShaderMaterial_shadow")
+texture = ExtResource("tex_text")
+centered = false
+offset = Vector2(-12, -12)
+
+[node name="ClickBlocker" type="Control" parent="Panel" unique_id=1154861267]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 800.0
+offset_bottom = 600.0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1949392044]
+libraries/ = SubResource("AnimationLibrary_transition")
+
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="OnAnimationFinished"]

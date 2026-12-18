@@ -12,6 +12,6 @@ public partial class TitleScreen : Node2D
 
 	private void OnPlayButtonPressed()
 	{
-		GetTree().ChangeSceneToFile("res://scenes/game.tscn");
+		Transition.Instance.ChangeScene("res://scenes/game.tscn");
 	}
 }
