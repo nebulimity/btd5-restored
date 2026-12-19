@@ -1,403 +1,204 @@
 [gd_scene format=3 uid="uid://bsl71o0vlv5gj"]
 
 [ext_resource type="Texture2D" uid="uid://boopa7riik3eq" path="res://assets/animations/title/shapes/shape_3594.svg" id="1_i1i8d"]
-
 [ext_resource type="Texture2D" uid="uid://bvn6ndm1201y4" path="res://assets/animations/title/morphs/morph_3746_0.png" id="2_keber"]
-
 [ext_resource type="Texture2D" uid="uid://dki8mcwiqebj7" path="res://assets/animations/title/sprites/sprite_3749.png" id="3_mpex6"]
-
 [ext_resource type="Texture2D" uid="uid://cmaxjet407mn5" path="res://assets/animations/title/shapes/shape_3750.svg" id="4_ajbxl"]
-
 [ext_resource type="Texture2D" uid="uid://do0kr5xo0xvlt" path="res://assets/animations/title/sprites/sprite_3596_blur.png" id="5_ugec1"]
-
 [ext_resource type="Texture2D" uid="uid://0ue5le78iwpm" path="res://assets/animations/title/shapes/shape_3597.svg" id="6_b8ebi"]
-
 [ext_resource type="Texture2D" uid="uid://bqdxphttolkt6" path="res://assets/animations/title/sprites/sprite_3599.svg" id="7_wao5u"]
-
 [ext_resource type="Texture2D" uid="uid://bawk30jksfsk5" path="res://assets/animations/title/shapes/shape_3600.svg" id="8_pbe0r"]
-
 [ext_resource type="Texture2D" uid="uid://kb56475arx4r" path="res://assets/animations/title/shapes/shape_3699.svg" id="9_vup6t"]
-
 [ext_resource type="Texture2D" uid="uid://8fsrrcy1cunv" path="res://assets/animations/title/shapes/shape_3744.svg" id="10_ccyu8"]
-
 [ext_resource type="Texture2D" uid="uid://bhhcf3ny7yaxv" path="res://assets/animations/title/shapes/shape_3745.svg" id="11_yx46n"]
-
 [ext_resource type="Texture2D" uid="uid://fr08ltkeuso5" path="res://assets/animations/title/shapes/shape_3742.svg" id="12_ymytn"]
-
 [ext_resource type="Texture2D" uid="uid://balfhn7x3euh1" path="res://assets/animations/title/morphs/morph_3731_0.svg" id="13_nd1fy"]
-
 [ext_resource type="Texture2D" uid="uid://xqfguds14srk" path="res://assets/animations/title/morphs/morph_3725_0.svg" id="14_71ik3"]
-
 [ext_resource type="Texture2D" uid="uid://baia05m2amfxj" path="res://assets/animations/title/morphs/morph_3728_0.svg" id="15_53c4p"]
-
 [ext_resource type="Texture2D" uid="uid://cngiectp0r8pa" path="res://assets/animations/title/sprites/sprite_3703.svg" id="16_ld68y"]
-
 [ext_resource type="Texture2D" uid="uid://dgcct2ma1u81x" path="res://assets/animations/title/sprites/sprite_3692.svg" id="17_221lf"]
-
 [ext_resource type="Texture2D" uid="uid://c06hqx2ra2fwx" path="res://assets/animations/title/shapes/shape_3686.svg" id="18_kxpdn"]
-
 [ext_resource type="Texture2D" uid="uid://c8aktfdhqs6lj" path="res://assets/animations/title/sprites/sprite_3673.svg" id="19_icwss"]
-
 [ext_resource type="Texture2D" uid="uid://cgqtiyfs8vv3b" path="res://assets/animations/title/shapes/shape_3698.svg" id="20_glw84"]
-
 [ext_resource type="Texture2D" uid="uid://cyk7ha6aalo70" path="res://assets/animations/title/sprites/sprite_3733.svg" id="21_4q1x0"]
-
 [ext_resource type="Texture2D" uid="uid://d1rh58v46hxxm" path="res://assets/animations/title/sprites/sprite_3727.svg" id="22_7knx1"]
-
 [ext_resource type="Texture2D" uid="uid://dvqemplnbg06n" path="res://assets/animations/title/sprites/sprite_3739.svg" id="23_42yrt"]
-
 [ext_resource type="Texture2D" uid="uid://br73iy0b3e14u" path="res://assets/animations/title/sprites/sprite_3730.svg" id="24_1fovf"]
-
 [ext_resource type="Texture2D" uid="uid://b3x38sb2kswrj" path="res://assets/animations/title/sprites/sprite_3735.svg" id="25_s6b65"]
-
 [ext_resource type="Texture2D" uid="uid://d0k5v3yu3oo3x" path="res://assets/animations/title/sprites/sprite_3707.svg" id="26_xpiqk"]
-
 [ext_resource type="Texture2D" uid="uid://ttv10bqdw6oo" path="res://assets/animations/title/sprites/sprite_3709.svg" id="27_v2r7o"]
-
 [ext_resource type="Texture2D" uid="uid://brm5ovj58kk0f" path="res://assets/animations/title/sprites/sprite_3711.svg" id="28_yxe0a"]
-
 [ext_resource type="Texture2D" uid="uid://c5vwch23642f3" path="res://assets/animations/title/sprites/sprite_3713.svg" id="29_ao415"]
-
 [ext_resource type="Texture2D" uid="uid://ba8lwan0oq18i" path="res://assets/animations/title/play_button.svg" id="30_h0hsv"]
-
 [ext_resource type="Texture2D" uid="uid://dlyylwvkp2758" path="res://assets/animations/title/play_button_outlined.svg" id="31_f6mo3"]
-
 [ext_resource type="BitMap" uid="uid://bgxbm8sdmbo1" path="res://assets/animations/title/mask.svg" id="32_pl7my"]
-
 [ext_resource type="Texture2D" uid="uid://bn86ml5hj1kco" path="res://assets/animations/title/shapes/shape_3714.svg" id="33_2h5vm"]
-
 [ext_resource type="Texture2D" uid="uid://b301rqn85br1t" path="res://assets/animations/title/shapes/shape_3601.svg" id="34_cg7mu"]
-
 [ext_resource type="Texture2D" uid="uid://bnyyrgnoxfosm" path="res://assets/animations/title/shapes/shape_3677.svg" id="35_iyiyp"]
-
 [ext_resource type="Shader" uid="uid://bar255ujgoomn" path="res://shaders/circle.gdshader" id="36_l44o5"]
-
 [ext_resource type="Texture2D" uid="uid://xwkigudj3kx2" path="res://assets/animations/title/quad_64.svg" id="37_rutbm"]
-
 [ext_resource type="Texture2D" uid="uid://rcv8udtteaai" path="res://assets/animations/title/sprites/sprite_3670.svg" id="38_hnabm"]
-
 [ext_resource type="Texture2D" uid="uid://ctf62k8brnn15" path="res://assets/animations/title/shapes/shape_3668.svg" id="39_vwije"]
-
 [ext_resource type="Texture2D" uid="uid://sssxre0uvgbv" path="res://assets/animations/title/shapes/shape_3685.svg" id="40_hp86m"]
-
 [ext_resource type="Texture2D" uid="uid://cb13tlh5wq857" path="res://assets/animations/title/shapes/shape_3688.svg" id="41_sp5e3"]
-
 [ext_resource type="Texture2D" uid="uid://iqid0xo1oij" path="res://assets/animations/title/shapes/shape_3716.svg" id="42_ga745"]
-
 [ext_resource type="Texture2D" uid="uid://wds3xcas3s71" path="res://assets/animations/title/sprites/sprite_3718.svg" id="43_2l6aj"]
-
 [ext_resource type="Script" uid="uid://biwkaatw56wct" path="res://scripts/gui/FlashTextureButton.cs" id="43_mpex6"]
-
 [ext_resource type="Texture2D" uid="uid://bifefovbeubnj" path="res://assets/animations/title/morphs/morph_3757_0.svg" id="44_621tv"]
-
 [ext_resource type="Texture2D" uid="uid://dmbg1yavpuxv4" path="res://assets/animations/title/shapes/shape_3678.svg" id="45_234sq"]
-
 [ext_resource type="Texture2D" uid="uid://d1afj7oxnjmu3" path="res://assets/animations/title/sprites/sprite_3680.svg" id="46_slpqi"]
-
 [ext_resource type="Texture2D" uid="uid://curukrsro1dxa" path="res://assets/animations/title/sprites/sprite_3762_blur.png" id="47_7imf5"]
-
 [ext_resource type="Texture2D" uid="uid://b8n8o6c25q4vv" path="res://assets/animations/title/shapes/shape_3674.svg" id="48_c8bdy"]
-
 [ext_resource type="Texture2D" uid="uid://bbytb5ya0aya8" path="res://assets/animations/title/shapes/shape_3767.svg" id="49_nl1vp"]
-
 [ext_resource type="Texture2D" uid="uid://cw8ucim2sr7ca" path="res://assets/animations/title/shapes/shape_3768.svg" id="50_njgjk"]
-
 [ext_resource type="Texture2D" uid="uid://b4t4kiu0hk50h" path="res://assets/animations/title/sprites/sprite_3640.svg" id="51_0lqnr"]
-
 [ext_resource type="Texture2D" uid="uid://brikp8vfc6nyx" path="res://assets/animations/title/sprites/sprite_3642.svg" id="52_7a6pm"]
-
 [ext_resource type="Texture2D" uid="uid://kegb3pj8yt3r" path="res://assets/animations/title/shapes/shape_3605.svg" id="53_kdwgu"]
-
 [ext_resource type="Texture2D" uid="uid://yv73guoplckj" path="res://assets/animations/title/morphs/morph_3606_0.svg" id="54_q7h78"]
-
 [ext_resource type="Texture2D" uid="uid://b0lp34tn56ntp" path="res://assets/animations/title/morphs/morph_3607_0.svg" id="55_0tgpj"]
-
 [ext_resource type="Texture2D" uid="uid://dhyv1f1ukf3yk" path="res://assets/animations/title/shapes/shape_3608.svg" id="56_5etnk"]
-
 [ext_resource type="Texture2D" uid="uid://d3miueinpda8n" path="res://assets/animations/title/shapes/shape_3760.svg" id="57_syk8u"]
-
 [ext_resource type="Texture2D" uid="uid://cm4t3i7gfbof0" path="res://assets/animations/title/shapes/shape_3773.svg" id="58_q6hlj"]
-
 [ext_resource type="Texture2D" uid="uid://xgwcme5ecl56" path="res://assets/animations/title/shapes/shape_3761.svg" id="59_k32fy"]
-
 [ext_resource type="Texture2D" uid="uid://dv8b7kkft1cn8" path="res://assets/animations/title/shapes/shape_3636.svg" id="60_sbvw4"]
-
 [ext_resource type="Texture2D" uid="uid://bswmgy1lllux2" path="res://assets/animations/title/shapes/shape_3780.svg" id="61_nlyuj"]
-
 [ext_resource type="Texture2D" uid="uid://l43dlrmqfv1k" path="res://assets/animations/title/shapes/shape_3681.svg" id="62_twbe5"]
-
 [ext_resource type="Texture2D" uid="uid://t5424tq4oyf7" path="res://assets/animations/title/sprites/sprite_3683.svg" id="63_m8agq"]
-
 [ext_resource type="Texture2D" uid="uid://ce1ihgwqwo62q" path="res://assets/animations/title/shapes/shape_3740.svg" id="64_4jqyd"]
-
 [ext_resource type="Texture2D" uid="uid://c8jt8pnke4yyy" path="res://assets/animations/title/shapes/shape_3719.svg" id="65_xiswl"]
-
 [ext_resource type="Texture2D" uid="uid://rgugj4kjdo7" path="res://assets/animations/title/shapes/shape_3693.svg" id="66_3m3ig"]
-
 [ext_resource type="Texture2D" uid="uid://s6nqim7y4yfv" path="res://assets/animations/title/shapes/shape_3720.svg" id="67_388bl"]
-
 [ext_resource type="Texture2D" uid="uid://eid3u6d45c3y" path="res://assets/animations/title/shapes/shape_3721.svg" id="68_t3qhn"]
-
 [ext_resource type="Texture2D" uid="uid://cq8154igf4iy8" path="res://assets/animations/title/sprites/sprite_3723.svg" id="69_vjib4"]
-
 [ext_resource type="Texture2D" uid="uid://5o4qk0u3jm88" path="res://assets/animations/title/shapes/shape_3724.svg" id="70_247lh"]
-
 [ext_resource type="Texture2D" uid="uid://ctiwu2vd4h1nn" path="res://assets/animations/title/sprites/sprite_3610.svg" id="71_x64qd"]
-
 [ext_resource type="Texture2D" uid="uid://bb1m15re2wd0i" path="res://assets/animations/title/sprites/sprite_3612.svg" id="72_df1th"]
-
 [ext_resource type="Texture2D" uid="uid://d4b8b6djyexrl" path="res://assets/animations/title/sprites/sprite_3620.svg" id="73_ht48j"]
-
 [ext_resource type="Texture2D" uid="uid://cmqvhlh7y78u0" path="res://assets/animations/title/sprites/sprite_3622.svg" id="74_064vc"]
-
 [ext_resource type="Texture2D" uid="uid://c8n12dkr12fvv" path="res://assets/animations/title/sprites/sprite_3624.svg" id="75_voyhn"]
-
 [ext_resource type="Texture2D" uid="uid://bxdy5jndy5s0h" path="res://assets/animations/title/sprites/sprite_3626.svg" id="76_vs3np"]
-
 [ext_resource type="Texture2D" uid="uid://datfejmlj8yxd" path="res://assets/animations/title/shapes/shape_3632.svg" id="77_517oa"]
-
 [ext_resource type="Texture2D" uid="uid://cattn353ie6ki" path="res://assets/animations/title/shapes/shape_3633.svg" id="78_m5r5b"]
-
 [ext_resource type="Texture2D" uid="uid://dcc452ulupdjj" path="res://assets/animations/title/shapes/shape_3634.svg" id="79_wmnsl"]
-
 [ext_resource type="Texture2D" uid="uid://dra45y80akpej" path="res://assets/animations/title/shapes/shape_3635.svg" id="80_irdy5"]
-
 [ext_resource type="Texture2D" uid="uid://dtavnaqebggo4" path="res://assets/animations/title/sprites/sprite_3638.svg" id="81_1xhk1"]
-
 [ext_resource type="Texture2D" uid="uid://mvrae7of4o0d" path="res://assets/animations/title/shapes/shape_3741.svg" id="83_8hwtp"]
-
 [ext_resource type="Texture2D" uid="uid://itoira7knlij" path="res://assets/animations/title/shapes/shape_3644.svg" id="84_ug8i4"]
-
 [ext_resource type="Texture2D" uid="uid://cf7q7gcfiq1co" path="res://assets/animations/title/shapes/shape_3645.svg" id="85_krrfs"]
-
 [ext_resource type="Texture2D" uid="uid://v6jut36kc46s" path="res://assets/animations/title/shapes/shape_3647.svg" id="86_3mpb1"]
-
 [ext_resource type="Texture2D" uid="uid://cc8hrb64fmmq4" path="res://assets/animations/title/shapes/shape_3651.svg" id="87_b2p5w"]
-
 [ext_resource type="Texture2D" uid="uid://hwcq6jtc53ch" path="res://assets/animations/title/shapes/shape_3652.svg" id="88_msvpb"]
-
 [ext_resource type="Texture2D" uid="uid://bn1tffdmiu4ri" path="res://assets/animations/title/shapes/shape_3654.svg" id="89_ejyix"]
-
 [ext_resource type="Texture2D" uid="uid://b21uscje8vx3v" path="res://assets/animations/title/shapes/shape_3657.svg" id="90_63mlk"]
-
 [ext_resource type="Texture2D" uid="uid://7vfox55ivq2m" path="res://assets/animations/title/shapes/shape_3658.svg" id="91_wxyxi"]
-
 [ext_resource type="Texture2D" uid="uid://kfv242epqt2q" path="res://assets/animations/title/shapes/shape_3659.svg" id="92_12528"]
-
 [ext_resource type="Texture2D" uid="uid://d2w0hwlo6x5q5" path="res://assets/animations/title/shapes/shape_3660.svg" id="93_uaj2j"]
-
 [ext_resource type="Texture2D" uid="uid://b8k70akym6bdi" path="res://assets/animations/title/shapes/shape_3648.svg" id="94_0slym"]
-
 [ext_resource type="Texture2D" uid="uid://h32aw5v3snhp" path="res://assets/animations/title/shapes/shape_3656.svg" id="95_prkg3"]
-
 [ext_resource type="Texture2D" uid="uid://ciy2sxd0pq2ox" path="res://assets/animations/title/shapes/shape_3646.svg" id="96_jtceg"]
-
 [ext_resource type="Texture2D" uid="uid://dke8dpbwdkcl1" path="res://assets/animations/title/shapes/shape_3665.svg" id="97_rspko"]
-
 [ext_resource type="Texture2D" uid="uid://o6moc0hlsabj" path="res://assets/animations/title/shapes/shape_3666.svg" id="98_2tt4s"]
-
 [ext_resource type="Texture2D" uid="uid://dtnbgoeuk2v2s" path="res://assets/animations/title/morphs/morph_3662_0.svg" id="99_usawb"]
-
 [ext_resource type="Texture2D" uid="uid://c7kmft8q25j0e" path="res://assets/animations/title/morphs/morph_3662_32768.svg" id="100_b7qpi"]
-
 [ext_resource type="Texture2D" uid="uid://deq8eat6mnv70" path="res://assets/animations/title/morphs/morph_3606_13107.svg" id="101_ol114"]
-
 [ext_resource type="AudioStream" uid="uid://dlleaudewbtul" path="res://assets/animations/title/audio/birdsong_longer.wav" id="102_vw0mc"]
-
 [ext_resource type="AudioStream" uid="uid://bgmtmpfxgvj30" path="res://assets/animations/title/audio/explosion_medium.wav" id="103_5l7ln"]
-
 [ext_resource type="AudioStream" uid="uid://blnqwq6prdqar" path="res://assets/animations/title/audio/monkey_scream.wav" id="104_mg0vf"]
-
 [ext_resource type="AudioStream" uid="uid://b4yi1a06i4yi6" path="res://assets/animations/title/audio/explosion_big.wav" id="105_q456k"]
-
 [ext_resource type="AudioStream" uid="uid://cav38aasm0sgu" path="res://assets/animations/title/audio/explosion_huge.wav" id="106_qhcjv"]
-
 [ext_resource type="AudioStream" uid="uid://bfe6h2munb8g0" path="res://assets/animations/title/audio/woosh04.wav" id="107_37dw3"]
-
 [ext_resource type="AudioStream" uid="uid://dq1xqrt4lwvr8" path="res://assets/animations/title/audio/monkey_scream2.wav" id="108_a78da"]
-
 [ext_resource type="AudioStream" uid="uid://iw7jo0jy07ui" path="res://assets/animations/title/audio/hit_ground_long.wav" id="109_ucwb2"]
-
 [ext_resource type="AudioStream" uid="uid://cj83misq0t6mb" path="res://assets/animations/title/audio/hit_ground.wav" id="110_0fqjk"]
-
 [ext_resource type="AudioStream" uid="uid://cq0bdiv3y33i6" path="res://assets/animations/title/audio/grass_hit_logo.wav" id="111_vfoi3"]
-
 [ext_resource type="AudioStream" uid="uid://ccu7ug3snvxmv" path="res://assets/animations/title/audio/play_hit_grass.wav" id="112_nerot"]
-
 [ext_resource type="AudioStream" uid="uid://c46hmbaiogpav" path="res://assets/animations/title/audio/monkey_land.wav" id="113_cl65d"]
-
 [ext_resource type="Texture2D" uid="uid://d2f8voeanmx1p" path="res://assets/animations/title/shapes/shape_3684.svg" id="114_d28ui"]
-
 [ext_resource type="Texture2D" uid="uid://dhtherns2pi4g" path="res://assets/animations/title/shapes/shape_3687.svg" id="115_30hc8"]
-
 [ext_resource type="Texture2D" uid="uid://bk82wypacf4n" path="res://assets/animations/title/shapes/shape_3715.svg" id="116_qf4dr"]
-
 [ext_resource type="Texture2D" uid="uid://ct2gh2kml8wq7" path="res://assets/animations/title/shapes/shape_3705.svg" id="117_03dgx"]
-
 [ext_resource type="Texture2D" uid="uid://eyrd3y7b0gd0" path="res://assets/animations/title/morphs/morph_3731_9362.svg" id="118_x53ew"]
-
 [ext_resource type="Texture2D" uid="uid://bqikmvq2f4btn" path="res://assets/animations/title/morphs/morph_3731_18725.svg" id="119_k100d"]
-
 [ext_resource type="Texture2D" uid="uid://bb7bf2vtcif26" path="res://assets/animations/title/morphs/morph_3731_28087.svg" id="120_4wo5p"]
-
 [ext_resource type="Texture2D" uid="uid://2vbbesfu6sfh" path="res://assets/animations/title/morphs/morph_3731_37449.svg" id="121_vw5dg"]
-
 [ext_resource type="Texture2D" uid="uid://bkex07tm3m5eo" path="res://assets/animations/title/morphs/morph_3731_46811.svg" id="122_ogkj2"]
-
 [ext_resource type="Texture2D" uid="uid://dk5igbj5u8abn" path="res://assets/animations/title/morphs/morph_3731_56174.svg" id="123_6ie7x"]
-
 [ext_resource type="Texture2D" uid="uid://b4fnf8hbdklb8" path="res://assets/animations/title/shapes/shape_3743.svg" id="124_y7s61"]
-
 [ext_resource type="Texture2D" uid="uid://256dt56kjymt" path="res://assets/animations/title/morphs/morph_3746_10923.png" id="125_kg0yr"]
-
 [ext_resource type="Texture2D" uid="uid://ddffunw0ewu22" path="res://assets/animations/title/morphs/morph_3746_21845.png" id="126_t0v78"]
-
 [ext_resource type="Texture2D" uid="uid://dq8i4uuq3lc0j" path="res://assets/animations/title/morphs/morph_3746_32768.png" id="127_c416f"]
-
 [ext_resource type="Texture2D" uid="uid://vbmfd0ipry0p" path="res://assets/animations/title/morphs/morph_3746_43691.png" id="128_tl53w"]
-
 [ext_resource type="Texture2D" uid="uid://nleqqwue3dv4" path="res://assets/animations/title/morphs/morph_3746_54613.png" id="129_81ami"]
-
 [ext_resource type="Texture2D" uid="uid://dg3if8xhoayvy" path="res://assets/animations/title/morphs/morph_3752_0.png" id="130_lhcet"]
-
 [ext_resource type="Texture2D" uid="uid://bov0rgtqqv51" path="res://assets/animations/title/morphs/morph_3752_13107.png" id="131_m8x4k"]
-
 [ext_resource type="Texture2D" uid="uid://d150e1j70obh8" path="res://assets/animations/title/morphs/morph_3752_26214.png" id="132_2vmri"]
-
 [ext_resource type="Texture2D" uid="uid://begwln57x5ml0" path="res://assets/animations/title/morphs/morph_3752_39322.png" id="133_pux2b"]
-
 [ext_resource type="Texture2D" uid="uid://bhrp0vn0pfyhy" path="res://assets/animations/title/morphs/morph_3752_52429.png" id="134_eiwly"]
-
 [ext_resource type="Texture2D" uid="uid://cwh1d2movl425" path="res://assets/animations/title/shapes/shape_3753.png" id="135_fciij"]
-
 [ext_resource type="Texture2D" uid="uid://bhpfvsn4q71un" path="res://assets/animations/title/morphs/morph_3757_28672.svg" id="136_ywrqc"]
-
 [ext_resource type="Texture2D" uid="uid://nxwd8u6noxuk" path="res://assets/animations/title/morphs/morph_3757_49152.svg" id="137_f0r3w"]
-
 [ext_resource type="Texture2D" uid="uid://dam6sho8tm5lv" path="res://assets/animations/title/morphs/morph_3757_61440.svg" id="138_d7clv"]
-
 [ext_resource type="Texture2D" uid="uid://7g8cjav2sjl" path="res://assets/animations/title/shapes/shape_3758.svg" id="139_njop1"]
-
 [ext_resource type="Texture2D" uid="uid://bnuq0mh86ds0y" path="res://assets/animations/title/morphs/morph_3725_9362.svg" id="140_ck5rk"]
-
 [ext_resource type="Texture2D" uid="uid://d3tl1bf2qioml" path="res://assets/animations/title/morphs/morph_3725_18725.svg" id="141_bd4fy"]
-
 [ext_resource type="Texture2D" uid="uid://1nlbudesg7mm" path="res://assets/animations/title/morphs/morph_3725_28087.svg" id="142_24mkj"]
-
 [ext_resource type="Texture2D" uid="uid://bp6iasy82jqel" path="res://assets/animations/title/morphs/morph_3725_37449.svg" id="143_6etg7"]
-
 [ext_resource type="Texture2D" uid="uid://828a2a7b13x1" path="res://assets/animations/title/morphs/morph_3725_46811.svg" id="144_8wwvw"]
-
 [ext_resource type="Texture2D" uid="uid://ditinno1nptts" path="res://assets/animations/title/morphs/morph_3725_56174.svg" id="145_6peev"]
-
 [ext_resource type="Texture2D" uid="uid://dnm4axbcn1nlm" path="res://assets/animations/title/morphs/morph_3728_9362.svg" id="146_mpt1d"]
-
 [ext_resource type="Texture2D" uid="uid://b4uuwp3y7cb4x" path="res://assets/animations/title/morphs/morph_3728_18725.svg" id="147_dpo8f"]
-
 [ext_resource type="Texture2D" uid="uid://2m4tquqitro6" path="res://assets/animations/title/morphs/morph_3728_28087.svg" id="148_t830v"]
-
 [ext_resource type="Texture2D" uid="uid://d0q8njr7onmbn" path="res://assets/animations/title/morphs/morph_3728_37449.svg" id="149_sb4an"]
-
 [ext_resource type="Texture2D" uid="uid://xpwje7yd85oa" path="res://assets/animations/title/morphs/morph_3728_46811.svg" id="150_2rjqa"]
-
 [ext_resource type="Texture2D" uid="uid://bjcib2uu3jwkw" path="res://assets/animations/title/morphs/morph_3728_56174.svg" id="151_elttw"]
-
 [ext_resource type="Texture2D" uid="uid://dly321gvjq86k" path="res://assets/animations/title/sprites/sprite_3765_blur.png" id="152_a1e0r"]
-
 [ext_resource type="Texture2D" uid="uid://bjmx80tkc0l0u" path="res://assets/animations/title/shapes/shape_3766.svg" id="153_syha4"]
-
 [ext_resource type="Texture2D" uid="uid://cl6hkosaapt7i" path="res://assets/animations/title/shapes/shape_3770.svg" id="154_4tl5w"]
-
 [ext_resource type="Texture2D" uid="uid://dvgd1b2xooh0a" path="res://assets/animations/title/shapes/shape_3771.svg" id="155_ygesu"]
-
 [ext_resource type="Texture2D" uid="uid://dtkt023nphm47" path="res://assets/animations/title/shapes/shape_3776.svg" id="156_24i2c"]
-
 [ext_resource type="Texture2D" uid="uid://br1nxk3xmoofp" path="res://assets/animations/title/shapes/shape_3777.svg" id="157_3ebpe"]
-
 [ext_resource type="Texture2D" uid="uid://cttuqwhcnpqek" path="res://assets/animations/title/shapes/shape_3779.svg" id="158_f32vx"]
-
 [ext_resource type="Texture2D" uid="uid://bjr1fy22s3eql" path="res://assets/animations/title/shapes/shape_3781.svg" id="159_kpksy"]
-
 [ext_resource type="Texture2D" uid="uid://bc4nhetii0t2g" path="res://assets/animations/title/shapes/shape_3783.svg" id="160_ajmlx"]
-
 [ext_resource type="Texture2D" uid="uid://0ppmhfito5d6" path="res://assets/animations/title/shapes/shape_3769.svg" id="161_syr45"]
-
 [ext_resource type="Texture2D" uid="uid://d2wlvkjfv3x2c" path="res://assets/animations/title/shapes/shape_3778.svg" id="162_6b705"]
-
 [ext_resource type="Texture2D" uid="uid://dcwvfyiqqhx43" path="res://assets/animations/title/morphs/morph_3606_26214.svg" id="163_pnd3i"]
-
 [ext_resource type="Texture2D" uid="uid://d3ox8ro5ot1kp" path="res://assets/animations/title/morphs/morph_3606_39322.svg" id="164_c3xaf"]
-
 [ext_resource type="Texture2D" uid="uid://cp8f83vdkf7la" path="res://assets/animations/title/morphs/morph_3606_52429.svg" id="165_ublxh"]
-
 [ext_resource type="Texture2D" uid="uid://ckgokab1valev" path="res://assets/animations/title/sprites/sprite_3697.svg" id="167_scs8b"]
-
 [ext_resource type="Texture2D" uid="uid://iqws6qv5qy1x" path="res://assets/animations/title/morphs/morph_3607_13107.svg" id="168_t5ut5"]
-
 [ext_resource type="Texture2D" uid="uid://c83dhqn3llsa8" path="res://assets/animations/title/morphs/morph_3607_26214.svg" id="169_uaen7"]
-
 [ext_resource type="Texture2D" uid="uid://d0ttxhc6djd6q" path="res://assets/animations/title/morphs/morph_3607_39322.svg" id="170_bbpm7"]
-
 [ext_resource type="Texture2D" uid="uid://dw2kl35ht4wu2" path="res://assets/animations/title/morphs/morph_3607_52429.svg" id="171_ysde4"]
-
 [ext_resource type="Texture2D" uid="uid://c8msrrbvcksmc" path="res://assets/animations/title/morphs/morph_3663_0.svg" id="172_ll5l4"]
-
 [ext_resource type="Texture2D" uid="uid://do3jv3hrdwe5g" path="res://assets/animations/title/morphs/morph_3663_32768.svg" id="173_vx1af"]
-
 [ext_resource type="Texture2D" uid="uid://dhhnftp0k4lvd" path="res://assets/animations/title/shapes/shape_3664.svg" id="174_0v4bw"]
-
 [ext_resource type="Texture2D" uid="uid://dsln1n4b3kvbf" path="res://assets/animations/title/shapes/shape_3772.svg" id="175_m4s8l"]
-
 [ext_resource type="Texture2D" uid="uid://7epkwljbg7d2" path="res://assets/animations/title/shapes/shape_3774.svg" id="176_l2joe"]
-
 [ext_resource type="Texture2D" uid="uid://dim8l1jrc66ia" path="res://assets/animations/title/shapes/shape_3775.svg" id="177_6r28f"]
-
 [ext_resource type="Texture2D" uid="uid://cmcnn1igsm4nk" path="res://assets/animations/title/shapes/shape_3782.svg" id="178_uk5r4"]
-
 [ext_resource type="Texture2D" uid="uid://b6a7llpnndpiq" path="res://assets/animations/title/shapes/shape_3784.svg" id="179_tmnkq"]
-
 [ext_resource type="Texture2D" uid="uid://dlsyhhilwjdb3" path="res://assets/animations/title/shapes/shape_3785.svg" id="180_o67j3"]
-
 [ext_resource type="Texture2D" uid="uid://d4bns4d1ryy8i" path="res://assets/animations/title/shapes/shape_3704.svg" id="181_cq50o"]
-
 [ext_resource type="Texture2D" uid="uid://uhjk41ttvpuf" path="res://assets/animations/title/sprites/sprite_3737.svg" id="182_2pwlr"]
-
 [ext_resource type="AudioStream" uid="uid://btbewwq1ynfp4" path="res://assets/animations/title/audio/loop_munch.wav" id="snd_LoopMunch"]
-
 [ext_resource type="Texture2D" uid="uid://byhaiorut4s4f" path="res://assets/animations/title/morphs/morph_3643_0.svg" id="tex_10"]
-
 [ext_resource type="Texture2D" uid="uid://bmb1va2ag42y1" path="res://assets/animations/title/morphs/morph_3643_10923.svg" id="tex_11"]
-
 [ext_resource type="Texture2D" uid="uid://csrx46mkntats" path="res://assets/animations/title/morphs/morph_3643_21845.svg" id="tex_12"]
-
 [ext_resource type="Texture2D" uid="uid://0cfcuilmvba0" path="res://assets/animations/title/morphs/morph_3643_32768.svg" id="tex_13"]
-
 [ext_resource type="Texture2D" uid="uid://rollqh28cilq" path="res://assets/animations/title/morphs/morph_3643_43691.svg" id="tex_14"]
-
 [ext_resource type="Texture2D" uid="uid://dknnil1shln6y" path="res://assets/animations/title/morphs/morph_3643_54613.svg" id="tex_15"]
-
 [ext_resource type="Texture2D" uid="uid://33icg35x63ng" path="res://assets/animations/title/morphs/morph_3655_0.svg" id="tex_16"]
-
 [ext_resource type="Texture2D" uid="uid://dcbg5hc3y8ya6" path="res://assets/animations/title/morphs/morph_3655_13107.svg" id="tex_17"]
-
 [ext_resource type="Texture2D" uid="uid://ch6ybayybgj7u" path="res://assets/animations/title/morphs/morph_3655_26214.svg" id="tex_18"]
-
 [ext_resource type="Texture2D" uid="uid://dnh1pcvhgkktc" path="res://assets/animations/title/morphs/morph_3655_39322.svg" id="tex_19"]
-
 [ext_resource type="Texture2D" uid="uid://cijkn0htvx68x" path="res://assets/animations/title/morphs/morph_3655_52429.svg" id="tex_20"]
-
 [ext_resource type="Texture2D" uid="uid://btejlulofwcb6" path="res://assets/animations/title/shapes/shape_3649.svg" id="tex_78"]
-
 [ext_resource type="Texture2D" uid="uid://bjqishv7kbqcw" path="res://assets/animations/title/shapes/shape_3650.svg" id="tex_79"]
-
 [ext_resource type="Texture2D" uid="uid://chsxl6kbts1j3" path="res://assets/animations/title/shapes/shape_3653.svg" id="tex_82"]
-
 [ext_resource type="Texture2D" uid="uid://dyoiqnthu3q4v" path="res://assets/animations/title/shapes/shape_3661.svg" id="tex_89"]
-
 [ext_resource type="Texture2D" uid="uid://u0vapaysxhmc" path="res://assets/animations/title/sprites/sprite_3673_blur_r-1080.png" id="tex_159"]
-
 [ext_resource type="Texture2D" uid="uid://b8sjw5kjijovg" path="res://assets/animations/title/sprites/sprite_3673_blur_r-192.png" id="tex_160"]
-
 [ext_resource type="Texture2D" uid="uid://j5rq7stgoi6f" path="res://assets/animations/title/sprites/sprite_3673_blur_r1188.png" id="tex_161"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_puff"]
@@ -12838,13 +12639,613 @@ tracks/1035/keys = {
 "update": 0,
 "values": [Vector2(1276.8704, 485.37723), Vector2(1276.8704, 485.37723), Vector2(1276.8704, 485.37723), Vector2(1276.8704, 486.87723), Vector2(1276.8704, 485.37723), Vector2(1276.8704, 485.37723), Vector2(1276.8704, 488.37723), Vector2(1276.8704, 485.37723), Vector2(1276.8704, 485.37723), Vector2(1276.8704, 488.57724), Vector2(1276.8704, 482.17725), Vector2(1276.8704, 485.37723), Vector2(1276.8704, 485.37723), Vector2(1276.8704, 486.97723), Vector2(1276.8704, 485.37723), Vector2(1276.8704, 486.97723), Vector2(1276.8704, 482.17725), Vector2(1276.8704, 482.17725), Vector2(1276.8704, 477.87723), Vector2(1276.8704, 489.87723), Vector2(1276.8704, 481.62723), Vector2(1276.8704, 487.62723), Vector2(1276.8704, 483.87723), Vector2(1276.8704, 485.37723), Vector2(1276.8704, 485.37723), Vector2(1276.8704, 478.97723), Vector2(1276.8704, 488.57724), Vector2(1276.8704, 479.77725), Vector2(1276.8704, 488.57724), Vector2(1276.8704, 485.37723), Vector2(1276.8704, 485.37723), Vector2(1276.8704, 482.17725), Vector2(1276.8704, 488.57724), Vector2(1276.8704, 485.37723), Vector2(1276.8704, 485.37723), Vector2(371.92038, 169.42725), Vector2(371.92038, 169.42725)]
 }
-tracks/1036/type = "audio"
+tracks/1036/type = "value"
 tracks/1036/imported = false
 tracks/1036/enabled = true
-tracks/1036/path = NodePath("BirdsongLonger")
+tracks/1036/path = NodePath("Warmup/W00:visible")
 tracks/1036/interp = 1
 tracks/1036/loop_wrap = true
 tracks/1036/keys = {
+"times": PackedFloat32Array(0, 0.033333, 0.066667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1037/type = "value"
+tracks/1037/imported = false
+tracks/1037/enabled = true
+tracks/1037/path = NodePath("Warmup/W01:visible")
+tracks/1037/interp = 1
+tracks/1037/loop_wrap = true
+tracks/1037/keys = {
+"times": PackedFloat32Array(0, 0.066667, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1038/type = "value"
+tracks/1038/imported = false
+tracks/1038/enabled = true
+tracks/1038/path = NodePath("Warmup/W02:visible")
+tracks/1038/interp = 1
+tracks/1038/loop_wrap = true
+tracks/1038/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.133333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1039/type = "value"
+tracks/1039/imported = false
+tracks/1039/enabled = true
+tracks/1039/path = NodePath("Warmup/W03:visible")
+tracks/1039/interp = 1
+tracks/1039/loop_wrap = true
+tracks/1039/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.166667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1040/type = "value"
+tracks/1040/imported = false
+tracks/1040/enabled = true
+tracks/1040/path = NodePath("Warmup/W04:visible")
+tracks/1040/interp = 1
+tracks/1040/loop_wrap = true
+tracks/1040/keys = {
+"times": PackedFloat32Array(0, 0.166667, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1041/type = "value"
+tracks/1041/imported = false
+tracks/1041/enabled = true
+tracks/1041/path = NodePath("Warmup/W05:visible")
+tracks/1041/interp = 1
+tracks/1041/loop_wrap = true
+tracks/1041/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.233333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1042/type = "value"
+tracks/1042/imported = false
+tracks/1042/enabled = true
+tracks/1042/path = NodePath("Warmup/W06:visible")
+tracks/1042/interp = 1
+tracks/1042/loop_wrap = true
+tracks/1042/keys = {
+"times": PackedFloat32Array(0, 0.233333, 0.266667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1043/type = "value"
+tracks/1043/imported = false
+tracks/1043/enabled = true
+tracks/1043/path = NodePath("Warmup/W07:visible")
+tracks/1043/interp = 1
+tracks/1043/loop_wrap = true
+tracks/1043/keys = {
+"times": PackedFloat32Array(0, 0.266667, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1044/type = "value"
+tracks/1044/imported = false
+tracks/1044/enabled = true
+tracks/1044/path = NodePath("Warmup/W08:visible")
+tracks/1044/interp = 1
+tracks/1044/loop_wrap = true
+tracks/1044/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.333333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1045/type = "value"
+tracks/1045/imported = false
+tracks/1045/enabled = true
+tracks/1045/path = NodePath("Warmup/W09:visible")
+tracks/1045/interp = 1
+tracks/1045/loop_wrap = true
+tracks/1045/keys = {
+"times": PackedFloat32Array(0, 0.333333, 0.366667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1046/type = "value"
+tracks/1046/imported = false
+tracks/1046/enabled = true
+tracks/1046/path = NodePath("Warmup/W10:visible")
+tracks/1046/interp = 1
+tracks/1046/loop_wrap = true
+tracks/1046/keys = {
+"times": PackedFloat32Array(0, 0.366667, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1047/type = "value"
+tracks/1047/imported = false
+tracks/1047/enabled = true
+tracks/1047/path = NodePath("Warmup/W11:visible")
+tracks/1047/interp = 1
+tracks/1047/loop_wrap = true
+tracks/1047/keys = {
+"times": PackedFloat32Array(0, 0.4, 0.433333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1048/type = "value"
+tracks/1048/imported = false
+tracks/1048/enabled = true
+tracks/1048/path = NodePath("Warmup/W12:visible")
+tracks/1048/interp = 1
+tracks/1048/loop_wrap = true
+tracks/1048/keys = {
+"times": PackedFloat32Array(0, 0.433333, 0.466667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1049/type = "value"
+tracks/1049/imported = false
+tracks/1049/enabled = true
+tracks/1049/path = NodePath("Warmup/W13:visible")
+tracks/1049/interp = 1
+tracks/1049/loop_wrap = true
+tracks/1049/keys = {
+"times": PackedFloat32Array(0, 0.466667, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1050/type = "value"
+tracks/1050/imported = false
+tracks/1050/enabled = true
+tracks/1050/path = NodePath("Warmup/W14:visible")
+tracks/1050/interp = 1
+tracks/1050/loop_wrap = true
+tracks/1050/keys = {
+"times": PackedFloat32Array(0, 0.5, 0.533333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1051/type = "value"
+tracks/1051/imported = false
+tracks/1051/enabled = true
+tracks/1051/path = NodePath("Warmup/W15:visible")
+tracks/1051/interp = 1
+tracks/1051/loop_wrap = true
+tracks/1051/keys = {
+"times": PackedFloat32Array(0, 0.533333, 0.566667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1052/type = "value"
+tracks/1052/imported = false
+tracks/1052/enabled = true
+tracks/1052/path = NodePath("Warmup/W16:visible")
+tracks/1052/interp = 1
+tracks/1052/loop_wrap = true
+tracks/1052/keys = {
+"times": PackedFloat32Array(0, 0.566667, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1053/type = "value"
+tracks/1053/imported = false
+tracks/1053/enabled = true
+tracks/1053/path = NodePath("Warmup/W17:visible")
+tracks/1053/interp = 1
+tracks/1053/loop_wrap = true
+tracks/1053/keys = {
+"times": PackedFloat32Array(0, 0.6, 0.633333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1054/type = "value"
+tracks/1054/imported = false
+tracks/1054/enabled = true
+tracks/1054/path = NodePath("Warmup/W18:visible")
+tracks/1054/interp = 1
+tracks/1054/loop_wrap = true
+tracks/1054/keys = {
+"times": PackedFloat32Array(0, 0.633333, 0.666667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1055/type = "value"
+tracks/1055/imported = false
+tracks/1055/enabled = true
+tracks/1055/path = NodePath("Warmup/W19:visible")
+tracks/1055/interp = 1
+tracks/1055/loop_wrap = true
+tracks/1055/keys = {
+"times": PackedFloat32Array(0, 0.666667, 0.7),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1056/type = "value"
+tracks/1056/imported = false
+tracks/1056/enabled = true
+tracks/1056/path = NodePath("Warmup/W20:visible")
+tracks/1056/interp = 1
+tracks/1056/loop_wrap = true
+tracks/1056/keys = {
+"times": PackedFloat32Array(0, 0.7, 0.733333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1057/type = "value"
+tracks/1057/imported = false
+tracks/1057/enabled = true
+tracks/1057/path = NodePath("Warmup/W21:visible")
+tracks/1057/interp = 1
+tracks/1057/loop_wrap = true
+tracks/1057/keys = {
+"times": PackedFloat32Array(0, 0.733333, 0.766667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1058/type = "value"
+tracks/1058/imported = false
+tracks/1058/enabled = true
+tracks/1058/path = NodePath("Warmup/W22:visible")
+tracks/1058/interp = 1
+tracks/1058/loop_wrap = true
+tracks/1058/keys = {
+"times": PackedFloat32Array(0, 0.766667, 0.8),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1059/type = "value"
+tracks/1059/imported = false
+tracks/1059/enabled = true
+tracks/1059/path = NodePath("Warmup/W23:visible")
+tracks/1059/interp = 1
+tracks/1059/loop_wrap = true
+tracks/1059/keys = {
+"times": PackedFloat32Array(0, 0.8, 0.833333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1060/type = "value"
+tracks/1060/imported = false
+tracks/1060/enabled = true
+tracks/1060/path = NodePath("Warmup/W24:visible")
+tracks/1060/interp = 1
+tracks/1060/loop_wrap = true
+tracks/1060/keys = {
+"times": PackedFloat32Array(0, 0.833333, 0.866667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1061/type = "value"
+tracks/1061/imported = false
+tracks/1061/enabled = true
+tracks/1061/path = NodePath("Warmup/W25:visible")
+tracks/1061/interp = 1
+tracks/1061/loop_wrap = true
+tracks/1061/keys = {
+"times": PackedFloat32Array(0, 0.866667, 0.9),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1062/type = "value"
+tracks/1062/imported = false
+tracks/1062/enabled = true
+tracks/1062/path = NodePath("Warmup/W26:visible")
+tracks/1062/interp = 1
+tracks/1062/loop_wrap = true
+tracks/1062/keys = {
+"times": PackedFloat32Array(0, 0.9, 0.933333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1063/type = "value"
+tracks/1063/imported = false
+tracks/1063/enabled = true
+tracks/1063/path = NodePath("Warmup/W27:visible")
+tracks/1063/interp = 1
+tracks/1063/loop_wrap = true
+tracks/1063/keys = {
+"times": PackedFloat32Array(0, 0.933333, 0.966667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1064/type = "value"
+tracks/1064/imported = false
+tracks/1064/enabled = true
+tracks/1064/path = NodePath("Warmup/W28:visible")
+tracks/1064/interp = 1
+tracks/1064/loop_wrap = true
+tracks/1064/keys = {
+"times": PackedFloat32Array(0, 0.966667, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1065/type = "value"
+tracks/1065/imported = false
+tracks/1065/enabled = true
+tracks/1065/path = NodePath("Warmup/W29:visible")
+tracks/1065/interp = 1
+tracks/1065/loop_wrap = true
+tracks/1065/keys = {
+"times": PackedFloat32Array(0, 1, 1.033333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1066/type = "value"
+tracks/1066/imported = false
+tracks/1066/enabled = true
+tracks/1066/path = NodePath("Warmup/W30:visible")
+tracks/1066/interp = 1
+tracks/1066/loop_wrap = true
+tracks/1066/keys = {
+"times": PackedFloat32Array(0, 1.033333, 1.066667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1067/type = "value"
+tracks/1067/imported = false
+tracks/1067/enabled = true
+tracks/1067/path = NodePath("Warmup/W31:visible")
+tracks/1067/interp = 1
+tracks/1067/loop_wrap = true
+tracks/1067/keys = {
+"times": PackedFloat32Array(0, 1.066667, 1.1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1068/type = "value"
+tracks/1068/imported = false
+tracks/1068/enabled = true
+tracks/1068/path = NodePath("Warmup/W32:visible")
+tracks/1068/interp = 1
+tracks/1068/loop_wrap = true
+tracks/1068/keys = {
+"times": PackedFloat32Array(0, 1.1, 1.133333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1069/type = "value"
+tracks/1069/imported = false
+tracks/1069/enabled = true
+tracks/1069/path = NodePath("Warmup/W33:visible")
+tracks/1069/interp = 1
+tracks/1069/loop_wrap = true
+tracks/1069/keys = {
+"times": PackedFloat32Array(0, 1.133333, 1.166667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1070/type = "value"
+tracks/1070/imported = false
+tracks/1070/enabled = true
+tracks/1070/path = NodePath("Warmup/W34:visible")
+tracks/1070/interp = 1
+tracks/1070/loop_wrap = true
+tracks/1070/keys = {
+"times": PackedFloat32Array(0, 1.166667, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1071/type = "value"
+tracks/1071/imported = false
+tracks/1071/enabled = true
+tracks/1071/path = NodePath("Warmup/W35:visible")
+tracks/1071/interp = 1
+tracks/1071/loop_wrap = true
+tracks/1071/keys = {
+"times": PackedFloat32Array(0, 1.2, 1.233333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1072/type = "value"
+tracks/1072/imported = false
+tracks/1072/enabled = true
+tracks/1072/path = NodePath("Warmup/W36:visible")
+tracks/1072/interp = 1
+tracks/1072/loop_wrap = true
+tracks/1072/keys = {
+"times": PackedFloat32Array(0, 1.233333, 1.266667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1073/type = "value"
+tracks/1073/imported = false
+tracks/1073/enabled = true
+tracks/1073/path = NodePath("Warmup/W37:visible")
+tracks/1073/interp = 1
+tracks/1073/loop_wrap = true
+tracks/1073/keys = {
+"times": PackedFloat32Array(0, 1.266667, 1.3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1074/type = "value"
+tracks/1074/imported = false
+tracks/1074/enabled = true
+tracks/1074/path = NodePath("Warmup/W38:visible")
+tracks/1074/interp = 1
+tracks/1074/loop_wrap = true
+tracks/1074/keys = {
+"times": PackedFloat32Array(0, 1.3, 1.333333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1075/type = "value"
+tracks/1075/imported = false
+tracks/1075/enabled = true
+tracks/1075/path = NodePath("Warmup/W39:visible")
+tracks/1075/interp = 1
+tracks/1075/loop_wrap = true
+tracks/1075/keys = {
+"times": PackedFloat32Array(0, 1.333333, 1.366667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1076/type = "value"
+tracks/1076/imported = false
+tracks/1076/enabled = true
+tracks/1076/path = NodePath("Warmup/W40:visible")
+tracks/1076/interp = 1
+tracks/1076/loop_wrap = true
+tracks/1076/keys = {
+"times": PackedFloat32Array(0, 1.366667, 1.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1077/type = "value"
+tracks/1077/imported = false
+tracks/1077/enabled = true
+tracks/1077/path = NodePath("Warmup/W41:visible")
+tracks/1077/interp = 1
+tracks/1077/loop_wrap = true
+tracks/1077/keys = {
+"times": PackedFloat32Array(0, 1.4, 1.433333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1078/type = "value"
+tracks/1078/imported = false
+tracks/1078/enabled = true
+tracks/1078/path = NodePath("Warmup/W42:visible")
+tracks/1078/interp = 1
+tracks/1078/loop_wrap = true
+tracks/1078/keys = {
+"times": PackedFloat32Array(0, 1.433333, 1.466667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1079/type = "value"
+tracks/1079/imported = false
+tracks/1079/enabled = true
+tracks/1079/path = NodePath("Warmup/W43:visible")
+tracks/1079/interp = 1
+tracks/1079/loop_wrap = true
+tracks/1079/keys = {
+"times": PackedFloat32Array(0, 1.466667, 1.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1080/type = "value"
+tracks/1080/imported = false
+tracks/1080/enabled = true
+tracks/1080/path = NodePath("Warmup/W44:visible")
+tracks/1080/interp = 1
+tracks/1080/loop_wrap = true
+tracks/1080/keys = {
+"times": PackedFloat32Array(0, 1.5, 1.533333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1081/type = "value"
+tracks/1081/imported = false
+tracks/1081/enabled = true
+tracks/1081/path = NodePath("Warmup/W45:visible")
+tracks/1081/interp = 1
+tracks/1081/loop_wrap = true
+tracks/1081/keys = {
+"times": PackedFloat32Array(0, 1.533333, 1.566667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1082/type = "value"
+tracks/1082/imported = false
+tracks/1082/enabled = true
+tracks/1082/path = NodePath("Warmup/W46:visible")
+tracks/1082/interp = 1
+tracks/1082/loop_wrap = true
+tracks/1082/keys = {
+"times": PackedFloat32Array(0, 1.566667, 1.6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1083/type = "value"
+tracks/1083/imported = false
+tracks/1083/enabled = true
+tracks/1083/path = NodePath("Warmup/W47:visible")
+tracks/1083/interp = 1
+tracks/1083/loop_wrap = true
+tracks/1083/keys = {
+"times": PackedFloat32Array(0, 1.6, 1.633333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1084/type = "value"
+tracks/1084/imported = false
+tracks/1084/enabled = true
+tracks/1084/path = NodePath("Warmup/W48:visible")
+tracks/1084/interp = 1
+tracks/1084/loop_wrap = true
+tracks/1084/keys = {
+"times": PackedFloat32Array(0, 1.633333, 1.666667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1085/type = "value"
+tracks/1085/imported = false
+tracks/1085/enabled = true
+tracks/1085/path = NodePath("Warmup/W49:visible")
+tracks/1085/interp = 1
+tracks/1085/loop_wrap = true
+tracks/1085/keys = {
+"times": PackedFloat32Array(0, 1.666667, 1.7),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1086/type = "audio"
+tracks/1086/imported = false
+tracks/1086/enabled = true
+tracks/1086/path = NodePath("BirdsongLonger")
+tracks/1086/interp = 1
+tracks/1086/loop_wrap = true
+tracks/1086/keys = {
 "clips": [{
 "end_offset": 0.0,
 "start_offset": 0.0,
@@ -12852,14 +13253,14 @@ tracks/1036/keys = {
 }],
 "times": PackedFloat32Array(0)
 }
-tracks/1036/use_blend = true
-tracks/1037/type = "audio"
-tracks/1037/imported = false
-tracks/1037/enabled = true
-tracks/1037/path = NodePath("ExplosionBig")
-tracks/1037/interp = 1
-tracks/1037/loop_wrap = true
-tracks/1037/keys = {
+tracks/1086/use_blend = true
+tracks/1087/type = "audio"
+tracks/1087/imported = false
+tracks/1087/enabled = true
+tracks/1087/path = NodePath("ExplosionBig")
+tracks/1087/interp = 1
+tracks/1087/loop_wrap = true
+tracks/1087/keys = {
 "clips": [{
 "end_offset": 0.0,
 "start_offset": 0.0,
@@ -12867,14 +13268,14 @@ tracks/1037/keys = {
 }],
 "times": PackedFloat32Array(2.033333)
 }
-tracks/1037/use_blend = true
-tracks/1038/type = "audio"
-tracks/1038/imported = false
-tracks/1038/enabled = true
-tracks/1038/path = NodePath("ExplosionHuge")
-tracks/1038/interp = 1
-tracks/1038/loop_wrap = true
-tracks/1038/keys = {
+tracks/1087/use_blend = true
+tracks/1088/type = "audio"
+tracks/1088/imported = false
+tracks/1088/enabled = true
+tracks/1088/path = NodePath("ExplosionHuge")
+tracks/1088/interp = 1
+tracks/1088/loop_wrap = true
+tracks/1088/keys = {
 "clips": [{
 "end_offset": 0.0,
 "start_offset": 0.0,
@@ -12886,14 +13287,14 @@ tracks/1038/keys = {
 }],
 "times": PackedFloat32Array(2.366667, 2.6)
 }
-tracks/1038/use_blend = true
-tracks/1039/type = "audio"
-tracks/1039/imported = false
-tracks/1039/enabled = true
-tracks/1039/path = NodePath("ExplosionMedium")
-tracks/1039/interp = 1
-tracks/1039/loop_wrap = true
-tracks/1039/keys = {
+tracks/1088/use_blend = true
+tracks/1089/type = "audio"
+tracks/1089/imported = false
+tracks/1089/enabled = true
+tracks/1089/path = NodePath("ExplosionMedium")
+tracks/1089/interp = 1
+tracks/1089/loop_wrap = true
+tracks/1089/keys = {
 "clips": [{
 "end_offset": 0.0,
 "start_offset": 0.0,
@@ -12905,14 +13306,14 @@ tracks/1039/keys = {
 }],
 "times": PackedFloat32Array(1.666667, 2.466667)
 }
-tracks/1039/use_blend = true
-tracks/1040/type = "audio"
-tracks/1040/imported = false
-tracks/1040/enabled = true
-tracks/1040/path = NodePath("GrassHitLogo")
-tracks/1040/interp = 1
-tracks/1040/loop_wrap = true
-tracks/1040/keys = {
+tracks/1089/use_blend = true
+tracks/1090/type = "audio"
+tracks/1090/imported = false
+tracks/1090/enabled = true
+tracks/1090/path = NodePath("GrassHitLogo")
+tracks/1090/interp = 1
+tracks/1090/loop_wrap = true
+tracks/1090/keys = {
 "clips": [{
 "end_offset": 0.0,
 "start_offset": 0.0,
@@ -12920,14 +13321,14 @@ tracks/1040/keys = {
 }],
 "times": PackedFloat32Array(3.8)
 }
-tracks/1040/use_blend = true
-tracks/1041/type = "audio"
-tracks/1041/imported = false
-tracks/1041/enabled = true
-tracks/1041/path = NodePath("HitGround")
-tracks/1041/interp = 1
-tracks/1041/loop_wrap = true
-tracks/1041/keys = {
+tracks/1090/use_blend = true
+tracks/1091/type = "audio"
+tracks/1091/imported = false
+tracks/1091/enabled = true
+tracks/1091/path = NodePath("HitGround")
+tracks/1091/interp = 1
+tracks/1091/loop_wrap = true
+tracks/1091/keys = {
 "clips": [{
 "end_offset": 0.0,
 "start_offset": 0.0,
@@ -12935,14 +13336,14 @@ tracks/1041/keys = {
 }],
 "times": PackedFloat32Array(3.6)
 }
-tracks/1041/use_blend = true
-tracks/1042/type = "audio"
-tracks/1042/imported = false
-tracks/1042/enabled = true
-tracks/1042/path = NodePath("HitGroundLong")
-tracks/1042/interp = 1
-tracks/1042/loop_wrap = true
-tracks/1042/keys = {
+tracks/1091/use_blend = true
+tracks/1092/type = "audio"
+tracks/1092/imported = false
+tracks/1092/enabled = true
+tracks/1092/path = NodePath("HitGroundLong")
+tracks/1092/interp = 1
+tracks/1092/loop_wrap = true
+tracks/1092/keys = {
 "clips": [{
 "end_offset": 0.0,
 "start_offset": 0.0,
@@ -12950,14 +13351,14 @@ tracks/1042/keys = {
 }],
 "times": PackedFloat32Array(3.266667)
 }
-tracks/1042/use_blend = true
-tracks/1043/type = "audio"
-tracks/1043/imported = false
-tracks/1043/enabled = true
-tracks/1043/path = NodePath("MonkeyLand")
-tracks/1043/interp = 1
-tracks/1043/loop_wrap = true
-tracks/1043/keys = {
+tracks/1092/use_blend = true
+tracks/1093/type = "audio"
+tracks/1093/imported = false
+tracks/1093/enabled = true
+tracks/1093/path = NodePath("MonkeyLand")
+tracks/1093/interp = 1
+tracks/1093/loop_wrap = true
+tracks/1093/keys = {
 "clips": [{
 "end_offset": 0.0,
 "start_offset": 0.0,
@@ -12965,14 +13366,14 @@ tracks/1043/keys = {
 }],
 "times": PackedFloat32Array(5.5)
 }
-tracks/1043/use_blend = true
-tracks/1044/type = "audio"
-tracks/1044/imported = false
-tracks/1044/enabled = true
-tracks/1044/path = NodePath("MonkeyScream")
-tracks/1044/interp = 1
-tracks/1044/loop_wrap = true
-tracks/1044/keys = {
+tracks/1093/use_blend = true
+tracks/1094/type = "audio"
+tracks/1094/imported = false
+tracks/1094/enabled = true
+tracks/1094/path = NodePath("MonkeyScream")
+tracks/1094/interp = 1
+tracks/1094/loop_wrap = true
+tracks/1094/keys = {
 "clips": [{
 "end_offset": 0.0,
 "start_offset": 0.0,
@@ -12980,14 +13381,14 @@ tracks/1044/keys = {
 }],
 "times": PackedFloat32Array(1.766667)
 }
-tracks/1044/use_blend = true
-tracks/1045/type = "audio"
-tracks/1045/imported = false
-tracks/1045/enabled = true
-tracks/1045/path = NodePath("MonkeyScream2")
-tracks/1045/interp = 1
-tracks/1045/loop_wrap = true
-tracks/1045/keys = {
+tracks/1094/use_blend = true
+tracks/1095/type = "audio"
+tracks/1095/imported = false
+tracks/1095/enabled = true
+tracks/1095/path = NodePath("MonkeyScream2")
+tracks/1095/interp = 1
+tracks/1095/loop_wrap = true
+tracks/1095/keys = {
 "clips": [{
 "end_offset": 0.0,
 "start_offset": 0.0,
@@ -12995,14 +13396,14 @@ tracks/1045/keys = {
 }],
 "times": PackedFloat32Array(2.6)
 }
-tracks/1045/use_blend = true
-tracks/1046/type = "audio"
-tracks/1046/imported = false
-tracks/1046/enabled = true
-tracks/1046/path = NodePath("PlayHitGrass")
-tracks/1046/interp = 1
-tracks/1046/loop_wrap = true
-tracks/1046/keys = {
+tracks/1095/use_blend = true
+tracks/1096/type = "audio"
+tracks/1096/imported = false
+tracks/1096/enabled = true
+tracks/1096/path = NodePath("PlayHitGrass")
+tracks/1096/interp = 1
+tracks/1096/loop_wrap = true
+tracks/1096/keys = {
 "clips": [{
 "end_offset": 0.0,
 "start_offset": 0.0,
@@ -13010,14 +13411,14 @@ tracks/1046/keys = {
 }],
 "times": PackedFloat32Array(4.633333)
 }
-tracks/1046/use_blend = true
-tracks/1047/type = "audio"
-tracks/1047/imported = false
-tracks/1047/enabled = true
-tracks/1047/path = NodePath("Woosh04")
-tracks/1047/interp = 1
-tracks/1047/loop_wrap = true
-tracks/1047/keys = {
+tracks/1096/use_blend = true
+tracks/1097/type = "audio"
+tracks/1097/imported = false
+tracks/1097/enabled = true
+tracks/1097/path = NodePath("Woosh04")
+tracks/1097/interp = 1
+tracks/1097/loop_wrap = true
+tracks/1097/keys = {
 "clips": [{
 "end_offset": 0.0,
 "start_offset": 0.0,
@@ -13033,7 +13434,7 @@ tracks/1047/keys = {
 }],
 "times": PackedFloat32Array(2.6, 4.166667, 7.433333)
 }
-tracks/1047/use_blend = true
+tracks/1097/use_blend = true
 
 [sub_resource type="Animation" id="Animation_munch"]
 resource_name = "munch"
@@ -18156,6 +18557,654 @@ texture = ExtResource("52_7a6pm")
 centered = false
 offset = Vector2(-24.99375, -18.346874)
 
+[node name="Warmup" type="Node2D" parent="." unique_id=1050442875]
+modulate = Color(1, 1, 1, 0.005)
+
+[node name="W00" type="Node2D" parent="Warmup" unique_id=1210141357]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W00" unique_id=1984656056]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("37_rutbm")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W00" unique_id=972076589]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("19_icwss")
+
+[node name="W01" type="Node2D" parent="Warmup" unique_id=1474285787]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W01" unique_id=931639429]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("48_c8bdy")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W01" unique_id=1087050724]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("35_iyiyp")
+
+[node name="W02" type="Node2D" parent="Warmup" unique_id=224842864]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W02" unique_id=1225622635]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("45_234sq")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W02" unique_id=1918188531]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("46_slpqi")
+
+[node name="W03" type="Node2D" parent="Warmup" unique_id=376100918]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W03" unique_id=619004485]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("62_twbe5")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W03" unique_id=226905156]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("63_m8agq")
+
+[node name="W04" type="Node2D" parent="Warmup" unique_id=1043909777]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W04" unique_id=446385743]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("114_d28ui")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W04" unique_id=2061259170]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("40_hp86m")
+
+[node name="W05" type="Node2D" parent="Warmup" unique_id=2073992012]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W05" unique_id=1798479421]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("115_30hc8")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W05" unique_id=741964692]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("18_kxpdn")
+
+[node name="W06" type="Node2D" parent="Warmup" unique_id=1799241532]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W06" unique_id=814102931]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("41_sp5e3")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W06" unique_id=1094775020]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("17_221lf")
+
+[node name="W07" type="Node2D" parent="Warmup" unique_id=2089537231]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W07" unique_id=1994333610]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("66_3m3ig")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W07" unique_id=1923159194]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("167_scs8b")
+
+[node name="W08" type="Node2D" parent="Warmup" unique_id=1633898615]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W08" unique_id=1293274320]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("20_glw84")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W08" unique_id=1273930460]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("117_03dgx")
+
+[node name="W09" type="Node2D" parent="Warmup" unique_id=2051524872]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W09" unique_id=1289838282]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("181_cq50o")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W09" unique_id=298655279]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("9_vup6t")
+
+[node name="W10" type="Node2D" parent="Warmup" unique_id=203359354]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W10" unique_id=746229562]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("16_ld68y")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W10" unique_id=1080945662]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("116_qf4dr")
+
+[node name="W11" type="Node2D" parent="Warmup" unique_id=1255299321]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W11" unique_id=1614672144]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("42_ga745")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W11" unique_id=1449525940]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("26_xpiqk")
+
+[node name="W12" type="Node2D" parent="Warmup" unique_id=645405983]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W12" unique_id=1032445104]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("27_v2r7o")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W12" unique_id=1878912303]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("28_yxe0a")
+
+[node name="W13" type="Node2D" parent="Warmup" unique_id=1175280500]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W13" unique_id=291368017]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("29_ao415")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W13" unique_id=1315610924]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("33_2h5vm")
+
+[node name="W14" type="Node2D" parent="Warmup" unique_id=1737751123]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W14" unique_id=1464691746]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("43_2l6aj")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W14" unique_id=793880190]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("65_xiswl")
+
+[node name="W15" type="Node2D" parent="Warmup" unique_id=1666797768]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W15" unique_id=2036761823]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("67_388bl")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W15" unique_id=408810681]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("68_t3qhn")
+
+[node name="W16" type="Node2D" parent="Warmup" unique_id=2131803903]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W16" unique_id=198283807]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("69_vjib4")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W16" unique_id=324231616]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("70_247lh")
+
+[node name="W17" type="Node2D" parent="Warmup" unique_id=344289856]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W17" unique_id=1729582774]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("14_71ik3")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W17" unique_id=645266260]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("22_7knx1")
+
+[node name="W18" type="Node2D" parent="Warmup" unique_id=75486347]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W18" unique_id=534104404]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("140_ck5rk")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W18" unique_id=2109919850]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("15_53c4p")
+
+[node name="W19" type="Node2D" parent="Warmup" unique_id=113418695]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W19" unique_id=1730652621]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("24_1fovf")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W19" unique_id=2147201030]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("141_bd4fy")
+
+[node name="W20" type="Node2D" parent="Warmup" unique_id=172877102]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W20" unique_id=2051522683]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("146_mpt1d")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W20" unique_id=1269164142]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("13_nd1fy")
+
+[node name="W21" type="Node2D" parent="Warmup" unique_id=953833863]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W21" unique_id=1696083702]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("21_4q1x0")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W21" unique_id=1781354848]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("25_s6b65")
+
+[node name="W22" type="Node2D" parent="Warmup" unique_id=1616527593]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W22" unique_id=1988298297]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("182_2pwlr")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W22" unique_id=652040607]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("142_24mkj")
+
+[node name="W23" type="Node2D" parent="Warmup" unique_id=141876090]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W23" unique_id=313362660]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("147_dpo8f")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W23" unique_id=1788208705]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("118_x53ew")
+
+[node name="W24" type="Node2D" parent="Warmup" unique_id=882507801]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W24" unique_id=1225563521]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("23_42yrt")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W24" unique_id=736816956]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("83_8hwtp")
+
+[node name="W25" type="Node2D" parent="Warmup" unique_id=834136486]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W25" unique_id=1217673406]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("143_6etg7")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W25" unique_id=18622367]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("148_t830v")
+
+[node name="W26" type="Node2D" parent="Warmup" unique_id=2014954600]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W26" unique_id=247530933]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("119_k100d")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W26" unique_id=775700068]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("64_4jqyd")
+
+[node name="W27" type="Node2D" parent="Warmup" unique_id=1893496771]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W27" unique_id=2087970278]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("144_8wwvw")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W27" unique_id=858743521]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("149_sb4an")
+
+[node name="W28" type="Node2D" parent="Warmup" unique_id=1618071145]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W28" unique_id=1642353807]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("120_4wo5p")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W28" unique_id=1503455757]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("145_6peev")
+
+[node name="W29" type="Node2D" parent="Warmup" unique_id=2087244416]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W29" unique_id=103592601]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("150_2rjqa")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W29" unique_id=1638021045]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("121_vw5dg")
+
+[node name="W30" type="Node2D" parent="Warmup" unique_id=1264686647]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W30" unique_id=1014162455]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("124_y7s61")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W30" unique_id=933416984]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("151_elttw")
+
+[node name="W31" type="Node2D" parent="Warmup" unique_id=1417055863]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W31" unique_id=1831089857]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("122_ogkj2")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W31" unique_id=159787480]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("12_ymytn")
+
+[node name="W32" type="Node2D" parent="Warmup" unique_id=1305159586]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W32" unique_id=279199595]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("123_6ie7x")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W32" unique_id=1171900035]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("10_ccyu8")
+
+[node name="W33" type="Node2D" parent="Warmup" unique_id=516575379]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W33" unique_id=746541495]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("11_yx46n")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W33" unique_id=902055510]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("97_rspko")
+
+[node name="W34" type="Node2D" parent="Warmup" unique_id=1331508256]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W34" unique_id=606149357]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("98_2tt4s")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W34" unique_id=877142785]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("4_ajbxl")
+
+[node name="W35" type="Node2D" parent="Warmup" unique_id=1105111625]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W35" unique_id=136670251]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("30_h0hsv")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W35" unique_id=1837603983]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("44_621tv")
+
+[node name="W36" type="Node2D" parent="Warmup" unique_id=1977785125]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W36" unique_id=124937889]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("136_ywrqc")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W36" unique_id=566635414]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("137_f0r3w")
+
+[node name="W37" type="Node2D" parent="Warmup" unique_id=1567898527]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W37" unique_id=1360211641]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("138_d7clv")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W37" unique_id=1098543973]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("139_njop1")
+
+[node name="W38" type="Node2D" parent="Warmup" unique_id=1002319309]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W38" unique_id=2006765139]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("161_syr45")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W38" unique_id=1784368299]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("153_syha4")
+
+[node name="W39" type="Node2D" parent="Warmup" unique_id=1051393386]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W39" unique_id=557722845]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("49_nl1vp")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W39" unique_id=645244553]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("50_njgjk")
+
+[node name="W40" type="Node2D" parent="Warmup" unique_id=856673943]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W40" unique_id=353064765]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("57_syk8u")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W40" unique_id=844011579]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("59_k32fy")
+
+[node name="W41" type="Node2D" parent="Warmup" unique_id=199189721]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W41" unique_id=1678725812]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("154_4tl5w")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W41" unique_id=1825829683]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("155_ygesu")
+
+[node name="W42" type="Node2D" parent="Warmup" unique_id=935945041]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W42" unique_id=319979067]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("175_m4s8l")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W42" unique_id=1185094522]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("58_q6hlj")
+
+[node name="W43" type="Node2D" parent="Warmup" unique_id=96225959]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W43" unique_id=379308471]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("176_l2joe")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W43" unique_id=503704261]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("177_6r28f")
+
+[node name="W44" type="Node2D" parent="Warmup" unique_id=2121457103]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W44" unique_id=2058749704]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("156_24i2c")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W44" unique_id=628939517]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("162_6b705")
+
+[node name="W45" type="Node2D" parent="Warmup" unique_id=2121329425]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W45" unique_id=171661715]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("157_3ebpe")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W45" unique_id=1517769687]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("158_f32vx")
+
+[node name="W46" type="Node2D" parent="Warmup" unique_id=1427043022]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W46" unique_id=1434097044]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("61_nlyuj")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W46" unique_id=289029475]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("159_kpksy")
+
+[node name="W47" type="Node2D" parent="Warmup" unique_id=493105292]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W47" unique_id=822767003]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("178_uk5r4")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W47" unique_id=1227255380]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("160_ajmlx")
+
+[node name="W48" type="Node2D" parent="Warmup" unique_id=1460282049]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W48" unique_id=1073469561]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("179_tmnkq")
+
+[node name="T1" type="Sprite2D" parent="Warmup/W48" unique_id=165810279]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("180_o67j3")
+
+[node name="W49" type="Node2D" parent="Warmup" unique_id=906199826]
+visible = false
+
+[node name="T0" type="Sprite2D" parent="Warmup/W49" unique_id=4508060]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("31_f6mo3")
+
 [node name="BirdsongLonger" type="AudioStreamPlayer" parent="." unique_id=28270062]
 max_polyphony = 4
 
@@ -18171,36 +19220,36 @@ max_polyphony = 4
 [node name="ExplosionHuge" type="AudioStreamPlayer" parent="." unique_id=265261354]
 max_polyphony = 4
 
-[node name="Woosh04" type="AudioStreamPlayer" parent="." unique_id=1050442875]
+[node name="Woosh04" type="AudioStreamPlayer" parent="." unique_id=69368001]
 max_polyphony = 4
 
-[node name="MonkeyScream2" type="AudioStreamPlayer" parent="." unique_id=1210141357]
+[node name="MonkeyScream2" type="AudioStreamPlayer" parent="." unique_id=1485032268]
 max_polyphony = 4
 
-[node name="HitGroundLong" type="AudioStreamPlayer" parent="." unique_id=1984656056]
+[node name="HitGroundLong" type="AudioStreamPlayer" parent="." unique_id=62357911]
 max_polyphony = 4
 
-[node name="HitGround" type="AudioStreamPlayer" parent="." unique_id=972076589]
+[node name="HitGround" type="AudioStreamPlayer" parent="." unique_id=139394231]
 max_polyphony = 4
 
-[node name="GrassHitLogo" type="AudioStreamPlayer" parent="." unique_id=1474285787]
+[node name="GrassHitLogo" type="AudioStreamPlayer" parent="." unique_id=367638511]
 max_polyphony = 4
 
-[node name="PlayHitGrass" type="AudioStreamPlayer" parent="." unique_id=931639429]
+[node name="PlayHitGrass" type="AudioStreamPlayer" parent="." unique_id=611765826]
 max_polyphony = 4
 
-[node name="MonkeyLand" type="AudioStreamPlayer" parent="." unique_id=1087050724]
+[node name="MonkeyLand" type="AudioStreamPlayer" parent="." unique_id=657146635]
 max_polyphony = 4
 
-[node name="LoopMunch" type="AudioStreamPlayer" parent="." unique_id=226905156]
+[node name="LoopMunch" type="AudioStreamPlayer" parent="." unique_id=1230793389]
 max_polyphony = 4
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1918188531]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=148177477]
 libraries/ = SubResource("AnimationLibrary_title_intro")
 autoplay = &"intro"
 next/intro = &"munch"
 
-[node name="Rays" type="AnimationPlayer" parent="." unique_id=2073992012]
+[node name="Rays" type="AnimationPlayer" parent="." unique_id=628191502]
 libraries/ = SubResource("AnimationLibrary_rays")
 autoplay = &"rays_intro"
 next/rays_intro = &"rays_loop"
