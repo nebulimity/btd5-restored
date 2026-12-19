@@ -8,18 +8,15 @@ uniform float screen_width;
 uniform float screen_height;
 
 varying float v_ratio;
-varying float v_size_sq;
 
 void vertex() {
 	v_ratio = screen_width / screen_height;
-	v_size_sq = circle_size * circle_size;
 }
 
 void fragment() {
-	float dx = (UV.x - circle_x) * v_ratio;
-	float dy = UV.y - circle_y;
+	vec2 d = vec2((UV.x - circle_x) * v_ratio, UV.y - circle_y);
+	float dist = length(d);
+	float aa = max(fwidth(dist), 1e-5);
 	
-	float dist_sq = dx * dx + dy * dy;
-	
-	COLOR.a = step(v_size_sq, dist_sq);
+	COLOR.a = clamp((dist - circle_size) / aa + 0.5, 0.0, 1.0);
 }
