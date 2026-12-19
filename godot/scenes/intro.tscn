@@ -90,29 +90,6 @@
 [ext_resource type="Texture2D" uid="uid://bykqnhmm75ogi" path="res://assets/animations/intro/sprites/kiwi/parts/sprite_166.svg" id="kiwi_166"]
 [ext_resource type="Texture2D" uid="uid://chv0qsbgi74vh" path="res://assets/animations/intro/sprites/glow.png" id="moon_glow"]
 [ext_resource type="Texture2D" uid="uid://b5ao3u7x0b4xp" path="res://assets/animations/intro/sprites/shine/shine_01.svg" id="shine_01"]
-[ext_resource type="Texture2D" uid="uid://dfvu57dc5pxyd" path="res://assets/animations/intro/sprites/shine/shine_02.svg" id="shine_02"]
-[ext_resource type="Texture2D" uid="uid://dd2quyfkodb7p" path="res://assets/animations/intro/sprites/shine/shine_03.svg" id="shine_03"]
-[ext_resource type="Texture2D" uid="uid://dm5nr6n17mqqb" path="res://assets/animations/intro/sprites/shine/shine_04.svg" id="shine_04"]
-[ext_resource type="Texture2D" uid="uid://ckfcm3aed6p8h" path="res://assets/animations/intro/sprites/shine/shine_05.svg" id="shine_05"]
-[ext_resource type="Texture2D" uid="uid://do0twmq6knipd" path="res://assets/animations/intro/sprites/shine/shine_06.svg" id="shine_06"]
-[ext_resource type="Texture2D" uid="uid://7fv4ea0cj4i5" path="res://assets/animations/intro/sprites/shine/shine_07.svg" id="shine_07"]
-[ext_resource type="Texture2D" uid="uid://c17yhlpsudwhp" path="res://assets/animations/intro/sprites/shine/shine_08.svg" id="shine_08"]
-[ext_resource type="Texture2D" uid="uid://f27rlrn2km" path="res://assets/animations/intro/sprites/shine/shine_09.svg" id="shine_09"]
-[ext_resource type="Texture2D" uid="uid://cxwhprc1i25mp" path="res://assets/animations/intro/sprites/shine/shine_10.svg" id="shine_10"]
-[ext_resource type="Texture2D" uid="uid://t0e4xpq13nly" path="res://assets/animations/intro/sprites/shine/shine_11.svg" id="shine_11"]
-[ext_resource type="Texture2D" uid="uid://b0mg0ae16j2dv" path="res://assets/animations/intro/sprites/shine/shine_12.svg" id="shine_12"]
-[ext_resource type="Texture2D" uid="uid://ucd6kl7mq5as" path="res://assets/animations/intro/sprites/shine/shine_13.svg" id="shine_13"]
-[ext_resource type="Texture2D" uid="uid://dhohb1ht5hjqy" path="res://assets/animations/intro/sprites/shine/shine_14.svg" id="shine_14"]
-[ext_resource type="Texture2D" uid="uid://cvxqpy4m3lwue" path="res://assets/animations/intro/sprites/shine/shine_15.svg" id="shine_15"]
-[ext_resource type="Texture2D" uid="uid://c3htdwb4cuxdq" path="res://assets/animations/intro/sprites/shine/shine_16.svg" id="shine_16"]
-[ext_resource type="Texture2D" uid="uid://j883v7rl0n0j" path="res://assets/animations/intro/sprites/shine/shine_17.svg" id="shine_17"]
-[ext_resource type="Texture2D" uid="uid://cgu6xvq6wnl5k" path="res://assets/animations/intro/sprites/shine/shine_18.svg" id="shine_18"]
-[ext_resource type="Texture2D" uid="uid://dqenm2p3bqd6f" path="res://assets/animations/intro/sprites/shine/shine_19.svg" id="shine_19"]
-[ext_resource type="Texture2D" uid="uid://b0wikpfaenvay" path="res://assets/animations/intro/sprites/shine/shine_20.svg" id="shine_20"]
-[ext_resource type="Texture2D" uid="uid://teg8wbmcpphs" path="res://assets/animations/intro/sprites/shine/shine_21.svg" id="shine_21"]
-[ext_resource type="Texture2D" uid="uid://bqx5mxldtpcmv" path="res://assets/animations/intro/sprites/shine/shine_22.svg" id="shine_22"]
-[ext_resource type="Texture2D" uid="uid://c86lp88hsl1pl" path="res://assets/animations/intro/sprites/shine/shine_23.svg" id="shine_23"]
-[ext_resource type="Texture2D" uid="uid://0r5vtjj3klvy" path="res://assets/animations/intro/sprites/shine/shine_end.svg" id="shine_end"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_aotd0"]
 shader = ExtResource("47_y7gtc")
@@ -406,14 +383,14 @@ tracks/20/keys = {
 tracks/21/type = "value"
 tracks/21/imported = false
 tracks/21/enabled = true
-tracks/21/path = NodePath("LogoMask/Shine:texture")
+tracks/21/path = NodePath("LogoMask/Shine:position")
 tracks/21/interp = 1
 tracks/21/loop_wrap = true
 tracks/21/keys = {
-"times": PackedFloat32Array(6.733333, 6.766666, 6.8, 6.833333, 6.866666, 6.9, 6.933333, 6.966666, 7, 7.033333, 7.066666, 7.1, 7.133333, 7.166666, 7.2, 7.233333, 7.266666, 7.3, 7.333333, 7.366666, 7.4, 7.433333, 7.466666, 7.5),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
-"update": 1,
-"values": [ExtResource("shine_01"), ExtResource("shine_02"), ExtResource("shine_03"), ExtResource("shine_04"), ExtResource("shine_05"), ExtResource("shine_06"), ExtResource("shine_07"), ExtResource("shine_08"), ExtResource("shine_09"), ExtResource("shine_10"), ExtResource("shine_11"), ExtResource("shine_12"), ExtResource("shine_13"), ExtResource("shine_14"), ExtResource("shine_15"), ExtResource("shine_16"), ExtResource("shine_17"), ExtResource("shine_18"), ExtResource("shine_19"), ExtResource("shine_20"), ExtResource("shine_21"), ExtResource("shine_22"), ExtResource("shine_23"), ExtResource("shine_end")]
+"times": PackedFloat32Array(6.733333, 7.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(280, 80)]
 }
 tracks/22/type = "value"
 tracks/22/imported = false
@@ -4026,18 +4003,6 @@ tracks/322/keys = {
 "transitions": PackedFloat32Array(1, 1),
 "update": 1,
 "values": [Color(0, 0, 0, 1), Color(0, 0, 0, 1)]
-}
-tracks/323/type = "value"
-tracks/323/imported = false
-tracks/323/enabled = true
-tracks/323/path = NodePath("LogoMask/Shine:offset")
-tracks/323/interp = 1
-tracks/323/loop_wrap = true
-tracks/323/keys = {
-"times": PackedFloat32Array(0, 7.5),
-"transitions": PackedFloat32Array(1, 1),
-"update": 1,
-"values": [Vector2(-87.1, -72), Vector2(192.9, 8)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_wfs7u"]
