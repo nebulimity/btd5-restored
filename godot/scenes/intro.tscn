@@ -89,9 +89,7 @@
 [ext_resource type="Texture2D" uid="uid://mavjduy4gnhu" path="res://assets/animations/intro/sprites/kiwi/parts/sprite_162.svg" id="kiwi_162"]
 [ext_resource type="Texture2D" uid="uid://dnr8iuqpyhctg" path="res://assets/animations/intro/sprites/kiwi/parts/sprite_164.svg" id="kiwi_164"]
 [ext_resource type="Texture2D" uid="uid://bykqnhmm75ogi" path="res://assets/animations/intro/sprites/kiwi/parts/sprite_166.svg" id="kiwi_166"]
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_uwrfh"]
-load_path = "res://.godot/imported/glow.png-26be988f96a438ec02f4a2e161ede98f.ctex"
+[ext_resource type="Texture2D" uid="uid://chv0qsbgi74vh" path="res://assets/animations/intro/sprites/glow.png" id="moon_glow"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_aotd0"]
 shader = ExtResource("47_y7gtc")
@@ -4034,9 +4032,11 @@ centered = false
 offset = Vector2(64.5, 42.4)
 
 [node name="Glow" type="Sprite2D" parent="Moon" unique_id=339579013]
-position = Vector2(243.05136, 220.48189)
-scale = Vector2(2.953511, 2.9535105)
-texture = SubResource("CompressedTexture2D_uwrfh")
+show_behind_parent = true
+position = Vector2(-171.14955, -195.5518)
+scale = Vector2(3.021148, 3.012048)
+texture = ExtResource("moon_glow")
+centered = false
 
 [node name="Trees" type="Sprite2D" parent="." unique_id=1897665173]
 modulate = Color(0, 0, 0, 1)
@@ -4048,6 +4048,7 @@ centered = false
 position = Vector2(-352.5, 288.05)
 texture = ExtResource("7_u05oh")
 centered = false
+offset = Vector2(-8, -17)
 
 [node name="Kiwi" type="Node2D" parent="." unique_id=1782624007]
 
