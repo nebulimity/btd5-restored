@@ -78,6 +78,7 @@ shader_parameter/strength = 19.99999955296
 shader_parameter/quality = 3
 shader_parameter/glow_color = Color(1, 1, 1, 1)
 shader_parameter/knockout = true
+shader_parameter/floor_bias_per_pass = 0.33
 
 [sub_resource type="LabelSettings" id="LabelSettings_gee14"]
 font = ExtResource("7_u5sy4")
@@ -3528,6 +3529,7 @@ shader_parameter/strength = 2.0
 shader_parameter/quality = 1
 shader_parameter/glow_color = Color(0, 0, 0, 0.3)
 shader_parameter/knockout = true
+shader_parameter/floor_bias_per_pass = 0.33
 shader_parameter/scale_blur_with_oversampling = true
 
 [node name="Game" type="Node2D" unique_id=75469830 node_paths=PackedStringArray("_bloonLayer", "_towerLayer", "_projectileLayer", "_burstLayer", "_inGameMenu")]

@@ -9,9 +9,11 @@ uniform float strength : hint_range(0.0, 255.0, 0.01) = 2.0; // flash strength (
 uniform int quality : hint_range(0, 3) = 1;
 uniform vec4 glow_color : source_color = vec4(1.0, 1.0, 1.0, 1.0);
 uniform bool knockout = false;
+uniform float floor_bias_per_pass : hint_range(0.0, 1.0, 0.01) = 0.33; // quality 2+ only
 
 #ifdef CANVAS_GROUP
 uniform sampler2D screen_tex : hint_screen_texture, filter_nearest;
+uniform sampler2D screen_tex_linear : hint_screen_texture, filter_linear;
 #define GLOW_SRC screen_tex
 varying flat vec2 v_screen_scale;
 #else
@@ -22,7 +24,9 @@ varying flat vec2 v_node_scale;
 #endif
 
 const int HALF = 15;
-const int WIN = 32;
+const int MAX_R = 24;
+const int TAPS = 2 * MAX_R + 1;
+const int PAIRS = MAX_R + 1;
 
 #ifndef CANVAS_GROUP
 bool is_inside_usquare(vec2 x) {
@@ -95,85 +99,106 @@ int box_blur_alpha(sampler2D tex, ivec2 p, ivec2 size, vec3 kx, vec3 ky) {
 	return floor_div(sum, 255.0 * ky.z);
 }
 
-// quality 2
+// quality 2+
 
-float windowed_blur_alpha(sampler2D tex, vec2 f, ivec2 size, vec2 width, int passes) {
+int fit_stride(vec2 width, int passes) {
 	vec3 kx = box_kernel(width.x);
 	vec3 ky = box_kernel(width.y);
-	int stride = 1;
 	int need = passes * max(kernel_reach(kx), kernel_reach(ky));
-	if (need > HALF) {
-		stride = max(2, int(ceil(float(need) / float(HALF - 1))));
-		for (int t = 0; t < 8; t++) {
-			kx = box_kernel(width.x / float(stride));
-			ky = box_kernel(width.y / float(stride));
-			if (passes * max(kernel_reach(kx), kernel_reach(ky)) <= HALF - 1) break;
-			stride += 1;
-		}
+	if (need <= MAX_R) return 1;
+	int stride = max(2, int(ceil(float(need) / float(MAX_R - 1))));
+	for (int t = 0; t < 8; t++) {
+		kx = box_kernel(width.x / float(stride));
+		ky = box_kernel(width.y / float(stride));
+		if (passes * max(kernel_reach(kx), kernel_reach(ky)) <= MAX_R) break;
+		stride += 1;
 	}
-	int rx = kernel_reach(kx);
-	int ry = kernel_reach(ky);
-	int hx = passes * rx;
-	int hy = passes * ry;
+	return stride;
+}
 
-	int ext = stride > 1 ? 1 : 0;
-	vec2 g = stride > 1 ? (f - 0.5) / float(stride) : floor(f);
-	ivec2 g0 = ivec2(floor(g));
-	vec2 t = g - floor(g);
+float combined_blur_alpha(sampler2D tex, ivec2 p, ivec2 size, vec2 width, int passes) {
+	int stride = fit_stride(width, passes);
 
-	int win[WIN * WIN];
-	for (int j = 0; j <= 2 * hy + ext; j++) {
-		for (int i = 0; i <= 2 * hx + ext; i++) {
-			win[j * WIN + i] = alpha_byte(tex, (g0 + ivec2(i - hx, j - hy)) * stride, size);
+	float w[2 * TAPS];
+	float tmp[2 * PAIRS];
+	int rad[2];
+	for (int axis = 0; axis < 2; axis++) {
+		int o = axis * TAPS + MAX_R;
+		vec3 k = box_kernel((axis == 0 ? width.x : width.y) / float(stride));
+		int b = kernel_reach(k);
+		for (int i = -MAX_R; i <= MAX_R; i++) w[o + i] = 0.0;
+		if (b == 0) {
+			w[o] = 1.0;
+			rad[axis] = 0;
+			continue;
 		}
-	}
-
-	int x0 = 0;
-	int x1 = 2 * hx + ext;
-	int y0 = 0;
-	int y1 = 2 * hy + ext;
-	int line[WIN];
-
-	for (int pass = 0; pass < passes; pass++) {
-		if (rx > 0) {
-			int m = int(kx.x);
-			int e = int(kx.y);
-			float den = 255.0 * kx.z;
-			for (int j = y0; j <= y1; j++) {
-				for (int i = x0; i <= x1; i++) line[i] = win[j * WIN + i];
-				for (int i = x0 + rx; i <= x1 - rx; i++) {
-					int sum = line[i] * 255;
-					for (int d = 1; d <= m; d++) sum += (line[i + d] + line[i - d]) * 255;
-					sum += (line[i + m + 1] + line[i - m - 1]) * e;
-					win[j * WIN + i] = floor_div(sum, den);
+		int m = int(k.x);
+		float den = 255.0 * k.z;
+		float c = 255.0 / den;
+		float edge = k.y / den;
+		for (int t = -m; t <= m; t++) w[o + t] = c;
+		w[o + m + 1] = edge;
+		w[o - m - 1] = edge;
+		int r = b;
+		for (int pass = 1; pass < passes; pass++) {
+			int nr = min(r + b, MAX_R);
+			for (int d = -nr; d <= nr; d++) {
+				float s = 0.0;
+				for (int t = -b; t <= b; t++) {
+					int src_i = d - t;
+					if (src_i >= -r && src_i <= r) {
+						s += (abs(t) <= m ? c : edge) * w[o + src_i];
+					}
 				}
+				tmp[MAX_R + d] = s;
 			}
-			x0 += rx;
-			x1 -= rx;
+			for (int d = -nr; d <= nr; d++) w[o + d] = tmp[MAX_R + d];
+			r = nr;
 		}
-		if (ry > 0) {
-			int m = int(ky.x);
-			int e = int(ky.y);
-			float den = 255.0 * ky.z;
-			for (int i = x0; i <= x1; i++) {
-				for (int j = y0; j <= y1; j++) line[j] = win[j * WIN + i];
-				for (int j = y0 + ry; j <= y1 - ry; j++) {
-					int sum = line[j] * 255;
-					for (int d = 1; d <= m; d++) sum += (line[j + d] + line[j - d]) * 255;
-					sum += (line[j + m + 1] + line[j - m - 1]) * e;
-					win[j * WIN + i] = floor_div(sum, den);
-				}
+		rad[axis] = r;
+	}
+
+	int rx = rad[0];
+	int ry = rad[1];
+	float acc = 0.0;
+#ifdef CANVAS_GROUP
+	if (stride == 1) {
+		int nx = 0;
+		for (int i = -rx; i <= rx; i += 2) {
+			float a = w[MAX_R + i];
+			float b = i < rx ? w[MAX_R + i + 1] : 0.0;
+			float sw = a + b;
+			tmp[nx] = float(i) + (sw > 1e-8 ? b / sw : 0.0);
+			tmp[PAIRS + nx] = sw;
+			nx++;
+		}
+		vec2 inv = 1.0 / vec2(size);
+		vec2 base = vec2(p) + 0.5;
+		for (int j = -ry; j <= ry; j += 2) {
+			float a = w[TAPS + MAX_R + j];
+			float b = j < ry ? w[TAPS + MAX_R + j + 1] : 0.0;
+			float sw = a + b;
+			if (sw <= 1e-8) continue;
+			float oy = float(j) + b / sw;
+			float row = 0.0;
+			for (int n = 0; n < nx; n++) {
+				row += tmp[PAIRS + n] * texture(screen_tex_linear, (base + vec2(tmp[n], oy)) * inv).a;
 			}
-			y0 += ry;
-			y1 -= ry;
+			acc += sw * row;
+		}
+		acc *= 255.0;
+	} else
+#endif
+	{
+		for (int j = -ry; j <= ry; j++) {
+			float row = 0.0;
+			for (int i = -rx; i <= rx; i++) {
+				row += w[MAX_R + i] * float(alpha_byte(tex, p + ivec2(i, j) * stride, size));
+			}
+			acc += w[TAPS + MAX_R + j] * row;
 		}
 	}
-	float a00 = float(win[hy * WIN + hx]);
-	if (ext == 0) return a00;
-	float a10 = float(win[hy * WIN + hx + 1]);
-	float a01 = float(win[(hy + 1) * WIN + hx]);
-	float a11 = float(win[(hy + 1) * WIN + hx + 1]);
-	return mix(mix(a00, a10, t.x), mix(a01, a11, t.x), t.y);
+	return max(acc - floor_bias_per_pass * float(2 * passes), 0.0);
 }
 
 void vertex() {
@@ -226,7 +251,7 @@ void fragment() {
 		} else if (quality == 1 && max(kernel_reach(kx), kernel_reach(ky)) <= HALF) {
 			blurred = float(box_blur_alpha(GLOW_SRC, p, isize, kx, ky));
 		} else {
-			blurred = windowed_blur_alpha(GLOW_SRC, f, isize, width, quality);
+			blurred = combined_blur_alpha(GLOW_SRC, p, isize, width, max(quality, 1));
 		}
 		float blur = blurred / 255.0;
 
