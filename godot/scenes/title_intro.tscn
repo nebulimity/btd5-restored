@@ -15407,9 +15407,10 @@ centered = false
 offset = Vector2(-402.075, -312.825)
 
 [node name="P002" type="Sprite2D" parent="Pieces" unique_id=411319311]
-position = Vector2(401.2, 325.75)
+visible = false
+position = Vector2(401.2, 352.25)
 scale = Vector2(0.5, 0.5)
-texture = ExtResource("135_fciij")
+texture = ExtResource("2_keber")
 centered = false
 offset = Vector2(-822, -818.1)
 
@@ -15479,14 +15480,14 @@ centered = false
 offset = Vector2(-21.8625, -18.76875)
 
 [node name="P037" type="Sprite2D" parent="Pieces" unique_id=876868874]
-visible = false
 position = Vector2(413.13184, 518.62354)
 scale = Vector2(0.924235, 0.924235)
-texture = ExtResource("114_d28ui")
+texture = ExtResource("8_pbe0r")
 centered = false
 offset = Vector2(-322.14374, -167.025)
 
 [node name="P038" type="Sprite2D" parent="Pieces" unique_id=28409442]
+visible = false
 position = Vector2(387.96954, 424.26492)
 scale = Vector2(0.924235, 0.924235)
 texture = ExtResource("9_vup6t")
@@ -15494,6 +15495,7 @@ centered = false
 offset = Vector2(-243.61874, -36.50625)
 
 [node name="P039" type="Sprite2D" parent="Pieces" unique_id=1843713252]
+visible = false
 position = Vector2(556.7753, 395.04755)
 scale = Vector2(0.924235, 0.924235)
 texture = ExtResource("10_ccyu8")
@@ -15501,6 +15503,7 @@ centered = false
 offset = Vector2(-82.9125, -11.04375)
 
 [node name="P040" type="Sprite2D" parent="Pieces" unique_id=1608575173]
+visible = false
 position = Vector2(229.07622, 388.11578)
 scale = Vector2(0.924235, 0.924235)
 texture = ExtResource("11_yx46n")
@@ -15508,6 +15511,7 @@ centered = false
 offset = Vector2(-89.1375, -12.20625)
 
 [node name="P041" type="Sprite2D" parent="Pieces" unique_id=609212261]
+visible = false
 position = Vector2(399.97882, 397.56033)
 scale = Vector2(0.924235, 0.924235)
 texture = ExtResource("12_ymytn")
@@ -15515,127 +15519,147 @@ centered = false
 offset = Vector2(-93.6, -16.2)
 
 [node name="P042" type="Sprite2D" parent="Pieces" unique_id=554981208]
-position = Vector2(251.95103, 388.20245)
-scale = Vector2(0.792201, 0.792201)
+visible = false
+modulate = Color(0, 0, 0, 0.011363983)
+position = Vector2(251.95114, 402.79196)
+scale = Vector2(0.506413, 0.409749)
 texture = ExtResource("124_y7s61")
 centered = false
 offset = Vector2(-80.7625, -15.575)
 
 [node name="P043" type="Sprite2D" parent="Pieces" unique_id=621479858]
-position = Vector2(388.98956, 388.23126)
-scale = Vector2(0.889178, 0.71875)
+visible = false
+modulate = Color(1, 1, 1, 0)
+position = Vector2(397.3011, 402.7846)
+rotation = -1.5e-05
+scale = Vector2(0.506451, 0.409756)
 skew = 1.4e-05
 texture = ExtResource("124_y7s61")
 centered = false
 offset = Vector2(-80.7625, -15.575)
 
 [node name="P044" type="Sprite2D" parent="Pieces" unique_id=1801515681]
-position = Vector2(534.28955, 388.23126)
-scale = Vector2(0.889178, 0.71875)
+visible = false
+modulate = Color(0, 0, 0, 0.011363983)
+position = Vector2(542.6116, 402.7846)
+rotation = -1.5e-05
+scale = Vector2(0.506451, 0.409756)
 skew = 1.4e-05
 texture = ExtResource("124_y7s61")
 centered = false
 offset = Vector2(-80.7625, -15.575)
 
 [node name="P045" type="Sprite2D" parent="Pieces" unique_id=1636827330]
-position = Vector2(263.80112, 307.05972)
+visible = false
+position = Vector2(263.80112, 587.7597)
 scale = Vector2(1.017288, 1.017288)
 texture = ExtResource("16_ld68y")
 centered = false
 offset = Vector2(-78.25, -98.2)
 
 [node name="P049" type="Sprite2D" parent="Pieces" unique_id=310309657]
-position = Vector2(402.49362, 309.9912)
-scale = Vector2(1.01728, 1.01728)
+visible = false
+position = Vector2(402.49362, 590.6912)
+scale = Vector2(1.017288, 1.017288)
 texture = ExtResource("17_221lf")
 centered = false
 offset = Vector2(-83.6, -96.475)
 
 [node name="P053" type="Sprite2D" parent="Pieces" unique_id=1672654369]
-position = Vector2(545.2553, 307.7464)
-scale = Vector2(1.01728, 1.01728)
-texture = ExtResource("167_scs8b")
+visible = false
+position = Vector2(413.13184, 518.62354)
+scale = Vector2(0.924235, 0.924235)
+texture = ExtResource("18_kxpdn")
 centered = false
-offset = Vector2(-75.6, -96.775)
+offset = Vector2(-322.14374, -167.025)
 
 [node name="P054" type="Sprite2D" parent="Pieces" unique_id=1205857048]
 visible = false
-position = Vector2(452.0768, 421.81097)
-rotation = 4.742861
-scale = Vector2(0.792168, 0.792168)
+position = Vector2(437.76468, 378.72687)
+scale = Vector2(0.792201, 0.792201)
 texture = ExtResource("19_icwss")
 centered = false
 offset = Vector2(-15.925, -18.528126)
 
 [node name="P057" type="Sprite2D" parent="Pieces" unique_id=2089691434]
-position = Vector2(241.73666, 196.64125)
-scale = Vector2(1.01728, 1.01728)
-texture = ExtResource("182_2pwlr")
+visible = false
+position = Vector2(413.13184, 518.62354)
+scale = Vector2(0.924235, 0.924235)
+texture = ExtResource("20_glw84")
 centered = false
-offset = Vector2(-33.25, -39.3)
+offset = Vector2(-322.14374, -167.025)
 
 [node name="P062" type="Sprite2D" parent="Pieces" unique_id=52264967]
-position = Vector2(298.45007, 198.80495)
-scale = Vector2(1.01728, 1.01728)
+visible = false
+position = Vector2(298.45007, 461.70496)
+scale = Vector2(1.017288, 1.017288)
 texture = ExtResource("21_4q1x0")
 centered = false
 offset = Vector2(-25.35, -37.2)
 
 [node name="P065" type="Sprite2D" parent="Pieces" unique_id=1174690770]
-position = Vector2(352.19235, 207.84073)
-rotation = -0.208195
-scale = Vector2(1.017283, 1.017283)
+visible = false
+position = Vector2(357.64853, 460.36063)
+scale = Vector2(1.017288, 1.017288)
 texture = ExtResource("22_7knx1")
 centered = false
 offset = Vector2(-38.275, -38.975)
 
 [node name="P068" type="Sprite2D" parent="Pieces" unique_id=1872725703]
-position = Vector2(426.79382, 208.77443)
-rotation = 0.082501
-scale = Vector2(1.017278, 1.017278)
+visible = false
+position = Vector2(424.09854, 460.36063)
+scale = Vector2(1.017288, 1.017288)
 texture = ExtResource("23_42yrt")
 centered = false
 offset = Vector2(-38.275, -38.975)
 
 [node name="P071" type="Sprite2D" parent="Pieces" unique_id=185206844]
-position = Vector2(493.9213, 198.385)
-rotation = -0.207859
-scale = Vector2(1.017273, 1.017273)
+visible = false
+position = Vector2(498.702, 459.693)
+scale = Vector2(1.017288, 1.017288)
 texture = ExtResource("24_1fovf")
 centered = false
 offset = Vector2(-38.475, -39.4)
 
 [node name="P074" type="Sprite2D" parent="Pieces" unique_id=248151680]
-position = Vector2(559.716, 197.33835)
-rotation = -0.160846
-scale = Vector2(1.017266, 1.017266)
+visible = false
+position = Vector2(565.5128, 460.10718)
+scale = Vector2(1.017288, 1.017288)
 texture = ExtResource("25_s6b65")
 centered = false
 offset = Vector2(-30.425, -38.775)
 
 [node name="P077" type="Sprite2D" parent="Pieces" unique_id=119353640]
-position = Vector2(236.91792, 150.27594)
+visible = false
+position = Vector2(236.91792, 542.1259)
 scale = Vector2(0.924235, 0.924235)
 texture = ExtResource("26_xpiqk")
 centered = false
 offset = Vector2(-39.7125, -29.475)
 
 [node name="P079" type="Sprite2D" parent="Pieces" unique_id=515430287]
-position = Vector2(339.53534, 168.16429)
-scale = Vector2(0.924235, 0.924235)
+visible = false
+position = Vector2(340.33536, 350.91122)
+rotation = -0.184205
+scale = Vector2(0.94014, 0.924235)
+skew = 0.184205
 texture = ExtResource("27_v2r7o")
 centered = false
 offset = Vector2(-64.3875, -23.3625)
 
 [node name="P081" type="Sprite2D" parent="Pieces" unique_id=575193645]
-position = Vector2(438.88544, 166.07448)
-scale = Vector2(0.924235, 0.924235)
+visible = false
+position = Vector2(439.73544, 355.95435)
+rotation = 0.344969
+scale = Vector2(0.982094, 0.924235)
+skew = -0.344969
 texture = ExtResource("28_yxe0a")
 centered = false
 offset = Vector2(-49.125, -27.05625)
 
 [node name="P083" type="Sprite2D" parent="Pieces" unique_id=1794824090]
-position = Vector2(530.73883, 152.82562)
+visible = false
+position = Vector2(530.73883, 400.27563)
 scale = Vector2(0.924235, 0.924235)
 texture = ExtResource("29_ao415")
 centered = false
@@ -15643,7 +15667,7 @@ offset = Vector2(-50.8875, -34.74375)
 
 [node name="P085" type="Sprite2D" parent="Pieces" unique_id=794668689]
 visible = false
-position = Vector2(393.3168, 328.38654)
+position = Vector2(393.3168, 550.38654)
 scale = Vector2(0.924235, 0.924235)
 
 [node name="Button" type="TextureButton" parent="Pieces/P085" unique_id=1022515484]
@@ -15661,6 +15685,7 @@ ignore_texture_size = true
 stretch_mode = 0
 
 [node name="P092" type="Sprite2D" parent="Pieces" unique_id=55312775]
+visible = false
 position = Vector2(403.2021, 533.11096)
 scale = Vector2(0.924235, 0.924235)
 texture = ExtResource("33_2h5vm")
@@ -15675,6 +15700,7 @@ centered = false
 offset = Vector2(-315.6375, -47.325)
 
 [node name="P094" type="Sprite2D" parent="Pieces" unique_id=1466332084]
+visible = false
 position = Vector2(274.6179, 484.38065)
 scale = Vector2(0.924235, 0.924235)
 texture = ExtResource("35_iyiyp")
@@ -15683,270 +15709,272 @@ offset = Vector2(-73.275, -21.675)
 
 [node name="P095_puff" type="Sprite2D" parent="Pieces" unique_id=2109237995]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(251.27917, 357.92917)
-scale = Vector2(0.098394, 0.098394)
+scale = Vector2(0.650912, 0.650912)
 texture = ExtResource("37_rutbm")
 
 [node name="P096_puff" type="Sprite2D" parent="Pieces" unique_id=1496985182]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(256.7292, 407.27917)
-scale = Vector2(0.098394, 0.098394)
+scale = Vector2(0.650912, 0.650912)
 texture = ExtResource("37_rutbm")
 
 [node name="P097_puff" type="Sprite2D" parent="Pieces" unique_id=2076950906]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(274.67917, 440.9792)
-scale = Vector2(0.098394, 0.098394)
+scale = Vector2(0.650912, 0.650912)
 texture = ExtResource("37_rutbm")
 
 [node name="P098_puff" type="Sprite2D" parent="Pieces" unique_id=933360548]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(172.97917, 269.02917)
-scale = Vector2(0.167455, 0.167455)
+scale = Vector2(0.650912, 0.650912)
 texture = ExtResource("37_rutbm")
 
 [node name="P099_puff" type="Sprite2D" parent="Pieces" unique_id=1627300363]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(208.02917, 266.52917)
-scale = Vector2(0.167455, 0.167455)
+scale = Vector2(0.650912, 0.650912)
 texture = ExtResource("37_rutbm")
 
 [node name="P100_puff" type="Sprite2D" parent="Pieces" unique_id=1781979791]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(199.82918, 323.52917)
-scale = Vector2(0.167455, 0.167455)
+scale = Vector2(0.650912, 0.650912)
 texture = ExtResource("37_rutbm")
 
 [node name="P101_puff" type="Sprite2D" parent="Pieces" unique_id=1630674203]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(245.47917, 325.07916)
-scale = Vector2(0.167455, 0.167455)
+scale = Vector2(0.650912, 0.650912)
 texture = ExtResource("37_rutbm")
 
 [node name="P102_puff" type="Sprite2D" parent="Pieces" unique_id=971477501]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(119.22917, 215.22917)
-scale = Vector2(0.167455, 0.167455)
+scale = Vector2(0.650912, 0.650912)
 texture = ExtResource("37_rutbm")
 
 [node name="P103_puff" type="Sprite2D" parent="Pieces" unique_id=1613629836]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(141.02824, 194.42825)
-scale = Vector2(0.255078, 0.255078)
+scale = Vector2(0.991508, 0.991508)
 texture = ExtResource("37_rutbm")
 
 [node name="P104_puff" type="Sprite2D" parent="Pieces" unique_id=1483818625]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(154.96619, 238.67769)
 rotation = -0.553064
-scale = Vector2(0.155165, 0.198088)
+scale = Vector2(0.60314, 0.769983)
 texture = ExtResource("37_rutbm")
 
 [node name="P105_puff" type="Sprite2D" parent="Pieces" unique_id=1041244853]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(123.20774, 228.45773)
-scale = Vector2(0.104173, 0.104173)
+scale = Vector2(0.404929, 0.404929)
 texture = ExtResource("37_rutbm")
 
 [node name="P106_puff" type="Sprite2D" parent="Pieces" unique_id=1921161987]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(49.979176, 142.42917)
-scale = Vector2(0.443714, 0.443714)
+scale = Vector2(0.650912, 0.650912)
 texture = ExtResource("37_rutbm")
 
 [node name="P107_puff" type="Sprite2D" parent="Pieces" unique_id=2121013458]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(49.979176, 142.42917)
-scale = Vector2(0.167455, 0.167455)
+position = Vector2(89.42943, 190.78012)
+rotation = -0.745432
+scale = Vector2(0.354889, 0.455624)
 texture = ExtResource("37_rutbm")
 
 [node name="P108_puff" type="Sprite2D" parent="Pieces" unique_id=2007498944]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.712743, 0.459803, 0.075491, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(48.16029, 174.15839)
-rotation = -0.631999
-scale = Vector2(0.317305, 0.464885)
+position = Vector2(89.42943, 190.78012)
+rotation = -0.745432
+scale = Vector2(0.551152, 0.707597)
 texture = ExtResource("37_rutbm")
 
 [node name="P109_puff" type="Sprite2D" parent="Pieces" unique_id=195227971]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(48.16029, 174.15839)
 rotation = -0.631999
-scale = Vector2(0.119749, 0.175445)
+scale = Vector2(0.465475, 0.681969)
 texture = ExtResource("37_rutbm")
 
 [node name="P110_puff" type="Sprite2D" parent="Pieces" unique_id=726485568]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(80.66243, 151.36774)
 rotation = -0.688393
-scale = Vector2(0.215508, 0.263353)
+scale = Vector2(0.837696, 1.023676)
 texture = ExtResource("37_rutbm")
 
 [node name="P111_puff" type="Sprite2D" parent="Pieces" unique_id=2042801528]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(95.75328, 181.8867)
 rotation = -0.632003
-scale = Vector2(0.154807, 0.226807)
+scale = Vector2(0.601748, 0.881619)
 skew = -1.1e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P112_puff" type="Sprite2D" parent="Pieces" unique_id=1416846896]
 visible = false
-modulate = Color(0.388237, 0.388237, 0.390198, 0.754898)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(95.75328, 181.8867)
 rotation = -0.632003
-scale = Vector2(0.218657, 0.320353)
+scale = Vector2(0.346355, 0.507443)
 skew = -1.1e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P113_puff" type="Sprite2D" parent="Pieces" unique_id=1208120099]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(9.329175, 91.92918)
-scale = Vector2(0.167455, 0.167455)
+scale = Vector2(0.650912, 0.650912)
 texture = ExtResource("37_rutbm")
 
 [node name="P114_puff" type="Sprite2D" parent="Pieces" unique_id=851680373]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(9.298328, 128.59833)
-scale = Vector2(0.254837, 0.254837)
+scale = Vector2(0.990573, 0.990573)
 texture = ExtResource("37_rutbm")
 
 [node name="P115_puff" type="Sprite2D" parent="Pieces" unique_id=934334334]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(45.829174, 107.82918)
-scale = Vector2(0.167455, 0.167455)
+scale = Vector2(0.650912, 0.650912)
 texture = ExtResource("37_rutbm")
 
 [node name="P116_puff" type="Sprite2D" parent="Pieces" unique_id=379438815]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(53.744373, 143.98636)
 rotation = -0.767275
-scale = Vector2(0.223435, 0.263352)
+scale = Vector2(0.868511, 1.023671)
 texture = ExtResource("37_rutbm")
 
 [node name="P117_puff" type="Sprite2D" parent="Pieces" unique_id=460834238]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(27.029175, 107.82918)
-scale = Vector2(0.167455, 0.167455)
+scale = Vector2(0.650912, 0.650912)
 texture = ExtResource("37_rutbm")
 
 [node name="P119_puff" type="Sprite2D" parent="Pieces" unique_id=1385843202]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(-9.901672, 126.59833)
-scale = Vector2(0.254837, 0.254837)
+scale = Vector2(0.990573, 0.990573)
 texture = ExtResource("37_rutbm")
 
 [node name="P120_puff" type="Sprite2D" parent="Pieces" unique_id=509516312]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(12.729175, 84.82918)
-scale = Vector2(0.167455, 0.167455)
+scale = Vector2(0.650912, 0.650912)
 texture = ExtResource("37_rutbm")
 
 [node name="P121_puff" type="Sprite2D" parent="Pieces" unique_id=330884126]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(4.844373, 102.286354)
 rotation = -0.767275
-scale = Vector2(0.223435, 0.263352)
+scale = Vector2(0.868511, 1.023671)
 texture = ExtResource("37_rutbm")
 
 [node name="P125_puff" type="Sprite2D" parent="Pieces" unique_id=690533931]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.712743, 0.459803, 0.075491, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(-62.690052, 112.06215)
-rotation = -1.098559
-scale = Vector2(0.317302, 0.464886)
+position = Vector2(-18.303577, 108.32158)
+rotation = -1.212004
+scale = Vector2(0.551151, 0.707615)
 skew = 2.2e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P127_puff" type="Sprite2D" parent="Pieces" unique_id=1547185277]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(-43.856167, 77.06197)
 rotation = -1.154964
-scale = Vector2(0.215503, 0.263353)
+scale = Vector2(0.837678, 1.023674)
 skew = 2.8e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P128_puff" type="Sprite2D" parent="Pieces" unique_id=157417776]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(-16.61703, 97.48425)
 rotation = -1.098566
-scale = Vector2(0.154808, 0.226806)
+scale = Vector2(0.60175, 0.881612)
 texture = ExtResource("37_rutbm")
 
 [node name="P129_puff" type="Sprite2D" parent="Pieces" unique_id=59381745]
 visible = false
-modulate = Color(0.388237, 0.388237, 0.390198, 0.754898)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(-16.61703, 97.48425)
 rotation = -1.098566
-scale = Vector2(0.218657, 0.32035)
+scale = Vector2(0.346356, 0.507439)
 texture = ExtResource("37_rutbm")
 
 [node name="P134" type="Sprite2D" parent="Pieces" unique_id=1273830135]
 visible = false
-position = Vector2(-105.27781, 77.645164)
-rotation = -1.029117
-scale = Vector2(0.951127, 0.951127)
+position = Vector2(273.9413, 461.01666)
+rotation = 0.22604
+scale = Vector2(0.951121, 0.951121)
 texture = ExtResource("38_hnabm")
 centered = false
 offset = Vector2(-37.9, -36.775)
 
 [node name="P138" type="Sprite2D" parent="Pieces" unique_id=1067905499]
+visible = false
 position = Vector2(526.06757, 461.4885)
 scale = Vector2(0.924235, 0.924235)
 texture = ExtResource("39_vwije")
@@ -15954,100 +15982,105 @@ centered = false
 offset = Vector2(-40.875, -16.74375)
 
 [node name="P139" type="Sprite2D" parent="Pieces" unique_id=1273506027]
-position = Vector2(307.2665, 456.67093)
+visible = false
+position = Vector2(388.87067, 445.37216)
 scale = Vector2(0.924235, 0.924235)
-texture = ExtResource("116_qf4dr")
+texture = ExtResource("40_hp86m")
 centered = false
-offset = Vector2(-102.075, -27.76875)
+offset = Vector2(-116.86875, -17.11875)
 
 [node name="P139_puff" type="Sprite2D" parent="Pieces" unique_id=274343060]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(543.3834, 350.00177)
 rotation = -0.052238
-scale = Vector2(-0.071707, 0.071707)
+scale = Vector2(-0.474371, 0.474371)
 texture = ExtResource("37_rutbm")
 
 [node name="P140" type="Sprite2D" parent="Pieces" unique_id=441970859]
-position = Vector2(153.6719, 402.00296)
-rotation = -3.185106
-scale = Vector2(0.594121, 0.594121)
-texture = ExtResource("42_ga745")
+visible = false
+position = Vector2(470.9254, 429.91434)
+scale = Vector2(0.924235, 0.924235)
+texture = ExtResource("41_sp5e3")
 centered = false
-offset = Vector2(-17.7625, -18.68125)
+offset = Vector2(-85.65, -16.74375)
 
 [node name="P140_puff" type="Sprite2D" parent="Pieces" unique_id=869493998]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(541.28345, 386.10178)
 rotation = -0.052238
-scale = Vector2(-0.071707, 0.071707)
+scale = Vector2(-0.474371, 0.474371)
 texture = ExtResource("37_rutbm")
 
 [node name="P141" type="Sprite2D" parent="Pieces" unique_id=1688838268]
-position = Vector2(94.3701, 471.5548)
-rotation = -7.784119
-scale = Vector2(0.526116, 0.526116)
+visible = false
+position = Vector2(239.17519, 442.39447)
+rotation = -3.133837
+scale = Vector2(0.526121, 0.396113)
 texture = ExtResource("42_ga745")
 centered = false
 offset = Vector2(-17.7625, -18.68125)
 
 [node name="P141_puff" type="Sprite2D" parent="Pieces" unique_id=1392672976]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(529.53345, 411.35178)
 rotation = -0.052238
-scale = Vector2(-0.071707, 0.071707)
+scale = Vector2(-0.474371, 0.474371)
 texture = ExtResource("37_rutbm")
 
 [node name="P142" type="Sprite2D" parent="Pieces" unique_id=1743065322]
-position = Vector2(43.425606, 408.7142)
-rotation = -0.802605
-scale = Vector2(0.594132, 0.59412)
+visible = false
+position = Vector2(205.53572, 349.06677)
+rotation = 1.972882
+scale = Vector2(0.594137, 0.594137)
 texture = ExtResource("42_ga745")
 centered = false
 offset = Vector2(-17.7625, -18.68125)
 
 [node name="P142_puff" type="Sprite2D" parent="Pieces" unique_id=652492160]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(596.9834, 282.35178)
 rotation = -0.052238
-scale = Vector2(-0.122038, 0.122038)
+scale = Vector2(-0.474371, 0.474371)
 texture = ExtResource("37_rutbm")
 
 [node name="P143" type="Sprite2D" parent="Pieces" unique_id=2060436071]
-position = Vector2(209.20186, 505.8269)
-scale = Vector2(0.554541, 0.554541)
+visible = false
+position = Vector2(281.8204, 423.30164)
+scale = Vector2(0.361328, 0.933203)
 texture = ExtResource("43_2l6aj")
 centered = false
 offset = Vector2(-27.59375, -19.34375)
 
 [node name="P143_puff" type="Sprite2D" parent="Pieces" unique_id=1027177031]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(571.3834, 281.85178)
 rotation = -0.052238
-scale = Vector2(-0.122038, 0.122038)
+scale = Vector2(-0.474371, 0.474371)
 texture = ExtResource("37_rutbm")
 
 [node name="P144_puff" type="Sprite2D" parent="Pieces" unique_id=1626518268]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(579.53345, 323.00177)
 rotation = -0.052238
-scale = Vector2(-0.122038, 0.122038)
+scale = Vector2(-0.474371, 0.474371)
 texture = ExtResource("37_rutbm")
 
 [node name="P145" type="Sprite2D" parent="Pieces" unique_id=222166932]
-position = Vector2(317.80313, 492.16815)
-rotation = 1.880971
+visible = false
+position = Vector2(336.70313, 425.11816)
+rotation = 1.880972
 scale = Vector2(0.59413, 0.59413)
 texture = ExtResource("42_ga745")
 centered = false
@@ -16055,42 +16088,43 @@ offset = Vector2(-17.7625, -18.68125)
 
 [node name="P145_puff" type="Sprite2D" parent="Pieces" unique_id=946853484]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(546.33344, 325.9018)
 rotation = -0.052238
-scale = Vector2(-0.122038, 0.122038)
+scale = Vector2(-0.474371, 0.474371)
 texture = ExtResource("37_rutbm")
 
 [node name="P146" type="Sprite2D" parent="Pieces" unique_id=1015692985]
-position = Vector2(524.3652, 484.14288)
-rotation = 4.595497
-scale = Vector2(0.361316, 0.933174)
+visible = false
+position = Vector2(461.4704, 427.90164)
+scale = Vector2(0.361328, 0.933203)
 texture = ExtResource("43_2l6aj")
 centered = false
 offset = Vector2(-27.59375, -19.34375)
 
 [node name="P146_puff" type="Sprite2D" parent="Pieces" unique_id=593678271]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(634.08344, 241.15178)
 rotation = -0.052238
-scale = Vector2(-0.122038, 0.122038)
+scale = Vector2(-0.474371, 0.474371)
 texture = ExtResource("37_rutbm")
 
 [node name="P147_puff" type="Sprite2D" parent="Pieces" unique_id=26184147]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(617.3658, 226.84879)
 rotation = -0.052235
-scale = Vector2(-0.185897, 0.185897)
+scale = Vector2(-0.722595, 0.722595)
 texture = ExtResource("37_rutbm")
 
 [node name="P148" type="Sprite2D" parent="Pieces" unique_id=1240221531]
-position = Vector2(670.4531, 485.11816)
-rotation = 1.880971
+visible = false
+position = Vector2(511.4031, 433.31815)
+rotation = 1.880972
 scale = Vector2(0.59413, 0.59413)
 texture = ExtResource("42_ga745")
 centered = false
@@ -16098,18 +16132,19 @@ offset = Vector2(-17.7625, -18.68125)
 
 [node name="P148_puff" type="Sprite2D" parent="Pieces" unique_id=1064702709]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(608.9396, 259.54788)
 rotation = 0.500806
-scale = Vector2(-0.11308, 0.144362)
+scale = Vector2(-0.439552, 0.561146)
 skew = 2.9e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P149" type="Sprite2D" parent="Pieces" unique_id=2023550577]
-position = Vector2(656.84534, 442.4925)
-rotation = 6.806175
-scale = Vector2(0.594817, 0.566565)
+visible = false
+position = Vector2(509.45984, 418.36124)
+rotation = 1.833022
+scale = Vector2(0.594834, 0.566588)
 skew = 1.8e-05
 texture = ExtResource("43_2l6aj")
 centered = false
@@ -16117,24 +16152,25 @@ offset = Vector2(-27.59375, -19.34375)
 
 [node name="P149_puff" type="Sprite2D" parent="Pieces" unique_id=841618055]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(631.6625, 250.92328)
 rotation = -0.052218
-scale = Vector2(-0.075919, 0.075919)
+scale = Vector2(-0.295102, 0.295102)
 texture = ExtResource("37_rutbm")
 
 [node name="P150_puff" type="Sprite2D" parent="Pieces" unique_id=542584293]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(681.6834, 185.50179)
 rotation = -0.052238
-scale = Vector2(-0.32337, 0.32337)
+scale = Vector2(-0.474371, 0.474371)
 texture = ExtResource("37_rutbm")
 
 [node name="P151" type="Sprite2D" parent="Pieces" unique_id=660703934]
-position = Vector2(430.6531, 536.46814)
+visible = false
+position = Vector2(407.7531, 262.91815)
 rotation = 1.880972
 scale = Vector2(0.59413, 0.59413)
 texture = ExtResource("42_ga745")
@@ -16143,275 +16179,278 @@ offset = Vector2(-17.7625, -18.68125)
 
 [node name="P151_puff" type="Sprite2D" parent="Pieces" unique_id=1803192261]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(681.6834, 185.50179)
-rotation = -0.052238
-scale = Vector2(-0.122038, 0.122038)
+position = Vector2(654.79315, 222.21176)
+rotation = 0.693196
+scale = Vector2(-0.258641, 0.332049)
 skew = -1.2e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P152" type="Sprite2D" parent="Pieces" unique_id=1639870265]
-position = Vector2(392.07663, 474.78015)
-scale = Vector2(0.924235, 0.924235)
+visible = false
+modulate = Color(1, 1, 1, 0.013158023)
+position = Vector2(395.95715, 457.38144)
+scale = Vector2(0.674922, 0.924235)
 texture = ExtResource("139_njop1")
 centered = false
 offset = Vector2(-102.1875, -22.725)
 
 [node name="P152_puff" type="Sprite2D" parent="Pieces" unique_id=1811570766]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.712743, 0.459803, 0.075491, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(684.2058, 208.55861)
-rotation = 0.579755
-scale = Vector2(-0.231241, 0.338799)
+position = Vector2(654.79315, 222.21176)
+rotation = 0.693196
+scale = Vector2(-0.401677, 0.515682)
 skew = -1.2e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P153_puff" type="Sprite2D" parent="Pieces" unique_id=1258247713]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(684.2058, 208.55861)
 rotation = 0.579755
-scale = Vector2(-0.087269, 0.127861)
+scale = Vector2(-0.339221, 0.497006)
 skew = 1.9e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P154_puff" type="Sprite2D" parent="Pieces" unique_id=1022411279]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(659.6526, 193.19638)
 rotation = 0.636161
-scale = Vector2(-0.15706, 0.191924)
+scale = Vector2(-0.610504, 0.746024)
 skew = -1.2e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P155_puff" type="Sprite2D" parent="Pieces" unique_id=1641308077]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(649.8467, 215.9628)
 rotation = 0.579765
-scale = Vector2(-0.112818, 0.165293)
+scale = Vector2(-0.438534, 0.642506)
 texture = ExtResource("37_rutbm")
 
 [node name="P156_puff" type="Sprite2D" parent="Pieces" unique_id=728342390]
 visible = false
-modulate = Color(0.388237, 0.388237, 0.390198, 0.754898)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(649.8467, 215.9628)
 rotation = 0.579765
-scale = Vector2(-0.15935, 0.233467)
+scale = Vector2(-0.252412, 0.369814)
 texture = ExtResource("37_rutbm")
 
 [node name="P157_puff" type="Sprite2D" parent="Pieces" unique_id=327171067]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(709.33344, 147.20178)
 rotation = -0.052238
-scale = Vector2(-0.122038, 0.122038)
+scale = Vector2(-0.474371, 0.474371)
 texture = ExtResource("37_rutbm")
 
 [node name="P158_puff" type="Sprite2D" parent="Pieces" unique_id=589671902]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(710.78674, 173.92569)
 rotation = -0.052239
-scale = Vector2(-0.185719, 0.185719)
+scale = Vector2(-0.721905, 0.721905)
 texture = ExtResource("37_rutbm")
 
 [node name="P159_puff" type="Sprite2D" parent="Pieces" unique_id=942535882]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(683.3834, 160.15178)
 rotation = -0.052238
-scale = Vector2(-0.122038, 0.122038)
+scale = Vector2(-0.474371, 0.474371)
 texture = ExtResource("37_rutbm")
 
 [node name="P160_puff" type="Sprite2D" parent="Pieces" unique_id=1113059675]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(679.0044, 186.79617)
 rotation = 0.715027
-scale = Vector2(-0.162834, 0.191925)
+scale = Vector2(-0.632948, 0.746026)
 texture = ExtResource("37_rutbm")
 
 [node name="P161_puff" type="Sprite2D" parent="Pieces" unique_id=845183901]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(697.03345, 159.45178)
 rotation = -0.052238
-scale = Vector2(-0.122038, 0.122038)
+scale = Vector2(-0.474371, 0.474371)
 texture = ExtResource("37_rutbm")
 
 [node name="P162_puff" type="Sprite2D" parent="Pieces" unique_id=1631311726]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(732.58344, 129.25179)
 rotation = -0.052238
-scale = Vector2(-0.122038, 0.122038)
+scale = Vector2(-0.474371, 0.474371)
 texture = ExtResource("37_rutbm")
 
 [node name="P163_puff" type="Sprite2D" parent="Pieces" unique_id=858931495]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(724.68677, 171.72568)
 rotation = -0.052239
-scale = Vector2(-0.185719, 0.185719)
+scale = Vector2(-0.721905, 0.721905)
 texture = ExtResource("37_rutbm")
 
 [node name="P164_puff" type="Sprite2D" parent="Pieces" unique_id=1025576135]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(706.58344, 142.20178)
 rotation = -0.052238
-scale = Vector2(-0.122038, 0.122038)
+scale = Vector2(-0.474371, 0.474371)
 texture = ExtResource("37_rutbm")
 
 [node name="P165_puff" type="Sprite2D" parent="Pieces" unique_id=994626492]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(713.0044, 154.59616)
 rotation = 0.715027
-scale = Vector2(-0.162834, 0.191925)
+scale = Vector2(-0.632948, 0.746026)
 texture = ExtResource("37_rutbm")
 
 [node name="P166_puff" type="Sprite2D" parent="Pieces" unique_id=151540944]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(749.9834, 156.60178)
 rotation = -0.052238
-scale = Vector2(-0.122038, 0.122038)
+scale = Vector2(-0.474371, 0.474371)
 texture = ExtResource("37_rutbm")
 
 [node name="P167_puff" type="Sprite2D" parent="Pieces" unique_id=133569495]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(770.5939, 137.43535)
 rotation = 0.414282
-scale = Vector2(-0.32337, 0.32337)
+scale = Vector2(-0.474371, 0.474371)
 texture = ExtResource("37_rutbm")
 
 [node name="P168_puff" type="Sprite2D" parent="Pieces" unique_id=242620098]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(770.5939, 137.43535)
-rotation = 0.414282
-scale = Vector2(-0.122038, 0.122038)
+position = Vector2(730.0821, 158.09511)
+rotation = 1.159774
+scale = Vector2(-0.258633, 0.33205)
 skew = -3.3e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P169_puff" type="Sprite2D" parent="Pieces" unique_id=910916962]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.712743, 0.459803, 0.075491, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(762.49805, 159.16806)
-rotation = 1.0463
-scale = Vector2(-0.231237, 0.338789)
+position = Vector2(730.0821, 158.09511)
+rotation = 1.159774
+scale = Vector2(-0.401664, 0.515683)
 skew = -3.3e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P170_puff" type="Sprite2D" parent="Pieces" unique_id=1055691636]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(762.49805, 159.16806)
 rotation = 1.0463
-scale = Vector2(-0.051277, 0.075126)
+scale = Vector2(-0.339216, 0.496991)
 skew = 2.8e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P171_puff" type="Sprite2D" parent="Pieces" unique_id=1355237621]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(747.4816, 134.38689)
 rotation = 1.102727
-scale = Vector2(-0.092282, 0.112771)
+scale = Vector2(-0.610478, 0.746022)
 skew = -2.3e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P172_puff" type="Sprite2D" parent="Pieces" unique_id=559776096]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(728.42633, 150.29868)
 rotation = 1.046306
-scale = Vector2(-0.06629, 0.097121)
+scale = Vector2(-0.438535, 0.642493)
 skew = 1.8e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P173_puff" type="Sprite2D" parent="Pieces" unique_id=816642920]
 visible = false
-modulate = Color(0.388237, 0.388237, 0.390198, 0.754898)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(728.42633, 150.29868)
 rotation = 1.046306
-scale = Vector2(-0.15935, 0.233462)
+scale = Vector2(-0.252412, 0.369807)
 skew = 1.8e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P174_puff" type="Sprite2D" parent="Pieces" unique_id=1075029765]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(780.5628, 133.60446)
 rotation = 0.266064
-scale = Vector2(-0.122039, 0.122039)
+scale = Vector2(-0.474374, 0.474374)
 texture = ExtResource("37_rutbm")
 
 [node name="P175_puff" type="Sprite2D" parent="Pieces" unique_id=1489356723]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(758.2628, 127.50447)
 rotation = 0.266064
-scale = Vector2(-0.122039, 0.122039)
+scale = Vector2(-0.474374, 0.474374)
 texture = ExtResource("37_rutbm")
 
 [node name="P176_puff" type="Sprite2D" parent="Pieces" unique_id=1863853226]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(764.5628, 153.90446)
 rotation = 0.266064
-scale = Vector2(-0.122039, 0.122039)
+scale = Vector2(-0.474374, 0.474374)
 texture = ExtResource("37_rutbm")
 
 [node name="P177_puff" type="Sprite2D" parent="Pieces" unique_id=1001994207]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(741.41284, 145.40446)
 rotation = 0.266064
-scale = Vector2(-0.122039, 0.122039)
+scale = Vector2(-0.474374, 0.474374)
 texture = ExtResource("37_rutbm")
 
 [node name="P178" type="Sprite2D" parent="Pieces" unique_id=492794184]
 visible = false
-position = Vector2(792.26044, 132.49246)
-rotation = 0.976885
-scale = Vector2(-0.693168, 0.693168)
+position = Vector2(530.792, 425.87625)
+rotation = -0.278263
+scale = Vector2(-0.693151, 0.693151)
 texture = ExtResource("38_hnabm")
 centered = false
 offset = Vector2(-37.9, -36.775)
 
 [node name="PlayButton" type="Sprite2D" parent="Pieces" unique_id=1464002894]
-position = Vector2(393.3168, 444.63654)
+visible = false
+position = Vector2(393.3168, 331.13654)
 scale = Vector2(0.924235, 0.924235)
 
 [node name="Button" type="TextureButton" parent="Pieces/PlayButton" unique_id=676721415]
@@ -16432,11 +16471,11 @@ metadata/_edit_use_anchors_ = true
 
 [node name="P188_puff" type="Sprite2D" parent="Pieces" unique_id=347717990]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(265.07202, 356.77197)
 rotation = -0.409945
-scale = Vector2(0.122037, 0.122037)
+scale = Vector2(0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P189" type="Sprite2D" parent="Pieces" unique_id=117102609]
@@ -16449,11 +16488,11 @@ offset = Vector2(-76.575, -39.440624)
 
 [node name="P189_puff" type="Sprite2D" parent="Pieces" unique_id=1853996130]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(283.07202, 388.17197)
 rotation = -0.409945
-scale = Vector2(0.122037, 0.122037)
+scale = Vector2(0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P190" type="Sprite2D" parent="Pieces" unique_id=1861064707]
@@ -16467,55 +16506,55 @@ offset = Vector2(-43.471874, -43.5)
 
 [node name="P190_puff" type="Sprite2D" parent="Pieces" unique_id=2109568444]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(304.872, 405.47195)
 rotation = -0.409945
-scale = Vector2(0.122037, 0.122037)
+scale = Vector2(0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P191_puff" type="Sprite2D" parent="Pieces" unique_id=486158621]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(186.92201, 320.07196)
 rotation = -0.409945
-scale = Vector2(0.122037, 0.122037)
+scale = Vector2(0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P192_puff" type="Sprite2D" parent="Pieces" unique_id=668952221]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(209.62201, 308.27197)
+position = Vector2(209.62201, 308.17197)
 rotation = -0.409945
-scale = Vector2(0.122037, 0.122037)
+scale = Vector2(0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P193_puff" type="Sprite2D" parent="Pieces" unique_id=1768978197]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(220.72202, 348.72195)
 rotation = -0.409945
-scale = Vector2(0.122037, 0.122037)
+scale = Vector2(0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P194" type="Sprite2D" parent="Pieces" unique_id=1212522845]
 visible = false
-position = Vector2(350.56558, 152.99722)
-scale = Vector2(0.742065, 0.742065)
-texture = ExtResource("155_ygesu")
+position = Vector2(394.9135, -51.709496)
+scale = Vector2(0.346588, 0.346588)
+texture = ExtResource("47_7imf5")
 centered = false
-offset = Vector2(-26.540625, -29.034374)
+offset = Vector2(-149.55, -172.9)
 
 [node name="P194_puff" type="Sprite2D" parent="Pieces" unique_id=1871183944]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(251.67201, 336.52197)
 rotation = -0.409945
-scale = Vector2(0.122037, 0.122037)
+scale = Vector2(0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P195" type="Sprite2D" parent="Pieces" unique_id=688306885]
@@ -16528,11 +16567,11 @@ offset = Vector2(-76.575, -67.03125)
 
 [node name="P195_puff" type="Sprite2D" parent="Pieces" unique_id=55171733]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(135.37201, 299.77197)
 rotation = -0.409945
-scale = Vector2(0.122037, 0.122037)
+scale = Vector2(0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P196" type="Sprite2D" parent="Pieces" unique_id=191504559]
@@ -16545,28 +16584,28 @@ offset = Vector2(-30.05625, -29.371876)
 
 [node name="P196_puff" type="Sprite2D" parent="Pieces" unique_id=803341102]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(143.92229, 279.49088)
 rotation = -0.409947
-scale = Vector2(0.185892, 0.185892)
+scale = Vector2(0.722577, 0.722577)
 texture = ExtResource("37_rutbm")
 
 [node name="P197" type="Sprite2D" parent="Pieces" unique_id=25234554]
 visible = false
-position = Vector2(395.58344, 158.14531)
+position = Vector2(397.17657, 158.15227)
 scale = Vector2(0.742065, 0.742065)
-texture = ExtResource("78_m5r5b")
+texture = ExtResource("50_njgjk")
 centered = false
-offset = Vector2(-15.075, -23.165625)
+offset = Vector2(-17.653126, -25.18125)
 
 [node name="P197_puff" type="Sprite2D" parent="Pieces" unique_id=951968535]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(166.07289, 305.0077)
 rotation = -0.963002
-scale = Vector2(0.113077, 0.144361)
+scale = Vector2(0.439538, 0.561141)
 skew = -1.6e-05
 texture = ExtResource("37_rutbm")
 
@@ -16580,20 +16619,20 @@ offset = Vector2(-21.815624, -30.75)
 
 [node name="P198_puff" type="Sprite2D" parent="Pieces" unique_id=1323096461]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(141.87392, 307.39682)
 rotation = -0.40995
-scale = Vector2(0.075915, 0.075915)
+scale = Vector2(0.295087, 0.295087)
 texture = ExtResource("37_rutbm")
 
 [node name="P199_puff" type="Sprite2D" parent="Pieces" unique_id=938685581]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(67.92201, 271.22195)
 rotation = -0.409945
-scale = Vector2(0.323367, 0.323367)
+scale = Vector2(0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P200" type="Sprite2D" parent="Pieces" unique_id=1799122645]
@@ -16606,79 +16645,74 @@ offset = Vector2(-24.99375, -18.346874)
 
 [node name="P200_puff" type="Sprite2D" parent="Pieces" unique_id=735570747]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(67.92201, 271.22195)
-rotation = -0.409945
-scale = Vector2(0.122037, 0.122037)
+position = Vector2(108.393105, 292.09378)
+rotation = -1.155393
+scale = Vector2(0.258635, 0.332045)
 texture = ExtResource("37_rutbm")
 
 [node name="P201_puff" type="Sprite2D" parent="Pieces" unique_id=675425291]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.712743, 0.459803, 0.075491, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(75.958275, 292.95154)
-rotation = -1.041946
-scale = Vector2(0.231241, 0.338792)
+position = Vector2(108.393105, 292.0438)
+rotation = -1.155393
+scale = Vector2(0.401667, 0.515674)
 texture = ExtResource("37_rutbm")
 
 [node name="P202" type="Sprite2D" parent="Pieces" unique_id=477644942]
-visible = false
-position = Vector2(435.7663, 129.44824)
+position = Vector2(383.79175, 377.14917)
 scale = Vector2(0.742065, 0.742065)
-texture = ExtResource("162_6b705")
+texture = ExtResource("53_kdwgu")
 centered = false
-offset = Vector2(-18.99375, -21.675)
+offset = Vector2(-63.721874, -72.609375)
 
 [node name="P202_puff" type="Sprite2D" parent="Pieces" unique_id=2055229465]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(75.958275, 292.95154)
 rotation = -1.041946
-scale = Vector2(0.051278, 0.075127)
+scale = Vector2(0.339221, 0.496995)
 skew = -3.5e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P203" type="Sprite2D" parent="Pieces" unique_id=863546714]
-visible = false
-position = Vector2(435.78287, 157.73944)
-rotation = 4.480566
-scale = Vector2(0.391049, 0.391049)
-texture = ExtResource("tex_161")
+position = Vector2(389.77423, 374.9863)
+scale = Vector2(0.742065, 0.742065)
+texture = ExtResource("54_q7h78")
 centered = false
-offset = Vector2(-62.4, -68.35)
+offset = Vector2(-6.646875, -3.346875)
 
 [node name="P203_puff" type="Sprite2D" parent="Pieces" unique_id=2092360562]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(91.04724, 268.26813)
 rotation = -1.098353
-scale = Vector2(0.092281, 0.11277)
+scale = Vector2(0.610474, 0.746014)
 texture = ExtResource("37_rutbm")
 
 [node name="P204" type="Sprite2D" parent="Pieces" unique_id=988459344]
-visible = false
-position = Vector2(388.39417, 373.7758)
+position = Vector2(384.83487, 372.9966)
 scale = Vector2(0.742065, 0.742065)
-texture = ExtResource("174_0v4bw")
+texture = ExtResource("55_0tgpj")
 centered = false
-offset = Vector2(-8.371875, -4.978125)
+offset = Vector2(-3.440625, -3.928125)
 
 [node name="P204_puff" type="Sprite2D" parent="Pieces" unique_id=101332243]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(110.03103, 284.2568)
 rotation = -1.041963
-scale = Vector2(0.066288, 0.09712)
+scale = Vector2(0.438523, 0.642485)
 skew = -1.3e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P205" type="Sprite2D" parent="Pieces" unique_id=783194983]
-visible = false
-position = Vector2(377.06882, 400.1068)
+position = Vector2(377.16882, 400.1068)
 scale = Vector2(0.742065, 0.742065)
 texture = ExtResource("56_5etnk")
 centered = false
@@ -16686,71 +16720,71 @@ offset = Vector2(-12.234375, -11.821875)
 
 [node name="P205_puff" type="Sprite2D" parent="Pieces" unique_id=2058012502]
 visible = false
-modulate = Color(0.388237, 0.388237, 0.390198, 0.754898)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(110.03103, 284.2568)
 rotation = -1.041963
-scale = Vector2(0.159345, 0.233459)
+scale = Vector2(0.252405, 0.369802)
 skew = -1.3e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P206_puff" type="Sprite2D" parent="Pieces" unique_id=136934915]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(26.072008, 249.27196)
 rotation = -0.409945
-scale = Vector2(0.122037, 0.122037)
+scale = Vector2(0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P207_puff" type="Sprite2D" parent="Pieces" unique_id=1243425338]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(36.74342, 273.77985)
 rotation = -0.409937
-scale = Vector2(0.185716, 0.185716)
+scale = Vector2(0.721894, 0.721894)
 texture = ExtResource("37_rutbm")
 
 [node name="P208_puff" type="Sprite2D" parent="Pieces" unique_id=1611067240]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(55.12201, 249.27196)
 rotation = -0.409945
-scale = Vector2(0.122037, 0.122037)
+scale = Vector2(0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P209_puff" type="Sprite2D" parent="Pieces" unique_id=1519201977]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(70.91445, 271.1494)
 rotation = -1.177233
-scale = Vector2(0.16283, 0.191923)
+scale = Vector2(0.632933, 0.746019)
 texture = ExtResource("37_rutbm")
 
 [node name="P210_puff" type="Sprite2D" parent="Pieces" unique_id=369260507]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(42.57201, 254.72195)
 rotation = -0.409945
-scale = Vector2(0.122037, 0.122037)
+scale = Vector2(0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P211_puff" type="Sprite2D" parent="Pieces" unique_id=419624660]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(-2.677991, 243.52196)
 rotation = -0.409945
-scale = Vector2(0.122037, 0.122037)
+scale = Vector2(0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P212" type="Sprite2D" parent="Pieces" unique_id=999386340]
 visible = false
-position = Vector2(390.70917, 115.90347)
+position = Vector2(390.70917, 113.60347)
 rotation = 0.074145
 scale = Vector2(0.692658, 0.692658)
 texture = ExtResource("57_syk8u")
@@ -16759,11 +16793,11 @@ offset = Vector2(-47.7375, -41.428123)
 
 [node name="P212_puff" type="Sprite2D" parent="Pieces" unique_id=1746618956]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(23.29342, 278.02985)
 rotation = -0.409937
-scale = Vector2(0.185716, 0.185716)
+scale = Vector2(0.721894, 0.721894)
 texture = ExtResource("37_rutbm")
 
 [node name="P213" type="Sprite2D" parent="Pieces" unique_id=1108475306]
@@ -16777,52 +16811,52 @@ offset = Vector2(-21.665625, -3.45)
 
 [node name="P213_puff" type="Sprite2D" parent="Pieces" unique_id=441545292]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(26.322008, 243.52196)
 rotation = -0.409945
-scale = Vector2(0.122037, 0.122037)
+scale = Vector2(0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P214_puff" type="Sprite2D" parent="Pieces" unique_id=1525397732]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(26.114452, 257.4994)
 rotation = -1.177233
-scale = Vector2(0.16283, 0.191923)
+scale = Vector2(0.632933, 0.746019)
 texture = ExtResource("37_rutbm")
 
 [node name="P215_puff" type="Sprite2D" parent="Pieces" unique_id=652586438]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(-6.127991, 275.77197)
 rotation = -0.409945
-scale = Vector2(0.122037, 0.122037)
+scale = Vector2(0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P216" type="Sprite2D" parent="Pieces" unique_id=1466714986]
 visible = false
-position = Vector2(394.75912, 127.03955)
+position = Vector2(394.75912, 124.73955)
 rotation = 0.074145
 scale = Vector2(0.692658, 0.692658)
-texture = ExtResource("177_6r28f")
+texture = ExtResource("59_k32fy")
 centered = false
 offset = Vector2(-20.784374, -6.515625)
 
 [node name="P216_puff" type="Sprite2D" parent="Pieces" unique_id=58028589]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(-33.121777, 267.84735)
 rotation = -0.876483
-scale = Vector2(0.323364, 0.323364)
+scale = Vector2(0.474363, 0.474363)
 texture = ExtResource("37_rutbm")
 
 [node name="P217" type="Sprite2D" parent="Pieces" unique_id=354881186]
 visible = false
-position = Vector2(397.80594, 135.1123)
+position = Vector2(397.80594, 132.8123)
 rotation = 0.074145
 scale = Vector2(0.692658, 0.692658)
 texture = ExtResource("60_sbvw4")
@@ -16831,145 +16865,145 @@ offset = Vector2(-7.715625, -4.03125)
 
 [node name="P217_puff" type="Sprite2D" parent="Pieces" unique_id=1144828839]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(-33.121777, 267.84735)
-rotation = -0.876483
-scale = Vector2(0.122036, 0.122036)
+position = Vector2(12.401282, 268.247)
+rotation = -1.621927
+scale = Vector2(0.258626, 0.332043)
 skew = 1.2e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P218" type="Sprite2D" parent="Pieces" unique_id=302429889]
 visible = false
-position = Vector2(409.01715, 162.63943)
+position = Vector2(429.41467, 144.71855)
 scale = Vector2(0.742065, 0.742065)
-texture = ExtResource("180_o67j3")
+texture = ExtResource("61_nlyuj")
 centered = false
-offset = Vector2(-18.590626, -22.359375)
+offset = Vector2(-18.646875, -22.321875)
 
 [node name="P218_puff" type="Sprite2D" parent="Pieces" unique_id=773360893]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.712743, 0.459803, 0.075491, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(-16.151403, 283.65598)
-rotation = -1.508522
-scale = Vector2(0.23124, 0.338793)
+position = Vector2(12.401282, 268.247)
+rotation = -1.621927
+scale = Vector2(0.401653, 0.515672)
 skew = 1.2e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P219_puff" type="Sprite2D" parent="Pieces" unique_id=1069531013]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(-16.151403, 283.65598)
 rotation = -1.508522
-scale = Vector2(0.051277, 0.075127)
+scale = Vector2(0.33922, 0.496996)
 skew = 1.3e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P220_puff" type="Sprite2D" parent="Pieces" unique_id=2008533423]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(-13.763013, 254.80643)
 rotation = -1.564912
-scale = Vector2(0.092281, 0.11277)
+scale = Vector2(0.610472, 0.746014)
 skew = 3e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P221_puff" type="Sprite2D" parent="Pieces" unique_id=4679504]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(10.39292, 260.52374)
 rotation = -1.508515
-scale = Vector2(0.06629, 0.097119)
+scale = Vector2(0.438537, 0.64248)
 texture = ExtResource("37_rutbm")
 
 [node name="P222_puff" type="Sprite2D" parent="Pieces" unique_id=512108615]
 visible = false
-modulate = Color(0.388237, 0.388237, 0.390198, 0.754898)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(10.39292, 260.52374)
 rotation = -1.508515
-scale = Vector2(0.159351, 0.233457)
+scale = Vector2(0.252414, 0.369799)
 texture = ExtResource("37_rutbm")
 
 [node name="P225_puff" type="Sprite2D" parent="Pieces" unique_id=507632454]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(-20.367712, 279.87564)
 rotation = -0.728273
-scale = Vector2(0.122036, 0.122036)
+scale = Vector2(0.474365, 0.474365)
 texture = ExtResource("37_rutbm")
 
 [node name="P226_puff" type="Sprite2D" parent="Pieces" unique_id=1113493991]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(-3.417712, 261.92566)
 rotation = -0.728273
-scale = Vector2(0.122036, 0.122036)
+scale = Vector2(0.474365, 0.474365)
 texture = ExtResource("37_rutbm")
 
 [node name="P227" type="Sprite2D" parent="Pieces" unique_id=1122853092]
 visible = false
-position = Vector2(-54.61974, 273.04898)
-rotation = -1.439096
-scale = Vector2(0.693148, 0.693148)
+position = Vector2(310.18808, 419.05603)
+rotation = -0.183908
+scale = Vector2(0.693131, 0.693131)
 texture = ExtResource("38_hnabm")
 centered = false
 offset = Vector2(-37.9, -36.775)
 
 [node name="P227_puff" type="Sprite2D" parent="Pieces" unique_id=1735870076]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(346.3711, 243.60751)
 rotation = 0.239009
-scale = Vector2(0.168715, 0.168715)
+scale = Vector2(0.377471, 0.377471)
 texture = ExtResource("37_rutbm")
 
 [node name="P228_puff" type="Sprite2D" parent="Pieces" unique_id=561615783]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(339.9711, 293.20752)
 rotation = 0.239009
-scale = Vector2(0.168715, 0.168715)
+scale = Vector2(0.377471, 0.377471)
 texture = ExtResource("37_rutbm")
 
 [node name="P229_puff" type="Sprite2D" parent="Pieces" unique_id=1384935244]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(349.4711, 330.45752)
 rotation = 0.239009
-scale = Vector2(0.168715, 0.168715)
+scale = Vector2(0.377471, 0.377471)
 texture = ExtResource("37_rutbm")
 
 [node name="P230_puff" type="Sprite2D" parent="Pieces" unique_id=50070250]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(290.9711, 137.85751)
 rotation = 0.239009
-scale = Vector2(0.168715, 0.168715)
+scale = Vector2(0.377471, 0.377471)
 texture = ExtResource("37_rutbm")
 
 [node name="P231_puff" type="Sprite2D" parent="Pieces" unique_id=634447400]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(325.8711, 143.7575)
+position = Vector2(346.3711, 243.60751)
 rotation = 0.239009
-scale = Vector2(0.168715, 0.168715)
+scale = Vector2(0.655809, 0.655809)
 texture = ExtResource("37_rutbm")
 
 [node name="P232" type="Sprite2D" parent="Pieces" unique_id=185723517]
 visible = false
-position = Vector2(390.0712, 387.19867)
+position = Vector2(390.0712, 402.54868)
 scale = Vector2(0.742065, 0.742065)
 texture = ExtResource("62_twbe5")
 centered = false
@@ -16977,16 +17011,16 @@ offset = Vector2(-76.575, -43.48125)
 
 [node name="P232_puff" type="Sprite2D" parent="Pieces" unique_id=974316018]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(304.2211, 197.6575)
+position = Vector2(339.9711, 293.20752)
 rotation = 0.239009
-scale = Vector2(0.168715, 0.168715)
+scale = Vector2(0.655809, 0.655809)
 texture = ExtResource("37_rutbm")
 
 [node name="P233" type="Sprite2D" parent="Pieces" unique_id=134224759]
 visible = false
-position = Vector2(390.50888, 351.44266)
+position = Vector2(390.50888, 367.16357)
 scale = Vector2(-0.742065, 0.742065)
 texture = ExtResource("63_m8agq")
 centered = false
@@ -16994,743 +17028,743 @@ offset = Vector2(-42.571877, -42.928123)
 
 [node name="P233_puff" type="Sprite2D" parent="Pieces" unique_id=1864065736]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(348.52112, 210.10751)
+position = Vector2(349.4711, 330.45752)
 rotation = 0.239009
-scale = Vector2(0.168715, 0.168715)
+scale = Vector2(0.655809, 0.655809)
 texture = ExtResource("37_rutbm")
 
 [node name="P234_puff" type="Sprite2D" parent="Pieces" unique_id=173158105]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(251.17111, 72.40751)
+position = Vector2(290.9711, 137.85751)
 rotation = 0.239009
-scale = Vector2(0.168715, 0.168715)
+scale = Vector2(0.655809, 0.655809)
 texture = ExtResource("37_rutbm")
 
 [node name="P235_puff" type="Sprite2D" parent="Pieces" unique_id=1249847641]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(277.4899, 57.22599)
-rotation = 0.239017
-scale = Vector2(0.256995, 0.256995)
+position = Vector2(325.8711, 143.7575)
+rotation = 0.239009
+scale = Vector2(0.655809, 0.655809)
 texture = ExtResource("37_rutbm")
 
 [node name="P236_puff" type="Sprite2D" parent="Pieces" unique_id=189411712]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(280.56323, 103.85365)
-rotation = -0.314051
-scale = Vector2(0.156331, 0.199578)
+position = Vector2(304.2211, 197.6575)
+rotation = 0.239009
+scale = Vector2(0.655809, 0.655809)
 texture = ExtResource("37_rutbm")
 
 [node name="P237_puff" type="Sprite2D" parent="Pieces" unique_id=1481974992]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(251.94312, 86.27437)
-rotation = 0.239011
-scale = Vector2(0.104954, 0.104954)
+position = Vector2(348.52112, 210.10751)
+rotation = 0.239009
+scale = Vector2(0.655809, 0.655809)
 texture = ExtResource("37_rutbm")
 
 [node name="P238_puff" type="Sprite2D" parent="Pieces" unique_id=90884392]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(251.17111, 72.40751)
 rotation = 0.239009
-scale = Vector2(0.447052, 0.447052)
+scale = Vector2(0.655809, 0.655809)
 texture = ExtResource("37_rutbm")
 
 [node name="P239_puff" type="Sprite2D" parent="Pieces" unique_id=857627408]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(277.4899, 57.22599)
 rotation = 0.239017
-scale = Vector2(0.680972, 0.680972)
+scale = Vector2(0.99896, 0.99896)
 texture = ExtResource("37_rutbm")
 
 [node name="P240_puff" type="Sprite2D" parent="Pieces" unique_id=1294257525]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(280.56323, 103.85365)
 rotation = -0.314051
-scale = Vector2(0.414238, 0.528832)
+scale = Vector2(0.607672, 0.775776)
 texture = ExtResource("37_rutbm")
 
 [node name="P241_puff" type="Sprite2D" parent="Pieces" unique_id=1647982480]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(251.94312, 86.27437)
 rotation = 0.239011
-scale = Vector2(0.278102, 0.278102)
+scale = Vector2(0.407964, 0.407964)
 texture = ExtResource("37_rutbm")
 
 [node name="P242_puff" type="Sprite2D" parent="Pieces" unique_id=1030548252]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(200.7711, -15.392493)
 rotation = 0.239009
-scale = Vector2(0.447052, 0.447052)
+scale = Vector2(0.655809, 0.655809)
 texture = ExtResource("37_rutbm")
 
 [node name="P243_puff" type="Sprite2D" parent="Pieces" unique_id=260097395]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(200.7711, -15.392493)
-rotation = 0.239009
-scale = Vector2(0.168715, 0.168715)
+position = Vector2(227.863, 41.376392)
+rotation = -0.506409
+scale = Vector2(0.357556, 0.459056)
 skew = -1.3e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P244_puff" type="Sprite2D" parent="Pieces" unique_id=813735044]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.712743, 0.459803, 0.075491, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(191.38315, 15.264465)
-rotation = -0.392964
-scale = Vector2(0.319689, 0.468383)
+position = Vector2(227.863, 41.376392)
+rotation = -0.506409
+scale = Vector2(0.555294, 0.712926)
 skew = -1.3e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P245_puff" type="Sprite2D" parent="Pieces" unique_id=309395341]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(191.38315, 15.264465)
 rotation = -0.392964
-scale = Vector2(0.070891, 0.103864)
+scale = Vector2(0.468971, 0.6871)
 skew = -2.2e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P246_puff" type="Sprite2D" parent="Pieces" unique_id=209664785]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(228.66379, 0.694702)
 rotation = -0.449384
-scale = Vector2(0.127582, 0.155906)
+scale = Vector2(0.844003, 1.031377)
 texture = ExtResource("37_rutbm")
 
 [node name="P247_puff" type="Sprite2D" parent="Pieces" unique_id=1621429281]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(236.15665, 34.127724)
 rotation = -0.392987
-scale = Vector2(0.091646, 0.13427)
+scale = Vector2(0.606271, 0.888249)
 texture = ExtResource("37_rutbm")
 
 [node name="P248_puff" type="Sprite2D" parent="Pieces" unique_id=1115154972]
 visible = false
-modulate = Color(0.388237, 0.388237, 0.390198, 0.754898)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(236.15665, 34.127724)
 rotation = -0.392987
-scale = Vector2(0.2203, 0.322762)
+scale = Vector2(0.348958, 0.511259)
 texture = ExtResource("37_rutbm")
 
 [node name="P252_puff" type="Sprite2D" parent="Pieces" unique_id=1352760889]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(204.06903, -12.958228)
 rotation = -0.528244
-scale = Vector2(0.225114, 0.265331)
+scale = Vector2(0.875034, 1.031362)
 skew = -1e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P270" type="Sprite2D" parent="Pieces" unique_id=1950088290]
 visible = false
-position = Vector2(64.16196, -115.748405)
-rotation = -0.790118
-scale = Vector2(0.95827, 0.95827)
+position = Vector2(344.00702, 349.93494)
+rotation = 0.46505
+scale = Vector2(0.958259, 0.958259)
 texture = ExtResource("38_hnabm")
 centered = false
 offset = Vector2(-37.9, -36.775)
 
 [node name="P274_puff" type="Sprite2D" parent="Pieces" unique_id=1115293774]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(239.05573, 344.28906)
 rotation = -0.209596
-scale = Vector2(0.071706, 0.071706)
+scale = Vector2(0.474362, 0.474362)
 texture = ExtResource("37_rutbm")
 
 [node name="P275_puff" type="Sprite2D" parent="Pieces" unique_id=304609757]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(250.45572, 378.63904)
 rotation = -0.209596
-scale = Vector2(0.071706, 0.071706)
+scale = Vector2(0.474362, 0.474362)
 texture = ExtResource("37_rutbm")
 
 [node name="P276_puff" type="Sprite2D" parent="Pieces" unique_id=1201500293]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(268.3557, 399.93906)
 rotation = -0.209596
-scale = Vector2(0.071706, 0.071706)
+scale = Vector2(0.474362, 0.474362)
 texture = ExtResource("37_rutbm")
 
 [node name="P277_puff" type="Sprite2D" parent="Pieces" unique_id=729639007]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(169.80573, 292.78906)
 rotation = -0.209596
-scale = Vector2(0.122036, 0.122036)
+scale = Vector2(0.474362, 0.474362)
 texture = ExtResource("37_rutbm")
 
 [node name="P278_puff" type="Sprite2D" parent="Pieces" unique_id=1284692411]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(194.40573, 285.68906)
 rotation = -0.209596
-scale = Vector2(0.122036, 0.122036)
+scale = Vector2(0.474362, 0.474362)
 texture = ExtResource("37_rutbm")
 
 [node name="P279_puff" type="Sprite2D" parent="Pieces" unique_id=2088823664]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(197.15573, 327.58905)
 rotation = -0.209596
-scale = Vector2(0.122036, 0.122036)
+scale = Vector2(0.474362, 0.474362)
 texture = ExtResource("37_rutbm")
 
 [node name="P280_puff" type="Sprite2D" parent="Pieces" unique_id=764831741]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(229.95572, 321.73904)
 rotation = -0.209596
-scale = Vector2(0.122036, 0.122036)
+scale = Vector2(0.474362, 0.474362)
 texture = ExtResource("37_rutbm")
 
 [node name="P281_puff" type="Sprite2D" parent="Pieces" unique_id=2120834401]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(123.305725, 262.63904)
 rotation = -0.209596
-scale = Vector2(0.122036, 0.122036)
+scale = Vector2(0.474362, 0.474362)
 texture = ExtResource("37_rutbm")
 
 [node name="P282_puff" type="Sprite2D" parent="Pieces" unique_id=1922722988]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(135.67772, 244.45522)
 rotation = -0.209608
-scale = Vector2(0.185893, 0.185893)
+scale = Vector2(0.72258, 0.72258)
 texture = ExtResource("37_rutbm")
 
 [node name="P283_puff" type="Sprite2D" parent="Pieces" unique_id=1810292764]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(152.32448, 273.9154)
 rotation = -0.762675
-scale = Vector2(0.113076, 0.144362)
+scale = Vector2(0.439534, 0.561145)
 texture = ExtResource("37_rutbm")
 
 [node name="P284_puff" type="Sprite2D" parent="Pieces" unique_id=955882965]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(128.1509, 271.42148)
 rotation = -0.209595
-scale = Vector2(0.075915, 0.075915)
+scale = Vector2(0.295089, 0.295089)
 texture = ExtResource("37_rutbm")
 
 [node name="P285_puff" type="Sprite2D" parent="Pieces" unique_id=44846035]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(62.905724, 221.23904)
 rotation = -0.209596
-scale = Vector2(0.323364, 0.323364)
+scale = Vector2(0.474362, 0.474362)
 texture = ExtResource("37_rutbm")
 
 [node name="P286_puff" type="Sprite2D" parent="Pieces" unique_id=1634045761]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(62.905724, 221.23904)
-rotation = -0.209596
-scale = Vector2(0.122036, 0.122036)
+position = Vector2(98.374954, 249.72447)
+rotation = -0.955028
+scale = Vector2(0.258631, 0.332047)
 skew = -1.1e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P287_puff" type="Sprite2D" parent="Pieces" unique_id=1125672377]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.712743, 0.459803, 0.075491, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(66.39175, 244.10117)
-rotation = -0.84164
-scale = Vector2(0.231241, 0.338791)
+position = Vector2(98.374954, 249.72447)
+rotation = -0.955028
+scale = Vector2(0.401661, 0.515678)
 skew = -1.1e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P288_puff" type="Sprite2D" parent="Pieces" unique_id=976623009]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(66.39175, 244.10117)
 rotation = -0.84164
-scale = Vector2(0.051278, 0.075127)
+scale = Vector2(0.339222, 0.496994)
 skew = 3.8e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P289_puff" type="Sprite2D" parent="Pieces" unique_id=324628894]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(86.14431, 222.94846)
 rotation = -0.897998
-scale = Vector2(0.092282, 0.11277)
+scale = Vector2(0.610484, 0.746016)
 texture = ExtResource("37_rutbm")
 
 [node name="P290_puff" type="Sprite2D" parent="Pieces" unique_id=742831907]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(101.53143, 242.38339)
 rotation = -0.841607
-scale = Vector2(0.066289, 0.09712)
+scale = Vector2(0.438525, 0.642488)
 skew = -2e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P291_puff" type="Sprite2D" parent="Pieces" unique_id=264022778]
 visible = false
-modulate = Color(0.388237, 0.388237, 0.390198, 0.754898)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(101.53143, 242.38339)
 rotation = -0.841607
-scale = Vector2(0.159346, 0.23346)
+scale = Vector2(0.252407, 0.369804)
 skew = -2e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P292_puff" type="Sprite2D" parent="Pieces" unique_id=1140008185]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(26.255726, 191.38905)
 rotation = -0.209596
-scale = Vector2(0.122036, 0.122036)
+scale = Vector2(0.474362, 0.474362)
 texture = ExtResource("37_rutbm")
 
 [node name="P293_puff" type="Sprite2D" parent="Pieces" unique_id=218538543]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(31.801477, 217.53842)
 rotation = -0.209602
-scale = Vector2(0.185716, 0.185716)
+scale = Vector2(0.721891, 0.721891)
 texture = ExtResource("37_rutbm")
 
 [node name="P294_puff" type="Sprite2D" parent="Pieces" unique_id=1980950655]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(54.705727, 197.18906)
 rotation = -0.209596
-scale = Vector2(0.122036, 0.122036)
+scale = Vector2(0.474362, 0.474362)
 texture = ExtResource("37_rutbm")
 
 [node name="P295_puff" type="Sprite2D" parent="Pieces" unique_id=841221037]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(65.81883, 221.77344)
 rotation = -0.976893
-scale = Vector2(0.162832, 0.191923)
+scale = Vector2(0.632941, 0.746019)
 texture = ExtResource("37_rutbm")
 
 [node name="P296_puff" type="Sprite2D" parent="Pieces" unique_id=1015705611]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(41.305725, 200.03905)
 rotation = -0.209596
-scale = Vector2(0.122036, 0.122036)
+scale = Vector2(0.474362, 0.474362)
 texture = ExtResource("37_rutbm")
 
 [node name="P297_puff" type="Sprite2D" parent="Pieces" unique_id=228231282]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(-0.844275, 180.03905)
 rotation = -0.209596
-scale = Vector2(0.122036, 0.122036)
+scale = Vector2(0.474362, 0.474362)
 texture = ExtResource("37_rutbm")
 
 [node name="P298_puff" type="Sprite2D" parent="Pieces" unique_id=547518550]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(17.801477, 218.98842)
 rotation = -0.209602
-scale = Vector2(0.185716, 0.185716)
+scale = Vector2(0.721891, 0.721891)
 texture = ExtResource("37_rutbm")
 
 [node name="P299_puff" type="Sprite2D" parent="Pieces" unique_id=82187512]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(27.605724, 185.78905)
 rotation = -0.209596
-scale = Vector2(0.122036, 0.122036)
+scale = Vector2(0.474362, 0.474362)
 texture = ExtResource("37_rutbm")
 
 [node name="P300_puff" type="Sprite2D" parent="Pieces" unique_id=9380983]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(24.618835, 199.47343)
 rotation = -0.976893
-scale = Vector2(0.162832, 0.191923)
+scale = Vector2(0.632941, 0.746019)
 texture = ExtResource("37_rutbm")
 
 [node name="P301_puff" type="Sprite2D" parent="Pieces" unique_id=1156191522]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(-10.594275, 210.93906)
 rotation = -0.209596
-scale = Vector2(0.122036, 0.122036)
+scale = Vector2(0.474362, 0.474362)
 texture = ExtResource("37_rutbm")
 
 [node name="P303_puff" type="Sprite2D" parent="Pieces" unique_id=1079011388]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(-35.461143, 197.79054)
-rotation = -0.67615
-scale = Vector2(0.122034, 0.122034)
+position = Vector2(9.042981, 207.27512)
+rotation = -1.421594
+scale = Vector2(0.258631, 0.332051)
 texture = ExtResource("37_rutbm")
 
 [node name="P304_puff" type="Sprite2D" parent="Pieces" unique_id=1119028673]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.712743, 0.459803, 0.075491, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(-22.023157, 216.64606)
-rotation = -1.308166
-scale = Vector2(0.23124, 0.338794)
+position = Vector2(9.042981, 207.27512)
+rotation = -1.421594
+scale = Vector2(0.401661, 0.515684)
 texture = ExtResource("37_rutbm")
 
 [node name="P305_puff" type="Sprite2D" parent="Pieces" unique_id=1080591381]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(-22.023157, 216.64606)
 rotation = -1.308166
-scale = Vector2(0.051277, 0.075128)
+scale = Vector2(0.33922, 0.496998)
 texture = ExtResource("37_rutbm")
 
 [node name="P306_puff" type="Sprite2D" parent="Pieces" unique_id=1070522]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(-13.883167, 188.8678)
 rotation = -1.364564
-scale = Vector2(0.092281, 0.11277)
+scale = Vector2(0.610472, 0.746016)
 skew = 2e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P307_puff" type="Sprite2D" parent="Pieces" unique_id=1402487036]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(8.597778, 199.2858)
 rotation = -1.308163
-scale = Vector2(0.06629, 0.097119)
+scale = Vector2(0.438535, 0.642482)
 texture = ExtResource("37_rutbm")
 
 [node name="P308_puff" type="Sprite2D" parent="Pieces" unique_id=2110313924]
 visible = false
-modulate = Color(0.388237, 0.388237, 0.390198, 0.754898)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(8.597778, 199.2858)
 rotation = -1.308163
-scale = Vector2(0.15935, 0.233458)
+scale = Vector2(0.252413, 0.369801)
 texture = ExtResource("37_rutbm")
 
 [node name="P312_puff" type="Sprite2D" parent="Pieces" unique_id=213571235]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(-5.190112, 197.91634)
 rotation = -0.52793
-scale = Vector2(0.122037, 0.122037)
+scale = Vector2(0.474369, 0.474369)
 texture = ExtResource("37_rutbm")
 
 [node name="P313" type="Sprite2D" parent="Pieces" unique_id=250467455]
 visible = false
-position = Vector2(-57.575687, 198.57034)
-rotation = -1.238745
-scale = Vector2(0.693168, 0.693168)
+position = Vector2(270.84814, 414.31848)
+rotation = 0.016423
+scale = Vector2(0.693148, 0.693148)
 texture = ExtResource("38_hnabm")
 centered = false
 offset = Vector2(-37.9, -36.775)
 
 [node name="P317_puff" type="Sprite2D" parent="Pieces" unique_id=158469024]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(574.028, 333.77197)
 rotation = 0.409945
-scale = Vector2(-0.122037, 0.122037)
+scale = Vector2(-0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P318_puff" type="Sprite2D" parent="Pieces" unique_id=1567707839]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(556.028, 365.17197)
 rotation = 0.409945
-scale = Vector2(-0.122037, 0.122037)
+scale = Vector2(-0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P319_puff" type="Sprite2D" parent="Pieces" unique_id=680370296]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(534.22797, 382.47195)
 rotation = 0.409945
-scale = Vector2(-0.122037, 0.122037)
+scale = Vector2(-0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P320_puff" type="Sprite2D" parent="Pieces" unique_id=1810820365]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(652.178, 297.12195)
 rotation = 0.409945
-scale = Vector2(-0.122037, 0.122037)
+scale = Vector2(-0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P321_puff" type="Sprite2D" parent="Pieces" unique_id=1880147580]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(629.47797, 285.22195)
 rotation = 0.409945
-scale = Vector2(-0.122037, 0.122037)
+scale = Vector2(-0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P322_puff" type="Sprite2D" parent="Pieces" unique_id=211943778]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(618.378, 325.72195)
 rotation = 0.409945
-scale = Vector2(-0.122037, 0.122037)
+scale = Vector2(-0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P323_puff" type="Sprite2D" parent="Pieces" unique_id=607094560]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(587.428, 313.52197)
 rotation = 0.409945
-scale = Vector2(-0.122037, 0.122037)
+scale = Vector2(-0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P324_puff" type="Sprite2D" parent="Pieces" unique_id=1128592843]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(703.72797, 276.77197)
 rotation = 0.409945
-scale = Vector2(-0.122037, 0.122037)
+scale = Vector2(-0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P325_puff" type="Sprite2D" parent="Pieces" unique_id=2124858311]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(695.17773, 256.49088)
 rotation = 0.409947
-scale = Vector2(-0.185892, 0.185892)
+scale = Vector2(-0.722577, 0.722577)
 texture = ExtResource("37_rutbm")
 
 [node name="P326_puff" type="Sprite2D" parent="Pieces" unique_id=1007983703]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(673.0271, 282.05768)
 rotation = 0.963002
-scale = Vector2(-0.113077, 0.144361)
+scale = Vector2(-0.439538, 0.561141)
 skew = 1.6e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P327_puff" type="Sprite2D" parent="Pieces" unique_id=1883050399]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(697.2261, 284.4468)
 rotation = 0.40995
-scale = Vector2(-0.075915, 0.075915)
+scale = Vector2(-0.295087, 0.295087)
 texture = ExtResource("37_rutbm")
 
 [node name="P328_puff" type="Sprite2D" parent="Pieces" unique_id=598199290]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(771.178, 248.22195)
 rotation = 0.409945
-scale = Vector2(-0.323367, 0.323367)
+scale = Vector2(-0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P329_puff" type="Sprite2D" parent="Pieces" unique_id=11428185]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(771.178, 248.22195)
-rotation = 0.409945
-scale = Vector2(-0.122037, 0.122037)
+position = Vector2(730.7069, 269.09378)
+rotation = 1.155393
+scale = Vector2(-0.258635, 0.332045)
 texture = ExtResource("37_rutbm")
 
 [node name="P330_puff" type="Sprite2D" parent="Pieces" unique_id=1435194801]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.712743, 0.459803, 0.075491, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(763.1417, 269.95154)
-rotation = 1.041946
-scale = Vector2(-0.231241, 0.338792)
+position = Vector2(730.7069, 269.09378)
+rotation = 1.155393
+scale = Vector2(-0.401667, 0.515674)
 texture = ExtResource("37_rutbm")
 
 [node name="P331_puff" type="Sprite2D" parent="Pieces" unique_id=675588146]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(763.1417, 269.95154)
 rotation = 1.041946
-scale = Vector2(-0.051278, 0.075127)
+scale = Vector2(-0.339221, 0.496995)
 skew = 3.5e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P332_puff" type="Sprite2D" parent="Pieces" unique_id=1895876261]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(748.05273, 245.26811)
 rotation = 1.098353
-scale = Vector2(-0.092281, 0.11277)
+scale = Vector2(-0.610474, 0.746014)
 texture = ExtResource("37_rutbm")
 
 [node name="P333_puff" type="Sprite2D" parent="Pieces" unique_id=946857162]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(729.069, 261.2568)
 rotation = 1.041963
-scale = Vector2(-0.066288, 0.09712)
+scale = Vector2(-0.438523, 0.642485)
 skew = 1.3e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P334_puff" type="Sprite2D" parent="Pieces" unique_id=107953707]
 visible = false
-modulate = Color(0.388237, 0.388237, 0.390198, 0.754898)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(729.069, 261.2568)
 rotation = 1.041963
-scale = Vector2(-0.159345, 0.233459)
+scale = Vector2(-0.252405, 0.369802)
 skew = 1.3e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P335_puff" type="Sprite2D" parent="Pieces" unique_id=1200246733]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(813.028, 226.27196)
 rotation = 0.409945
-scale = Vector2(-0.122037, 0.122037)
+scale = Vector2(-0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P336_puff" type="Sprite2D" parent="Pieces" unique_id=1142008722]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(802.35657, 250.77985)
 rotation = 0.409937
-scale = Vector2(-0.185716, 0.185716)
+scale = Vector2(-0.721894, 0.721894)
 texture = ExtResource("37_rutbm")
 
 [node name="P337_puff" type="Sprite2D" parent="Pieces" unique_id=643094780]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(783.97797, 226.27196)
 rotation = 0.409945
-scale = Vector2(-0.122037, 0.122037)
+scale = Vector2(-0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P338_puff" type="Sprite2D" parent="Pieces" unique_id=496521296]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(768.18555, 248.1494)
 rotation = 1.177233
-scale = Vector2(-0.16283, 0.191923)
+scale = Vector2(-0.632933, 0.746019)
 texture = ExtResource("37_rutbm")
 
 [node name="P339_puff" type="Sprite2D" parent="Pieces" unique_id=1118368612]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(796.528, 231.72195)
 rotation = 0.409945
-scale = Vector2(-0.122037, 0.122037)
+scale = Vector2(-0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P341_puff" type="Sprite2D" parent="Pieces" unique_id=2085274525]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(815.8066, 255.02985)
 rotation = 0.409937
-scale = Vector2(-0.185716, 0.185716)
+scale = Vector2(-0.721894, 0.721894)
 texture = ExtResource("37_rutbm")
 
 [node name="P342_puff" type="Sprite2D" parent="Pieces" unique_id=1231816568]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(812.778, 220.52196)
 rotation = 0.409945
-scale = Vector2(-0.122037, 0.122037)
+scale = Vector2(-0.474367, 0.474367)
 texture = ExtResource("37_rutbm")
 
 [node name="P343_puff" type="Sprite2D" parent="Pieces" unique_id=276468757]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(812.98553, 234.4994)
 rotation = 1.177233
-scale = Vector2(-0.16283, 0.191923)
+scale = Vector2(-0.632933, 0.746019)
 texture = ExtResource("37_rutbm")
 
 [node name="P356" type="Sprite2D" parent="Pieces" unique_id=1593446644]
 visible = false
-position = Vector2(893.7197, 250.04897)
-rotation = 1.439096
-scale = Vector2(-0.693148, 0.693148)
+position = Vector2(528.9119, 396.05603)
+rotation = 0.183908
+scale = Vector2(-0.693131, 0.693131)
 texture = ExtResource("38_hnabm")
 centered = false
 offset = Vector2(-37.9, -36.775)
@@ -17745,227 +17779,227 @@ offset = Vector2(-21.99375, -33.46875)
 
 [node name="P360_puff" type="Sprite2D" parent="Pieces" unique_id=1664818294]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(446.57086, 280.95465)
 rotation = -0.270137
-scale = Vector2(-0.102894, 0.102894)
+scale = Vector2(-0.680682, 0.680682)
 texture = ExtResource("37_rutbm")
 
 [node name="P361_puff" type="Sprite2D" parent="Pieces" unique_id=1268640307]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(454.82086, 332.20465)
 rotation = -0.270137
-scale = Vector2(-0.102894, 0.102894)
+scale = Vector2(-0.680682, 0.680682)
 texture = ExtResource("37_rutbm")
 
 [node name="P362_puff" type="Sprite2D" parent="Pieces" unique_id=1792714251]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(446.17087, 371.20465)
 rotation = -0.270137
-scale = Vector2(-0.102894, 0.102894)
+scale = Vector2(-0.680682, 0.680682)
 texture = ExtResource("37_rutbm")
 
 [node name="P363_puff" type="Sprite2D" parent="Pieces" unique_id=1635565358]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(500.62088, 169.50467)
 rotation = -0.270137
-scale = Vector2(-0.175114, 0.175114)
+scale = Vector2(-0.680682, 0.680682)
 texture = ExtResource("37_rutbm")
 
 [node name="P364_puff" type="Sprite2D" parent="Pieces" unique_id=703665304]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(464.57086, 176.75467)
 rotation = -0.270137
-scale = Vector2(-0.175114, 0.175114)
+scale = Vector2(-0.680682, 0.680682)
 texture = ExtResource("37_rutbm")
 
 [node name="P365_puff" type="Sprite2D" parent="Pieces" unique_id=61990064]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(488.82086, 231.95467)
 rotation = -0.270137
-scale = Vector2(-0.175114, 0.175114)
+scale = Vector2(-0.680682, 0.680682)
 texture = ExtResource("37_rutbm")
 
 [node name="P366_puff" type="Sprite2D" parent="Pieces" unique_id=1082941815]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(443.2209, 246.30466)
 rotation = -0.270137
-scale = Vector2(-0.175114, 0.175114)
+scale = Vector2(-0.680682, 0.680682)
 texture = ExtResource("37_rutbm")
 
 [node name="P367_puff" type="Sprite2D" parent="Pieces" unique_id=861511358]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(539.82086, 100.304665)
 rotation = -0.270137
-scale = Vector2(-0.175114, 0.175114)
+scale = Vector2(-0.680682, 0.680682)
 texture = ExtResource("37_rutbm")
 
 [node name="P368_puff" type="Sprite2D" parent="Pieces" unique_id=922702248]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(511.97754, 85.38058)
 rotation = -0.270125
-scale = Vector2(-0.266747, 0.266747)
+scale = Vector2(-1.036866, 1.036866)
 texture = ExtResource("37_rutbm")
 
 [node name="P369_puff" type="Sprite2D" parent="Pieces" unique_id=531066985]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(510.3263, 133.85802)
 rotation = 0.282922
-scale = Vector2(-0.162259, 0.207151)
+scale = Vector2(-0.630714, 0.805211)
 texture = ExtResource("37_rutbm")
 
 [node name="P370_puff" type="Sprite2D" parent="Pieces" unique_id=1708285645]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(539.45703, 114.7251)
 rotation = -0.270132
-scale = Vector2(-0.108938, 0.108938)
+scale = Vector2(-0.423451, 0.423451)
 texture = ExtResource("37_rutbm")
 
 [node name="P371_puff" type="Sprite2D" parent="Pieces" unique_id=170973340]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(589.2709, 7.604663)
 rotation = -0.270137
-scale = Vector2(-0.464008, 0.464008)
+scale = Vector2(-0.680682, 0.680682)
 texture = ExtResource("37_rutbm")
 
 [node name="P372_puff" type="Sprite2D" parent="Pieces" unique_id=54304128]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(589.2709, 7.604663)
-rotation = -0.270137
-scale = Vector2(-0.175114, 0.175114)
+position = Vector2(562.98254, 67.36147)
+rotation = 0.475309
+scale = Vector2(-0.371124, 0.476465)
 skew = -1.7e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P373_puff" type="Sprite2D" parent="Pieces" unique_id=531673000]
 visible = false
-modulate = Color(0.420582, 0.336272, 0.210787, 1)
+modulate = Color(0.712743, 0.459803, 0.075491, 1)
 material = SubResource("ShaderMaterial_puff")
-position = Vector2(599.95306, 39.078957)
-rotation = 0.361851
-scale = Vector2(-0.331814, 0.486147)
+position = Vector2(562.98254, 67.36147)
+rotation = 0.475309
+scale = Vector2(-0.576366, 0.739964)
 skew = -1.7e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P374_puff" type="Sprite2D" parent="Pieces" unique_id=1718416252]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(599.95306, 39.078957)
 rotation = 0.361851
-scale = Vector2(-0.07358, 0.107803)
+scale = Vector2(-0.486759, 0.713158)
 skew = 2.4e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P375_puff" type="Sprite2D" parent="Pieces" unique_id=506077117]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(560.8207, 25.166895)
 rotation = 0.41827
-scale = Vector2(-0.13242, 0.16182)
+scale = Vector2(-0.876011, 1.070499)
 skew = -1.6e-05
 texture = ExtResource("37_rutbm")
 
 [node name="P376_puff" type="Sprite2D" parent="Pieces" unique_id=433834993]
 visible = false
-modulate = Color(0.501961, 0.501961, 0.501961, 0.509804)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(554.12305, 60.112793)
 rotation = 0.361864
-scale = Vector2(-0.095122, 0.139363)
+scale = Vector2(-0.629266, 0.921943)
 texture = ExtResource("37_rutbm")
 
 [node name="P377_puff" type="Sprite2D" parent="Pieces" unique_id=135428440]
 visible = false
-modulate = Color(0.388237, 0.388237, 0.390198, 0.754898)
+modulate = Color(0.27451, 0.27451, 0.27451, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(554.12305, 60.112793)
 rotation = 0.361864
-scale = Vector2(-0.228656, 0.335005)
+scale = Vector2(-0.362194, 0.530653)
 texture = ExtResource("37_rutbm")
 
 [node name="P379_puff" type="Sprite2D" parent="Pieces" unique_id=1923161602]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(626.4496, -17.708263)
 rotation = -0.270125
-scale = Vector2(-0.266493, 0.266493)
+scale = Vector2(-1.035879, 1.035879)
 texture = ExtResource("37_rutbm")
 
 [node name="P380_puff" type="Sprite2D" parent="Pieces" unique_id=1882282010]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(583.7709, -28.445337)
 rotation = -0.270137
-scale = Vector2(-0.175114, 0.175114)
+scale = Vector2(-0.680682, 0.680682)
 texture = ExtResource("37_rutbm")
 
 [node name="P381_puff" type="Sprite2D" parent="Pieces" unique_id=1991506452]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(585.91754, 10.248877)
 rotation = 0.497133
-scale = Vector2(-0.233654, 0.2754)
+scale = Vector2(-0.908233, 1.070502)
 texture = ExtResource("37_rutbm")
 
 [node name="P384_puff" type="Sprite2D" parent="Pieces" unique_id=1635309540]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(645.1996, -25.108265)
 rotation = -0.270125
-scale = Vector2(-0.266493, 0.266493)
+scale = Vector2(-1.035879, 1.035879)
 texture = ExtResource("37_rutbm")
 
 [node name="P386_puff" type="Sprite2D" parent="Pieces" unique_id=858915129]
 visible = false
-modulate = Color(0.445101, 0.445101, 0.448042, 0.632347)
+modulate = Color(0.858824, 0.521569, 0.007843, 1)
 material = SubResource("ShaderMaterial_puff")
 position = Vector2(623.5675, -45.451122)
 rotation = 0.497133
-scale = Vector2(-0.233654, 0.2754)
+scale = Vector2(-0.908233, 1.070502)
 texture = ExtResource("37_rutbm")
 
 [node name="P399" type="Sprite2D" parent="Pieces" unique_id=341642148]
 visible = false
-position = Vector2(727.7101, -101.001656)
-rotation = 0.759007
-scale = Vector2(-0.994644, 0.994644)
+position = Vector2(452.46243, 391.16183)
+rotation = -0.496167
+scale = Vector2(-0.994617, 0.994617)
 texture = ExtResource("38_hnabm")
 centered = false
 offset = Vector2(-37.9, -36.775)
 
 [node name="P403" type="Sprite2D" parent="Pieces" unique_id=236573572]
 visible = false
-position = Vector2(400.6241, -91.17952)
+position = Vector2(394.6241, 372.3205)
 scale = Vector2(0.742065, 0.742065)
 texture = ExtResource("65_xiswl")
 centered = false
@@ -17998,35 +18032,34 @@ offset = Vector2(-76.575, -67.03125)
 
 [node name="P413" type="Sprite2D" parent="Pieces" unique_id=261887094]
 visible = false
-position = Vector2(444.4048, -166.85893)
-rotation = -1.824369
-scale = Vector2(0.742158, 0.742158)
+position = Vector2(431.54208, 325.4442)
+rotation = -0.887992
+scale = Vector2(0.740839, 0.740839)
 texture = ExtResource("67_388bl")
 centered = false
 offset = Vector2(-15.39375, -20.728125)
 
 [node name="P415" type="Sprite2D" parent="Pieces" unique_id=995726716]
 visible = false
-position = Vector2(366.42722, -158.91576)
+position = Vector2(370.96384, 330.5793)
 scale = Vector2(0.742065, 0.742065)
-texture = ExtResource("83_8hwtp")
+texture = ExtResource("68_t3qhn")
 centered = false
-offset = Vector2(-23.503124, -16.396875)
+offset = Vector2(-24.13125, -18.675)
 
 [node name="P416" type="Sprite2D" parent="Pieces" unique_id=1806243602]
 visible = false
-position = Vector2(349.15732, -142.9715)
-rotation = 1.074275
-scale = Vector2(0.741989, 0.741989)
+position = Vector2(388.1684, 338.39304)
+scale = Vector2(0.742065, 0.742065)
 texture = ExtResource("69_vjib4")
 centered = false
 offset = Vector2(-29.878124, -49.51875)
 
 [node name="P430" type="Sprite2D" parent="Pieces" unique_id=1827550707]
 visible = false
-position = Vector2(402.58447, -162.68646)
-rotation = 0.847969
-scale = Vector2(0.691127, 0.691127)
+position = Vector2(397.05072, 296.77765)
+rotation = 0.254262
+scale = Vector2(0.69205, 0.69205)
 texture = ExtResource("70_247lh")
 centered = false
 offset = Vector2(-47.7375, -41.428123)
@@ -18248,14 +18281,14 @@ centered = false
 offset = Vector2(-79.78125, -94.875)
 
 [node name="P645_003" type="Sprite2D" parent="Pieces" unique_id=420350]
-position = Vector2(369.14734, 156.04155)
+position = Vector2(1274.0973, 471.99155)
 scale = Vector2(0.741333, 0.741333)
 texture = ExtResource("77_517oa")
 centered = false
 offset = Vector2(-51.571877, -33.215626)
 
 [node name="P645_004" type="Sprite2D" parent="Pieces" unique_id=846628072]
-position = Vector2(395.56427, 158.08484)
+position = Vector2(1300.5143, 474.03485)
 scale = Vector2(0.741333, 0.741333)
 texture = ExtResource("78_m5r5b")
 centered = false
@@ -18263,14 +18296,14 @@ offset = Vector2(-15.075, -23.165625)
 
 [node name="P645_005" type="Sprite2D" parent="Pieces" unique_id=1589815012]
 visible = false
-position = Vector2(994.4613, 364.94196)
+position = Vector2(1289.8461, 463.033)
 scale = Vector2(0.741333, 0.741333)
-texture = ExtResource("tex_89")
+texture = ExtResource("tex_10")
 centered = false
-offset = Vector2(-16.171875, -23.165625)
+offset = Vector2(-2.878125, -2.5125)
 
 [node name="P645_013" type="Sprite2D" parent="Pieces" unique_id=2031634836]
-position = Vector2(390.675, 115.846275)
+position = Vector2(1295.625, 431.79626)
 rotation = 0.074154
 scale = Vector2(0.691969, 0.691969)
 texture = ExtResource("79_wmnsl")
@@ -18279,7 +18312,7 @@ offset = Vector2(-47.7375, -41.428123)
 
 [node name="P645_014" type="Sprite2D" parent="Pieces" unique_id=742409278]
 visible = false
-position = Vector2(1098.3866, 371.33755)
+position = Vector2(1299.7212, 441.63055)
 rotation = 0.074154
 scale = Vector2(0.691969, 0.691969)
 texture = ExtResource("tex_78")
@@ -18288,24 +18321,24 @@ offset = Vector2(-21.675, -3.76875)
 
 [node name="P645_015" type="Sprite2D" parent="Pieces" unique_id=720788981]
 visible = false
-position = Vector2(1029.1144, 354.15768)
+position = Vector2(1300.6525, 451.07355)
 rotation = 0.074154
 scale = Vector2(0.691969, 0.691969)
-texture = ExtResource("100_b7qpi")
+texture = ExtResource("tex_79")
 centered = false
-offset = Vector2(-6.646875, -3.346875)
+offset = Vector2(-13.940625, -7.509375)
 
 [node name="P645_016" type="Sprite2D" parent="Pieces" unique_id=765867873]
 visible = false
-position = Vector2(1178.4774, 404.59732)
+position = Vector2(1296.3922, 445.93185)
 rotation = 0.074154
 scale = Vector2(0.691969, 0.691969)
-texture = ExtResource("174_0v4bw")
+texture = ExtResource("55_0tgpj")
 centered = false
-offset = Vector2(-8.371875, -4.978125)
+offset = Vector2(-3.440625, -3.928125)
 
 [node name="P645_017" type="Sprite2D" parent="Pieces" unique_id=274011381]
-position = Vector2(394.72083, 126.97131)
+position = Vector2(1299.6708, 442.92133)
 rotation = 0.074154
 scale = Vector2(0.691969, 0.691969)
 texture = ExtResource("80_irdy5")
@@ -18313,7 +18346,7 @@ centered = false
 offset = Vector2(-20.784374, -6.515625)
 
 [node name="P645_018" type="Sprite2D" parent="Pieces" unique_id=908079478]
-position = Vector2(397.76453, 135.03607)
+position = Vector2(1302.7145, 450.98605)
 rotation = 0.074154
 scale = Vector2(0.691969, 0.691969)
 texture = ExtResource("60_sbvw4")
@@ -18322,15 +18355,15 @@ offset = Vector2(-7.715625, -4.03125)
 
 [node name="P645_019" type="Sprite2D" parent="Pieces" unique_id=788191706]
 visible = false
-position = Vector2(770.9866, 263.2558)
+position = Vector2(1296.3922, 440.33188)
 rotation = 0.074154
 scale = Vector2(0.691969, 0.691969)
-texture = ExtResource("168_t5ut5")
+texture = ExtResource("172_ll5l4")
 centered = false
 offset = Vector2(-3.440625, -3.928125)
 
 [node name="P645_020" type="Sprite2D" parent="Pieces" unique_id=333356203]
-position = Vector2(408.57663, 162.82881)
+position = Vector2(1313.5266, 478.7788)
 rotation = 0.231248
 scale = Vector2(0.741316, 0.741316)
 texture = ExtResource("81_1xhk1")
@@ -18338,21 +18371,21 @@ centered = false
 offset = Vector2(-19.171875, -21.853125)
 
 [node name="P645_022" type="Sprite2D" parent="Pieces" unique_id=1989623177]
-position = Vector2(391.44293, 165.84799)
+position = Vector2(1296.393, 481.798)
 scale = Vector2(0.741333, 0.741333)
 texture = ExtResource("51_0lqnr")
 centered = false
 offset = Vector2(-21.815624, -30.75)
 
 [node name="P645_024" type="Sprite2D" parent="Pieces" unique_id=1828503033]
-position = Vector2(371.92038, 169.42725)
+position = Vector2(1276.8704, 485.37723)
 scale = Vector2(0.741333, 0.741333)
 texture = ExtResource("52_7a6pm")
 centered = false
 offset = Vector2(-24.99375, -18.346874)
 
 [node name="Warmup" type="Node2D" parent="." unique_id=1050442875]
-modulate = Color(1, 1, 1, 0.005)
+modulate = Color(1, 1, 1, 0)
 
 [node name="W00" type="Node2D" parent="Warmup" unique_id=1210141357]
 visible = false

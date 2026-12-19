@@ -306,6 +306,53 @@ anchors_preset = 0
 offset_right = 800.0
 offset_bottom = 600.0
 
+[node name="Warmup" type="Node2D" parent="." unique_id=252294493]
+modulate = Color(1, 1, 1, 0)
+
+[node name="Panel" type="Sprite2D" parent="Warmup" unique_id=1301233637]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("tex_panel")
+
+[node name="Monkey" type="Sprite2D" parent="Warmup" unique_id=296796084]
+material = SubResource("ShaderMaterial_shadow")
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("tex_monkey")
+
+[node name="Bloons" type="Sprite2D" parent="Warmup" unique_id=1331411369]
+material = SubResource("ShaderMaterial_shadow")
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("tex_bloons")
+
+[node name="TD5" type="Sprite2D" parent="Warmup" unique_id=1136896543]
+material = SubResource("ShaderMaterial_shadow")
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("tex_td5")
+
+[node name="Text" type="Sprite2D" parent="Warmup" unique_id=1353235824]
+material = SubResource("ShaderMaterial_shadow")
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("tex_text")
+
+[node name="BloonsGlow" type="Sprite2D" parent="Warmup" unique_id=727685882]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("tex_bloons_glow")
+
+[node name="TD5Glow" type="Sprite2D" parent="Warmup" unique_id=762801503]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("tex_td5_glow")
+
+[node name="TextGlow" type="Sprite2D" parent="Warmup" unique_id=966652260]
+position = Vector2(400, 300)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("tex_text_glow")
+
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1949392044]
 libraries/ = SubResource("AnimationLibrary_transition")
 
