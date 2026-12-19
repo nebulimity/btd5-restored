@@ -89,7 +89,7 @@
 [ext_resource type="Texture2D" uid="uid://dnr8iuqpyhctg" path="res://assets/animations/intro/sprites/kiwi/parts/sprite_164.svg" id="kiwi_164"]
 [ext_resource type="Texture2D" uid="uid://bykqnhmm75ogi" path="res://assets/animations/intro/sprites/kiwi/parts/sprite_166.svg" id="kiwi_166"]
 [ext_resource type="Texture2D" uid="uid://chv0qsbgi74vh" path="res://assets/animations/intro/sprites/glow.png" id="moon_glow"]
-[ext_resource type="Texture2D" uid="uid://b5ao3u7x0b4xp" path="res://assets/animations/intro/sprites/shine/shine_01.svg" id="shine_01"]
+[ext_resource type="Texture2D" uid="uid://b5ao3u7x0b4xp" path="res://assets/animations/intro/sprites/shine.svg" id="shine_01"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_aotd0"]
 shader = ExtResource("47_y7gtc")
