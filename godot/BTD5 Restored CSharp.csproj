@@ -5,4 +5,11 @@
     <EnableDynamicLoading>true</EnableDynamicLoading>
     <RootNamespace>BTD5RestoredCSharp</RootNamespace>
   </PropertyGroup>
+  <PropertyGroup Condition=" '$(GodotTargetPlatform)' == 'web' ">
+    <OutputType>Exe</OutputType>
+    <UseMonoRuntime>true</UseMonoRuntime>
+  </PropertyGroup>
+  <ItemGroup Condition=" '$(GodotTargetPlatform)' != 'web' ">
+    <Compile Remove="Program.cs" />
+  </ItemGroup>
 </Project>
