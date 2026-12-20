@@ -10,11 +10,10 @@ config_version=5
 
 [application]
 
-config/name="BTD5 Restored CSharp"
+config/name="BTD5 Restored"
 run/main_scene="uid://di2rdjwkum74f"
 config/features=PackedStringArray("4.8", "C#")
 boot_splash/image="uid://dpyimxjhceom3"
-config/icon="res://icon.svg"
 
 [autoload]
 
@@ -31,7 +30,7 @@ window/stretch/mode="canvas_items"
 
 [dotnet]
 
-project/assembly_name="BTD5 Restored CSharp"
+project/assembly_name="BTD5Restored"
 
 [editor_plugins]
 
