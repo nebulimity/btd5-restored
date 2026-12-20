@@ -14,6 +14,7 @@ config/name="BTD5 Restored"
 run/main_scene="uid://di2rdjwkum74f"
 config/features=PackedStringArray("4.8", "C#")
 boot_splash/image="uid://dpyimxjhceom3"
+config/icon="uid://dij7s6wu344tq"
 
 [autoload]
 

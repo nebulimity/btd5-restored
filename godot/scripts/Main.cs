@@ -36,15 +36,25 @@ public partial class Main : Node
 		if (@event.IsActionPressed("fullscreen"))
 		{
 			DisplayServer.WindowMode mode = DisplayServer.WindowGetMode();
-			bool isWindowed = mode != DisplayServer.WindowMode.Fullscreen;
+			bool isFullscreen = mode == DisplayServer.WindowMode.Fullscreen;
 
-			if (isWindowed)
+			if (isFullscreen)
 			{
-				DisplayServer.WindowSetMode(DisplayServer.WindowMode.Fullscreen);
+				DisplayServer.WindowSetMode(DisplayServer.WindowMode.Windowed);
+
+				if (IsWeb)
+				{
+					JavaScriptBridge.Eval("if (window.top.navigator.keyboard?.unlock) { window.top.navigator.keyboard.unlock(); }");
+				}
 			}
 			else
 			{
-				DisplayServer.WindowSetMode(DisplayServer.WindowMode.Windowed);
+				DisplayServer.WindowSetMode(DisplayServer.WindowMode.Fullscreen);
+
+				if (IsWeb)
+				{
+					JavaScriptBridge.Eval("if (window.top.navigator.keyboard?.lock) { window.top.navigator.keyboard.lock(['Escape']).catch(() => {}); }");
+				}
 			}
 		}
 	}
