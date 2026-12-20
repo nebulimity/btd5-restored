@@ -4,5 +4,21 @@
     { "source": "/index.html", "destination": "/", "permanent": true },
     { "source": "/faq/index.html", "destination": "/faq/", "permanent": true },
     { "source": "/contributing/index.html", "destination": "/contributing/", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/game/(.*)\\.pck",
+      "headers": [
+        { "key": "Content-Encoding", "value": "br" },
+        { "key": "Content-Type", "value": "application/octet-stream" }
+      ]
+    },
+    {
+      "source": "/game/(.*)\\.wasm",
+      "headers": [
+        { "key": "Content-Encoding", "value": "br" },
+        { "key": "Content-Type", "value": "application/wasm" }
+      ]
+    }
   ]
 }

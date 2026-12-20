@@ -6,5 +6,10 @@ document.getElementById("load-game-btn").addEventListener("click", function () {
   container.style.borderRadius = "0px";
 
   container.innerHTML =
-    '<iframe src="game/btd5-restored.html" frameborder="0" width="800px" height="600px" allowfullscreen allow="fullscreen"></iframe>';
+    '<iframe src="game/btd5-restored.html" width="800" height="600" style="border: 0" allow="fullscreen"></iframe>';
+
+  var iframe = container.querySelector("iframe");
+  iframe.addEventListener("load", function () {
+    iframe.contentWindow.focus();
+  });
 });
