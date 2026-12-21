@@ -6,9 +6,6 @@ The original **Flash** version of *Bloons TD 5* ported to Godot 4!
 
 The main goal of this project is to bring back the old vector artwork that was sadly scrapped in favor of the new PNG art for the Steam/mobile version of BTD5. It also aims to have some extra quality-of-life features and much better performance than the original Flash version.
 
-> [!WARNING]
-> **There is only one tower, and no upgrades so far.**
-
 ## Building
 
 - Godot 4.8, **.NET edition**
@@ -18,7 +15,9 @@ Open `godot/project.godot` in Godot .NET and press Build Project.
 
 ### Web export/limitations
 
-Sadly, Godot doesn't officially support web export for C# projects yet. However, it *is* possible through the experimental [godot-dotnet-web-export](https://github.com/ComplexRobot/godot-dotnet-web-export) build.
+Sadly, Godot doesn't officially support web export for C# projects yet. However, it *is* possible through the community forks, such as [godot-dotnet-web-export](https://github.com/ComplexRobot/godot-dotnet-web-export).
+
+I use [godot-enhanced](https://github.com/joygram/godot-enhanced) for exports because it uses .NET 11.0 and uses less ram than [godot-dotnet-web-export](https://github.com/ComplexRobot/godot-dotnet-web-export).
 
 ## Disclaimer
 
