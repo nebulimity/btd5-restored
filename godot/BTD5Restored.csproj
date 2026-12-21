@@ -5,11 +5,15 @@
     <EnableDynamicLoading>true</EnableDynamicLoading>
     <RootNamespace>BTD5RestoredCSharp</RootNamespace>
   </PropertyGroup>
-  <PropertyGroup Condition=" '$(GodotTargetPlatform)' == 'web' ">
-    <OutputType>Exe</OutputType>
-    <UseMonoRuntime>true</UseMonoRuntime>
-  </PropertyGroup>
-  <ItemGroup Condition=" '$(GodotTargetPlatform)' != 'web' ">
-    <Compile Remove="Program.cs" />
-  </ItemGroup>
+    <ItemGroup>
+        <PackageReference Include="2dog.godotsharp" Version="$(TwoDogVersion)" />
+    </ItemGroup>
+    <ItemGroup>
+        <PackageReference Include="2dog.godotsharp.editor" Version="$(TwoDogVersion)" Condition="'$(Configuration)' == 'Debug' Or '$(Configuration)' == 'Editor'" />
+    </ItemGroup>
+    <!-- added by the 2dog tool: properties 2dog hosts need that were not already set -->
+    <PropertyGroup>
+        <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+        <DefaultItemExcludes>$(DefaultItemExcludes);BTD5Restored.web/**</DefaultItemExcludes>
+    </PropertyGroup>
 </Project>

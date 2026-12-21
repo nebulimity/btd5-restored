@@ -12,5 +12,5 @@
 	"files.exclude": {
 		"**/*.uid": true
 	},
-	"dotnet.defaultSolution": "BTD5Restored.sln"
+	"dotnet.defaultSolution": "BTD5Restored.slnx"
 }
