@@ -93,7 +93,7 @@
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_aotd0"]
 shader = ExtResource("47_y7gtc")
-shader_parameter/circle_size = 0.130000006175
+shader_parameter/circle_size = 0.90000004275
 shader_parameter/circle_x = 0.5
 shader_parameter/circle_y = 0.4290000203775
 shader_parameter/screen_width = 542.0
@@ -4025,7 +4025,7 @@ centered = false
 
 [node name="Moon" type="Sprite2D" parent="." unique_id=1818814864]
 modulate = Color(2, 2, 2, 1)
-position = Vector2(192.55, 103.8)
+position = Vector2(162.55, 103.8)
 scale = Vector2(0.331, 0.332)
 texture = ExtResource("7_0naf5")
 centered = false
@@ -4040,55 +4040,54 @@ centered = false
 
 [node name="Trees" type="Sprite2D" parent="." unique_id=1897665173]
 modulate = Color(0, 0, 0, 1)
-position = Vector2(-114.6, 361.55)
+position = Vector2(-151.65, 361.55)
 texture = ExtResource("2_yjqpq")
 centered = false
 
 [node name="Cloud" type="Sprite2D" parent="." unique_id=1023209729]
-position = Vector2(-292.5, 288.05)
+position = Vector2(-352.5, 288.05)
 texture = ExtResource("7_u05oh")
 centered = false
 offset = Vector2(-20, -22)
 
 [node name="Kiwi" type="Node2D" parent="." unique_id=1782624007]
-position = Vector2(152.9, 0)
 
 [node name="Layer12" type="Sprite2D" parent="Kiwi" unique_id=970804056]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(97, 168.85)
-rotation = 0.872668
-scale = Vector2(0.999987, 0.999987)
-texture = ExtResource("kiwi_117")
+position = Vector2(410.45, 264.5)
+rotation = 0.425971
+scale = Vector2(-1.000007, 1.000007)
+texture = ExtResource("12_n6p8m")
 centered = false
-offset = Vector2(-0.25, -0.1)
+offset = Vector2(-0.25, -0.25)
 
 [node name="Layer14" type="Sprite2D" parent="Kiwi" unique_id=759144689]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(445.3, 246.7)
-rotation = -0.043715
-scale = Vector2(0.999994, 0.999994)
-texture = ExtResource("13_m3r7s")
+position = Vector2(409.35, 264.9)
+rotation = 0.784524
+scale = Vector2(-0.999991, 0.999991)
+texture = ExtResource("12_n6p8m")
 centered = false
-offset = Vector2(4.05, -1.15)
+offset = Vector2(-0.25, -0.25)
 
 [node name="Layer15" type="Sprite2D" parent="Kiwi" unique_id=501331403]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(116.9, 159.9)
-rotation = 0.762511
-scale = Vector2(0.999993, 0.999993)
-texture = ExtResource("kiwi_164")
+position = Vector2(442.55, 258.25)
+rotation = -0.274291
+scale = Vector2(1.16853, 1.223407)
+texture = ExtResource("kiwi_55")
 centered = false
-offset = Vector2(-2.55, -2.35)
+offset = Vector2(0.45, -1.8)
 
 [node name="Layer16" type="Sprite2D" parent="Kiwi" unique_id=501290547]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(421.7, 262.8)
-rotation = -0.426578
-scale = Vector2(0.999998, 0.999998)
+position = Vector2(435.4, 274.15)
+rotation = 0.261785
+scale = Vector2(-0.999997, 0.999997)
 texture = ExtResource("kiwi_27")
 centered = false
 offset = Vector2(-0.25, -0.8)
@@ -4096,7 +4095,9 @@ offset = Vector2(-0.25, -0.8)
 [node name="Layer17" type="Sprite2D" parent="Kiwi" unique_id=1978762049]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(198.55, 181.8)
+position = Vector2(304.25, 225.35)
+rotation = -0.736069
+scale = Vector2(0.999987, 0.999987)
 texture = ExtResource("kiwi_102")
 centered = false
 offset = Vector2(0, -0.25)
@@ -4104,53 +4105,56 @@ offset = Vector2(0, -0.25)
 [node name="Layer18" type="Sprite2D" parent="Kiwi" unique_id=686484534]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(128.65, 152)
-texture = ExtResource("kiwi_156")
+position = Vector2(408.65, 247.9)
+rotation = -0.82748
+scale = Vector2(0.999991, 0.999991)
+texture = ExtResource("kiwi_57")
 centered = false
-offset = Vector2(-4.3, -4.35)
+offset = Vector2(-0.5, -1.25)
 
 [node name="Layer19" type="Sprite2D" parent="Kiwi" unique_id=748680904]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(198.7, 171.15)
-rotation = 0.10846
-scale = Vector2(0.999986, 0.999986)
-texture = ExtResource("kiwi_119")
+position = Vector2(432.1, 252.95)
+rotation = 0.400668
+scale = Vector2(-0.99999, 0.99999)
+texture = ExtResource("9_t1qkj")
 centered = false
-offset = Vector2(-3.25, -1.5)
+offset = Vector2(-0.3, 1.05)
 
 [node name="Layer20" type="Sprite2D" parent="Kiwi" unique_id=1922583634]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(247.8, 207.9)
-texture = ExtResource("kiwi_119")
+position = Vector2(360.15, 206.8)
+rotation = -0.404962
+scale = Vector2(0.999995, 0.999995)
+texture = ExtResource("kiwi_131")
 centered = false
-offset = Vector2(-3.25, -1.5)
+offset = Vector2(-4.5, 0.15)
 
 [node name="Layer21" type="Sprite2D" parent="Kiwi" unique_id=610020797]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(110.55, 144.35)
-rotation = -0.477746
-scale = Vector2(0.999997, 0.999997)
-texture = ExtResource("kiwi_166")
+position = Vector2(429.25, 235.35)
+rotation = 0.97369
+scale = Vector2(-0.99998, 0.99998)
+texture = ExtResource("kiwi_55")
 centered = false
-offset = Vector2(2.55, -0.25)
+offset = Vector2(0.45, -1.8)
 
 [node name="Layer22" type="Sprite2D" parent="Kiwi" unique_id=166054641]
 visible = false
-modulate = Color(0, 0, 0, 1)
-position = Vector2(187.45, 161.2)
-rotation = -0.213942
-scale = Vector2(0.999986, 0.999986)
-texture = ExtResource("kiwi_129")
+position = Vector2(431.7, 252.4)
+rotation = 0.400668
+scale = Vector2(-0.99999, 0.99999)
+texture = ExtResource("kiwi_31")
 centered = false
-offset = Vector2(-0.1, -0.25)
+offset = Vector2(-0.25, -0.25)
 
 [node name="Layer23" type="Sprite2D" parent="Kiwi" unique_id=1684924854]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(250.2, 216.7)
+position = Vector2(367.2, 206.7)
 texture = ExtResource("36_y7gtc")
 centered = false
 offset = Vector2(-0.25, -0.25)
@@ -4158,228 +4162,240 @@ offset = Vector2(-0.25, -0.25)
 [node name="Layer24" type="Sprite2D" parent="Kiwi" unique_id=1529297903]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(307.4, 254.15)
-rotation = -0.633125
-scale = Vector2(1.056725, 1.105879)
-texture = ExtResource("kiwi_125")
+position = Vector2(411.25, 198.2)
+rotation = -0.478982
+scale = Vector2(1.000002, 1.000002)
+texture = ExtResource("19_lm4bj")
 centered = false
 offset = Vector2(-0.25, -0.25)
 
 [node name="Layer25" type="Sprite2D" parent="Kiwi" unique_id=573431859]
 visible = false
-position = Vector2(113.55, 143.75)
-rotation = -0.477746
-scale = Vector2(0.999997, 0.999997)
-texture = ExtResource("26_y6kq6")
+modulate = Color(0, 0, 0, 1)
+position = Vector2(469.1, 273.6)
+rotation = 0.400668
+scale = Vector2(-0.99999, 0.99999)
+texture = ExtResource("11_37iue")
 centered = false
 offset = Vector2(-0.25, -0.25)
 
 [node name="Layer26" type="Sprite2D" parent="Kiwi" unique_id=68560208]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(274.6, 253.8)
-texture = ExtResource("kiwi_117")
+position = Vector2(432.9, 175.35)
+rotation = -0.82356
+scale = Vector2(0.999995, 0.999995)
+texture = ExtResource("13_m3r7s")
 centered = false
-offset = Vector2(-0.25, -0.1)
+offset = Vector2(4.05, -1.15)
 
 [node name="Layer27" type="Sprite2D" parent="Kiwi" unique_id=1349557985]
 visible = false
-modulate = Color(0, 0, 0, 1)
-position = Vector2(71.85, 150.25)
-rotation = -0.403123
-scale = Vector2(0.999989, 0.999989)
-texture = ExtResource("kiwi_160")
+position = Vector2(410.25, 206.55)
+rotation = -0.988557
+scale = Vector2(1.000057, 0.999991)
+skew = -0.014014
+texture = ExtResource("kiwi_61")
 centered = false
-offset = Vector2(14.5, 2.35)
+offset = Vector2(-0.3, -0.15)
 
 [node name="Layer28" type="Sprite2D" parent="Kiwi" unique_id=1088367844]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(394.7, 197.85)
-rotation = -0.392461
-scale = Vector2(0.999994, 0.999994)
-texture = ExtResource("kiwi_98")
+position = Vector2(412.4, 167.2)
+rotation = -0.300605
+scale = Vector2(0.999997, 0.999997)
+texture = ExtResource("19_lm4bj")
 centered = false
-offset = Vector2(-0.1, -0.25)
+offset = Vector2(-0.25, -0.25)
 
 [node name="Layer29" type="Sprite2D" parent="Kiwi" unique_id=994598269]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(276.1, 249.05)
-texture = ExtResource("41_nhtyu")
+position = Vector2(350.95, 239.35)
+rotation = -0.013337
+scale = Vector2(0.999982, 0.999982)
+texture = ExtResource("kiwi_123")
 centered = false
-offset = Vector2(-0.25, 0)
+offset = Vector2(-0.25, -0.25)
 
 [node name="Layer30" type="Sprite2D" parent="Kiwi" unique_id=1488261001]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(141.35, 150.4)
-rotation = -2.154118
-scale = Vector2(0.999967, 0.99998)
-texture = ExtResource("18_r6v8l")
+position = Vector2(387.9, 244.2)
+rotation = -0.9198
+scale = Vector2(0.999988, 0.999988)
+texture = ExtResource("kiwi_49")
 centered = false
-offset = Vector2(-0.25, 0.3)
+offset = Vector2(-0.25, -0.25)
 
 [node name="Layer31" type="Sprite2D" parent="Kiwi" unique_id=2006183186]
 visible = false
-position = Vector2(397.8, 197.55)
-rotation = -0.392461
-scale = Vector2(0.999994, 0.999994)
-texture = ExtResource("26_y6kq6")
+position = Vector2(409.9, 175.25)
+rotation = -0.810183
+scale = Vector2(1.00006, 0.999988)
+skew = -0.014014
+texture = ExtResource("kiwi_61")
 centered = false
-offset = Vector2(-0.25, -0.25)
+offset = Vector2(-0.3, -0.15)
 
 [node name="Layer32" type="Sprite2D" parent="Kiwi" unique_id=591473001]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(138.2, 150.75)
-rotation = -1.28143
-scale = Vector2(0.999979, 0.999994)
-texture = ExtResource("12_n6p8m")
-centered = false
-offset = Vector2(-0.25, -0.25)
-
-[node name="Layer33" type="Sprite2D" parent="Kiwi" unique_id=200480910]
-visible = false
-modulate = Color(0, 0, 0, 1)
-position = Vector2(355.25, 202.9)
-rotation = -0.392461
-scale = Vector2(0.999994, 0.999994)
+position = Vector2(346.8, 251.6)
+rotation = -0.921784
+scale = Vector2(0.999976, 0.999976)
 texture = ExtResource("kiwi_102")
 centered = false
 offset = Vector2(0, -0.25)
 
+[node name="Layer33" type="Sprite2D" parent="Kiwi" unique_id=200480910]
+visible = false
+modulate = Color(0, 0, 0, 1)
+position = Vector2(417.1, 220.7)
+rotation = -0.566303
+scale = Vector2(0.999997, 0.999997)
+texture = ExtResource("15_jbpqs")
+centered = false
+offset = Vector2(-0.55, -1)
+
 [node name="Layer34" type="Sprite2D" parent="Kiwi" unique_id=201303721]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(113.85, 157.35)
-texture = ExtResource("kiwi_162")
+position = Vector2(381.25, 208.35)
+rotation = -0.741416
+scale = Vector2(0.999986, 0.999986)
+texture = ExtResource("kiwi_49")
 centered = false
-offset = Vector2(0.25, 5.85)
+offset = Vector2(-0.25, -0.25)
 
 [node name="Layer35" type="Sprite2D" parent="Kiwi" unique_id=457989241]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(257.15, 261.85)
-texture = ExtResource("kiwi_89")
-centered = false
-offset = Vector2(0.55, -0.4)
-
-[node name="Layer36" type="Sprite2D" parent="Kiwi" unique_id=789423507]
-visible = false
-modulate = Color(0, 0, 0, 1)
-position = Vector2(411.1, 240.55)
-texture = ExtResource("kiwi_104")
-centered = false
-offset = Vector2(-0.25, -5.45)
-
-[node name="Layer37" type="Sprite2D" parent="Kiwi" unique_id=1630630785]
-visible = false
-modulate = Color(0, 0, 0, 1)
-position = Vector2(121.35, 190.9)
-rotation = 0.524845
-scale = Vector2(0.999948, 0.999948)
-texture = ExtResource("kiwi_117")
-centered = false
-offset = Vector2(-0.25, -0.1)
-
-[node name="Layer38" type="Sprite2D" parent="Kiwi" unique_id=2117392303]
-visible = false
-modulate = Color(0, 0, 0, 1)
-position = Vector2(233.95, 260.35)
-texture = ExtResource("kiwi_89")
-centered = false
-offset = Vector2(0.55, -0.4)
-
-[node name="Layer39" type="Sprite2D" parent="Kiwi" unique_id=61633390]
-visible = false
-modulate = Color(0, 0, 0, 1)
-position = Vector2(411.9, 216.25)
-texture = ExtResource("36_y7gtc")
-centered = false
-offset = Vector2(-0.25, -0.25)
-
-[node name="Layer40" type="Sprite2D" parent="Kiwi" unique_id=1567860147]
-visible = false
-modulate = Color(0, 0, 0, 1)
-position = Vector2(125.05, 192.25)
-rotation = 0.00961
-scale = Vector2(1.128958, 0.999996)
-skew = -0.135999
-texture = ExtResource("kiwi_127")
-centered = false
-offset = Vector2(-3.35, -10.65)
-
-[node name="Layer41" type="Sprite2D" parent="Kiwi" unique_id=1488242068]
-visible = false
-modulate = Color(0, 0, 0, 1)
-position = Vector2(253.4, 241)
-texture = ExtResource("kiwi_133")
-centered = false
-offset = Vector2(-0.25, -0.1)
-
-[node name="Layer42" type="Sprite2D" parent="Kiwi" unique_id=1416800941]
-visible = false
-modulate = Color(0, 0, 0, 1)
-position = Vector2(437.7, 248.6)
+position = Vector2(432.5, 253.25)
+scale = Vector2(1.11676, 0.872681)
 texture = ExtResource("kiwi_108")
 centered = false
 offset = Vector2(-0.25, 0)
 
-[node name="Layer43" type="Sprite2D" parent="Kiwi" unique_id=210538170]
+[node name="Layer36" type="Sprite2D" parent="Kiwi" unique_id=789423507]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(103.65, 206.85)
-rotation = -0.448157
-scale = Vector2(0.999997, 0.999997)
-texture = ExtResource("kiwi_154")
+position = Vector2(430.6, 206.7)
+texture = ExtResource("14_roafj")
 centered = false
-offset = Vector2(7.9, -2.15)
+offset = Vector2(-0.25, -0.25)
 
-[node name="Layer44" type="Sprite2D" parent="Kiwi" unique_id=335431084]
+[node name="Layer37" type="Sprite2D" parent="Kiwi" unique_id=1630630785]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(259.65, 260)
-rotation = -1.680254
-scale = Vector2(0.999988, 0.999988)
+position = Vector2(416.95, 189.25)
+rotation = -0.256733
+scale = Vector2(0.999999, 0.999999)
+texture = ExtResource("15_jbpqs")
+centered = false
+offset = Vector2(-0.55, -1)
+
+[node name="Layer38" type="Sprite2D" parent="Kiwi" unique_id=2117392303]
+visible = false
+modulate = Color(0, 0, 0, 1)
+position = Vector2(432, 260.85)
+texture = ExtResource("kiwi_94")
+centered = false
+offset = Vector2(5.45, -1.05)
+
+[node name="Layer39" type="Sprite2D" parent="Kiwi" unique_id=61633390]
+visible = false
+modulate = Color(0, 0, 0, 1)
+position = Vector2(443.6, 236.6)
+rotation = -0.274286
+scale = Vector2(0.999997, 1.24444)
+texture = ExtResource("kiwi_67")
+centered = false
+offset = Vector2(-0.25, -0.05)
+
+[node name="Layer40" type="Sprite2D" parent="Kiwi" unique_id=1567860147]
+visible = false
+modulate = Color(0, 0, 0, 1)
+position = Vector2(426.6, 180.8)
+texture = ExtResource("14_roafj")
+centered = false
+offset = Vector2(-0.25, -0.25)
+
+[node name="Layer41" type="Sprite2D" parent="Kiwi" unique_id=1488242068]
+visible = false
+modulate = Color(0, 0, 0, 1)
+position = Vector2(391.65, 259.9)
 texture = ExtResource("kiwi_89")
 centered = false
 offset = Vector2(0.55, -0.4)
 
+[node name="Layer42" type="Sprite2D" parent="Kiwi" unique_id=1416800941]
+visible = false
+modulate = Color(0, 0, 0, 1)
+position = Vector2(423.65, 215.55)
+rotation = -0.478982
+scale = Vector2(1.000002, 1.000002)
+texture = ExtResource("18_37w34")
+centered = false
+offset = Vector2(-0.05, -3.5)
+
+[node name="Layer43" type="Sprite2D" parent="Kiwi" unique_id=210538170]
+visible = false
+modulate = Color(0, 0, 0, 1)
+position = Vector2(439.3, 211.35)
+rotation = -0.304504
+scale = Vector2(0.999999, 0.999999)
+texture = ExtResource("kiwi_67")
+centered = false
+offset = Vector2(-0.25, -0.05)
+
+[node name="Layer44" type="Sprite2D" parent="Kiwi" unique_id=335431084]
+visible = false
+modulate = Color(0, 0, 0, 1)
+position = Vector2(403.15, 220.1)
+rotation = -1.057065
+scale = Vector2(0.999958, 0.999958)
+texture = ExtResource("14_xwriy")
+centered = false
+offset = Vector2(3.85, -0.6)
+
 [node name="Layer45" type="Sprite2D" parent="Kiwi" unique_id=1225019205]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(409.5, 207.45)
-texture = ExtResource("kiwi_119")
+position = Vector2(430.6, 200.65)
+rotation = -0.247706
+scale = Vector2(0.999989, 0.999989)
+texture = ExtResource("12_n6p8m")
 centered = false
-offset = Vector2(-3.25, -1.5)
+offset = Vector2(-0.25, -0.25)
 
 [node name="Layer46" type="Sprite2D" parent="Kiwi" unique_id=1972051576]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(91.95, 159.9)
-rotation = 1.389412
-scale = Vector2(0.999986, 0.999986)
-texture = ExtResource("kiwi_57")
+position = Vector2(421.5, 186.45)
+rotation = -0.300605
+scale = Vector2(0.999997, 0.999997)
+texture = ExtResource("18_37w34")
 centered = false
-offset = Vector2(-0.5, -1.25)
+offset = Vector2(-0.05, -3.5)
 
 [node name="Layer47" type="Sprite2D" parent="Kiwi" unique_id=1559181468]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(141.5, 172.4)
-rotation = 0.765965
-scale = Vector2(0.998355, 0.998355)
-texture = ExtResource("kiwi_123")
+position = Vector2(431.5, 202.6)
+rotation = -0.924039
+scale = Vector2(0.999972, 0.999972)
+texture = ExtResource("12_n6p8m")
 centered = false
 offset = Vector2(-0.25, -0.25)
 
 [node name="Layer49" type="Sprite2D" parent="Kiwi" unique_id=1565987465]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(399.8, 221.7)
-rotation = -0.18154
-scale = Vector2(0.999984, 0.877019)
+position = Vector2(435.4, 210.25)
+rotation = 0.391784
+scale = Vector2(0.999995, 0.999995)
 texture = ExtResource("kiwi_71")
 centered = false
 offset = Vector2(0.35, -9.15)
@@ -4387,10 +4403,8 @@ offset = Vector2(0.35, -9.15)
 [node name="Layer50" type="Sprite2D" parent="Kiwi" unique_id=343210735]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(135.65, 158.25)
-rotation = 1.207519
-scale = Vector2(0.903444, 0.999987)
-skew = -0.033848
+position = Vector2(401, 234.3)
+scale = Vector2(1.220703, 0.833405)
 texture = ExtResource("kiwi_112")
 centered = false
 offset = Vector2(-1.8, 0.6)
@@ -4398,9 +4412,8 @@ offset = Vector2(-1.8, 0.6)
 [node name="Layer53" type="Sprite2D" parent="Kiwi" unique_id=1178562043]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(444.3, 219.15)
-rotation = -2.847799
-scale = Vector2(0.999985, 0.999985)
+position = Vector2(465.2, 229.8)
+rotation = -0.000183
 texture = ExtResource("12_n6p8m")
 centered = false
 offset = Vector2(-0.25, -0.25)
@@ -4408,19 +4421,19 @@ offset = Vector2(-0.25, -0.25)
 [node name="Layer54" type="Sprite2D" parent="Kiwi" unique_id=483211092]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(145.75, 196.55)
-rotation = -14.248876
-scale = Vector2(0.9999, 0.9999)
-texture = ExtResource("12_n6p8m")
+position = Vector2(450.95, 233.45)
+rotation = 0.938554
+scale = Vector2(0.999978, 0.999978)
+texture = ExtResource("13_m3r7s")
 centered = false
-offset = Vector2(-0.25, -0.25)
+offset = Vector2(4.05, -1.15)
 
 [node name="Layer55" type="Sprite2D" parent="Kiwi" unique_id=1148932939]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(444.3, 221.5)
-rotation = -2.520797
-scale = Vector2(0.999943, 0.999943)
+position = Vector2(466.15, 230.25)
+rotation = -0.454073
+scale = Vector2(0.999998, 0.999998)
 texture = ExtResource("12_n6p8m")
 centered = false
 offset = Vector2(-0.25, -0.25)
@@ -4428,22 +4441,21 @@ offset = Vector2(-0.25, -0.25)
 [node name="Layer56" type="Sprite2D" parent="Kiwi" unique_id=1421996391]
 visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(144.6, 196.65)
-rotation = -1.261443
-scale = Vector2(0.999903, 0.999903)
-texture = ExtResource("18_r6v8l")
+position = Vector2(447.2, 238.05)
+rotation = 0.093527
+scale = Vector2(0.99993, 0.99993)
+texture = ExtResource("13_m3r7s")
 centered = false
-offset = Vector2(-0.25, 0.3)
+offset = Vector2(4.05, -1.15)
 
 [node name="Roof" type="Sprite2D" parent="." unique_id=1829825058]
-position = Vector2(246.5, 256.45)
+position = Vector2(93.6, 256.45)
 texture = ExtResource("4_wfs7u")
 centered = false
 
 [node name="Bloon" type="Sprite2D" parent="." unique_id=1185553277]
-visible = false
 modulate = Color(0, 0, 0, 1)
-position = Vector2(241.75, 145.35)
+position = Vector2(88.85, 145.35)
 texture = ExtResource("7_bu1yb")
 centered = false
 offset = Vector2(-0.05, 0)
@@ -4451,11 +4463,12 @@ offset = Vector2(-0.05, 0)
 [node name="Pop2" type="Sprite2D" parent="." unique_id=192938057]
 visible = false
 modulate = Color(18.892157, 18.892157, 18.892157, 1)
-position = Vector2(225.1, 132.5)
+position = Vector2(245.25, 154.85)
 texture = ExtResource("50_aotd0")
 centered = false
 
 [node name="Circle" type="ColorRect" parent="." unique_id=1402401413]
+visible = false
 material = SubResource("ShaderMaterial_aotd0")
 offset_top = 0.2
 offset_right = 542.0
@@ -4463,19 +4476,22 @@ offset_bottom = 406.40002
 color = Color(0, 0, 0, 1)
 
 [node name="Logo" type="Sprite2D" parent="." unique_id=1262009024]
+visible = false
+modulate = Color(1, 1, 1, 0)
 position = Vector2(177.55, 118.7)
 texture = ExtResource("47_nhtyu")
 centered = false
 offset = Vector2(0, -3)
 
 [node name="LogoMask" type="Sprite2D" parent="." unique_id=55521773]
+visible = false
 clip_children = 1
 position = Vector2(177.55, 118.7)
 texture = ExtResource("21_pnkdl")
 centered = false
 
 [node name="Shine" type="Sprite2D" parent="LogoMask" unique_id=1206449668]
-position = Vector2(280, 80)
+visible = false
 texture = ExtResource("shine_01")
 centered = false
 offset = Vector2(-87.1, -72)
