@@ -1,4 +1,4 @@
-# old-gdscript
+# gdscript
 
 > [!CAUTION]
 > **This branch is deprecated and no longer maintained.** The current version is the C# rewrite on [`main`](https://github.com/nebulimity/btd5-restored/tree/main).
