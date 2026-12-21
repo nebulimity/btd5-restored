@@ -7,14 +7,14 @@
   ],
   "headers": [
     {
-      "source": "/game/(.*)\\.pck",
+      "source": "/game/godot.pck",
       "headers": [
         { "key": "Content-Encoding", "value": "br" },
         { "key": "Content-Type", "value": "application/octet-stream" }
       ]
     },
     {
-      "source": "/game/(.*)\\.wasm",
+      "source": "/game/godot.wasm",
       "headers": [
         { "key": "Content-Encoding", "value": "br" },
         { "key": "Content-Type", "value": "application/wasm" }
