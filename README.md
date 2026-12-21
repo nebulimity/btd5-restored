@@ -15,7 +15,7 @@ Open `godot/project.godot` in Godot .NET and press Build Project.
 
 ### Web export/limitations
 
-Sadly, Godot doesn't officially support web export for C# projects yet. However, it *is* possible through the community forks, such as [godot-dotnet-web-export](https://github.com/ComplexRobot/godot-dotnet-web-export).
+Sadly, Godot doesn't officially support web export for C# projects yet. However, it *is* possible through community forks, such as [godot-dotnet-web-export](https://github.com/ComplexRobot/godot-dotnet-web-export).
 
 I use [godot-enhanced](https://github.com/joygram/godot-enhanced) for exports because it uses .NET 11.0 and uses less ram than [godot-dotnet-web-export](https://github.com/ComplexRobot/godot-dotnet-web-export).
 
