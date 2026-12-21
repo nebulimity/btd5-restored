@@ -68,7 +68,7 @@
 [ext_resource type="Texture2D" uid="uid://n2cfvspghp2k" path="res://assets/ui/upgrade_panel/upgrade_button/cantbuy.svg" id="50_xbak0"]
 [ext_resource type="Script" uid="uid://q0merynkklw1" path="res://scripts/gui/ingame/TowerSelectedPanel.cs" id="51_weeiq"]
 [ext_resource type="Texture2D" uid="uid://d2kiggkg6xd6d" path="res://assets/ui/upgrade_panel/upgrade_button/max.svg" id="52_3x28f"]
-[ext_resource type="Shader" uid="uid://ctwq824fqpe0c" path="res://shaders/glow/glow.gdshader" id="62_0rmfi"]
+[ext_resource type="Script" uid="uid://pqy6purnlh5s" path="res://scripts/display/GlowGroup.cs" id="68_uxocx"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_vjt5h"]
 shader = ExtResource("3_bk1p3")
@@ -77,8 +77,9 @@ shader_parameter/blur_y = 2.0000000298024
 shader_parameter/strength = 19.99999955296
 shader_parameter/quality = 3
 shader_parameter/glow_color = Color(1, 1, 1, 1)
-shader_parameter/knockout = true
 shader_parameter/floor_bias_per_pass = 0.33
+shader_parameter/taps = PackedVector2Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/tap_count = 0
 
 [sub_resource type="LabelSettings" id="LabelSettings_gee14"]
 font = ExtResource("7_u5sy4")
@@ -3520,17 +3521,16 @@ font_color = Color(0.4862745, 0.7058824, 0.12941177, 1)
 outline_size = 9
 outline_color = Color(0.1764706, 0.2627451, 0.02745098, 1)
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_rlhh2"]
-shader = ExtResource("62_0rmfi")
-shader_parameter/allow_out_of_bounds = true
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_0ao52"]
+shader = ExtResource("3_bk1p3")
 shader_parameter/blur_x = 6.0
 shader_parameter/blur_y = 6.0
 shader_parameter/strength = 2.0
 shader_parameter/quality = 1
 shader_parameter/glow_color = Color(0, 0, 0, 0.3)
-shader_parameter/knockout = true
-shader_parameter/floor_bias_per_pass = 0.33
-shader_parameter/scale_blur_with_oversampling = true
+shader_parameter/floor_bias_per_pass = 0.0
+shader_parameter/taps = PackedVector2Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/tap_count = 0
 
 [node name="Game" type="Node2D" unique_id=75469830 node_paths=PackedStringArray("_bloonLayer", "_towerLayer", "_projectileLayer", "_burstLayer", "_inGameMenu")]
 script = ExtResource("1_458eo")
@@ -3566,13 +3566,14 @@ script = ExtResource("7_bnuda")
 visible = false
 script = ExtResource("3_3hbvx")
 
-[node name="TowerPlaceView" type="Node2D" parent="." unique_id=1506401353 node_paths=PackedStringArray("_rangeCombo", "_ghost", "_tower", "_glow")]
+[node name="TowerPlaceView" type="Node2D" parent="." unique_id=1506401353 node_paths=PackedStringArray("_rangeCombo", "_ghost", "_tower", "_glow", "_glowGroup")]
 visible = false
 script = ExtResource("3_ms3bu")
 _rangeCombo = NodePath("RangeCombo")
 _ghost = NodePath("../GhostLayer/Ghost")
 _tower = NodePath("../GhostLayer/Ghost/Tower")
-_glow = NodePath("../GhostLayer/Ghost/Glow")
+_glow = NodePath("../GhostLayer/Ghost/Glow/Sprite2D")
+_glowGroup = NodePath("../GhostLayer/Ghost/Glow")
 
 [node name="RangeCombo" type="Node2D" parent="TowerPlaceView" unique_id=143024830]
 script = ExtResource("3_3hbvx")
@@ -5108,8 +5109,11 @@ follow_viewport_enabled = true
 [node name="Ghost" type="Node2D" parent="GhostLayer" unique_id=72183060]
 visible = false
 
-[node name="Glow" type="Sprite2D" parent="GhostLayer/Ghost" unique_id=1776137768]
-material = SubResource("ShaderMaterial_rlhh2")
+[node name="Glow" type="CanvasGroup" parent="GhostLayer/Ghost" unique_id=559470098]
+material = SubResource("ShaderMaterial_0ao52")
+script = ExtResource("68_uxocx")
+
+[node name="Sprite2D" type="Sprite2D" parent="GhostLayer/Ghost/Glow" unique_id=950070175]
 
 [node name="Tower" type="Sprite2D" parent="GhostLayer/Ghost" unique_id=934921590]
 

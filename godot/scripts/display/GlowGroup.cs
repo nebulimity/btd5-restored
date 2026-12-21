@@ -14,7 +14,7 @@ public partial class GlowGroup : CanvasGroup
 		UpdateOutlineParams();
 	}
 
-	public void UpdateOutlineParams()
+	private void UpdateOutlineParams()
 	{
 		ShaderMaterial material = (ShaderMaterial)Material;
 		_blur = new Vector2((float)material.GetShaderParameter("blur_x"), (float)material.GetShaderParameter("blur_y"));

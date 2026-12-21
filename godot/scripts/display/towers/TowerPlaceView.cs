@@ -6,6 +6,7 @@ public partial class TowerPlaceView : Node2D
     [Export] private Node2D _ghost;
     [Export] private Sprite2D _tower;
     [Export] private Sprite2D _glow;
+    [Export] private GlowGroup _glowGroup;
 
     private TowerDef _def;
     private OccupiedSpace _occupiedSpace;
@@ -23,8 +24,6 @@ public partial class TowerPlaceView : Node2D
         _glow.Offset = _tower.Offset;
 
         _ghost.Rotation = (float)rotation;
-
-        _rangeCombo.SetRange(def.RangeOfVisibility, true);
 
         Visible = true;
         _ghost.Visible = true;
@@ -45,8 +44,11 @@ public partial class TowerPlaceView : Node2D
 
         _occupiedSpace.X = mousePos.X;
         _occupiedSpace.Y = mousePos.Y;
+
         bool isValid = Main.Instance.Level.IsPlaceable(_occupiedSpace, _def.IsBoat, _def.CanPlaceOnTrack, _def.IsBoat && _def.IsLand);
         _rangeCombo.SetRange(_def.RangeOfVisibility, isValid);
+
+        _glowGroup.UpdateMargins();
     }
 
     public override void _Process(double delta)
