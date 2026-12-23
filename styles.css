@@ -55,7 +55,7 @@ nav div {
   align-items: center;
 }
 nav div a {
-  background: url(images/menu-divider.png) right top no-repeat;
+  background: url(images/menu-divider.svg) right top no-repeat;
   height: 56px;
   font-size: 18px;
   font-weight: bold;
