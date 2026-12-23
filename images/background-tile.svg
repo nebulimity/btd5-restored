@@ -5,33 +5,11 @@
    viewBox="0 0 250 190"
    version="1.1"
    id="svg1"
-   sodipodi:docname="background-til.svg"
-   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg"
    xmlns:c2pa="http://c2pa.org/manifest">
   <defs
      id="defs1" />
-  <sodipodi:namedview
-     id="namedview1"
-     pagecolor="#505050"
-     bordercolor="#eeeeee"
-     borderopacity="1"
-     inkscape:showpageshadow="0"
-     inkscape:pageopacity="0"
-     inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#505050"
-     inkscape:zoom="1.9886348"
-     inkscape:cx="-72.160058"
-     inkscape:cy="34.194313"
-     inkscape:window-width="1512"
-     inkscape:window-height="813"
-     inkscape:window-x="0"
-     inkscape:window-y="38"
-     inkscape:window-maximized="1"
-     inkscape:current-layer="kiwi-kick" />
   <rect
      id="background"
      width="250"
@@ -219,8 +197,7 @@
        stroke-width="0.3"
        stroke-linejoin="round"
        stroke-linecap="round"
-       d="m 88.201882,129.60261 c -0.09,0.7 -0.311882,1.63739 -0.531882,2.37739 -0.25,0.85 -0.78,1.75 -1.11,2.64 -0.32,0.87 -0.46,1.81 -0.87,2.65 -0.42,0.86 -1.04,1.65 -1.65,2.43"
-       sodipodi:nodetypes="ccccc" />
+       d="m 88.201882,129.60261 c -0.09,0.7 -0.311882,1.63739 -0.531882,2.37739 -0.25,0.85 -0.78,1.75 -1.11,2.64 -0.32,0.87 -0.46,1.81 -0.87,2.65 -0.42,0.86 -1.04,1.65 -1.65,2.43" />
     <path
        id="run-stailD"
        fill="#2c2a2a"
@@ -336,8 +313,7 @@
        stroke-width="0.3"
        stroke-linejoin="round"
        stroke-linecap="round"
-       d="m 181.36089,128.15906 c 0.7,0.64 1.65911,1.60094 2.41911,2.27094 0.84,0.75 1.77,1.48 2.67,2.31 0.97,0.9 1.98,1.91 2.95,2.9 0.99,1.01 1.87,2.1 2.91,3.11 1.08,1.04 2.24,2.2 3.47,3.02 1.16,0.78 2.43,1.27 3.68,1.85 1.27,0.58 2.58,1.09 3.89,1.61"
-       sodipodi:nodetypes="cccccccc" />
+       d="m 181.36089,128.15906 c 0.7,0.64 1.65911,1.60094 2.41911,2.27094 0.84,0.75 1.77,1.48 2.67,2.31 0.97,0.9 1.98,1.91 2.95,2.9 0.99,1.01 1.87,2.1 2.91,3.11 1.08,1.04 2.24,2.2 3.47,3.02 1.16,0.78 2.43,1.27 3.68,1.85 1.27,0.58 2.58,1.09 3.89,1.61" />
     <path
        id="kick-crease2"
        fill="none"
@@ -345,8 +321,7 @@
        stroke-width="0.3"
        stroke-linejoin="round"
        stroke-linecap="round"
-       d="m 183.4236,127.4236 c 1.17,0.87 2.8164,2.1964 3.9464,3.1064 1.13,0.91 2.19,1.76 3.3,2.83 1.28,1.22 2.6,2.84 3.88,4.13 1.2,1.21 2.4,2.45 3.59,3.4 1.03,0.82 2.05,1.32 3.1,2.05 1.12,0.77 2.15,1.79 3.41,2.45 1.31,0.68 2.82,1.09 4.33,1.51"
-       sodipodi:nodetypes="cscccccc" />
+       d="m 183.4236,127.4236 c 1.17,0.87 2.8164,2.1964 3.9464,3.1064 1.13,0.91 2.19,1.76 3.3,2.83 1.28,1.22 2.6,2.84 3.88,4.13 1.2,1.21 2.4,2.45 3.59,3.4 1.03,0.82 2.05,1.32 3.1,2.05 1.12,0.77 2.15,1.79 3.41,2.45 1.31,0.68 2.82,1.09 4.33,1.51" />
     <path
        id="kick-stailD"
        fill="#2c2a2a"
