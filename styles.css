@@ -9,7 +9,7 @@
 }
 
 html {
-  background: fixed url(images/background-tile.png);
+  background: fixed url(images/background-tile.svg);
   background-color: rgb(51, 51, 51);
   scrollbar-gutter: stable;
 }
