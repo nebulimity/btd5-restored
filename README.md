@@ -40,7 +40,7 @@ The build should end up in `exports/web/`.
 
 #### Running locally
 
-The build _must_ be served over HTTP. You can't just open `index.html`. You can use [dotnet-serve](https://github.com/natemcmaster/dotnet-serve), from the repo root:
+The build has to be served over HTTP (you can't just open `index.html`). You can use [dotnet-serve](https://github.com/natemcmaster/dotnet-serve), from the repo root:
 
 ```
 dotnet tool install -g dotnet-serve
@@ -49,7 +49,7 @@ dotnet serve -d exports/web -o
 
 #### Hosting
 
-`dotnet publish` also makes `.br` and `.gz` versions of the game files. If your host supports serving precompressed files, use those. Otherwise, publish with `-p:TwoDogWebPrecompressKeepOriginals=false`, and the page will download the `.gz` files and decompress them itself.
+`dotnet publish` also makes `.br` and `.gz` versions of the game's files. If your host supports serving precompressed files, use those. Otherwise, publish with `-p:TwoDogWebPrecompressKeepOriginals=false`, and the page will download the `.gz` files and decompress them itself.
 
 ## Disclaimer
 
