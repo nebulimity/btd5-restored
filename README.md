@@ -49,9 +49,7 @@ dotnet serve -d exports/web -o
 
 #### Hosting
 
-`dotnet publish` also makes `.br` and `.gz` versions of the game's files. If your host supports precompressed files, it can serve those instead of the originals.
-
-If your host doesn't compress anything, set `TWODOG_PCK_GZ` to `true` in `godot/BTD5Restored.web/wwwroot/index.html` and publish again. The page will download the `.gz` files and decompress them itself. Leave this off if your host already compresses files. See [2dog's docs](https://2dog.dev/configuration/web#compression-in-the-page) for more info.
+`dotnet publish` also makes `.br` and `.gz` versions of the game's files. If your host supports precompressed files, it can serve those instead of the originals. If your host doesn't compress anything, [have the page decompress the `.gz` files itself](https://2dog.dev/configuration/web#compression-in-the-page). Otherwise, they can be deleted.
 
 ## Disclaimer
 
