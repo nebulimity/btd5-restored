@@ -13,11 +13,11 @@ The main goal of this project is to bring back the old vector artwork that was s
 - Godot 4.8, **.NET edition**
 - .NET SDK 10.0+
 
-Open `godot/project.godot` in Godot .NET and press Build Project. Desktop exports go to `exports/` through the export presets.
+Open `godot/project.godot` in Godot .NET and press Build Project.
 
 ### Web
 
-The web version is built with [2dog](https://2dog.dev), which runs Godot and the game's code in your browser, using WebAssembly.
+The web version is built with [2dog](https://2dog.dev), which runs the project in the browser through WebAssembly. Godot doesn't officially support C# exports to web.
 
 #### Requirements
 
@@ -49,7 +49,9 @@ dotnet serve -d exports/web -o
 
 #### Hosting
 
-`dotnet publish` also makes `.br` and `.gz` versions of the game's files. If your host supports serving precompressed files, use those. Otherwise, publish with `-p:TwoDogWebPrecompressKeepOriginals=false`, and the page will download the `.gz` files and decompress them itself.
+`dotnet publish` also makes `.br` and `.gz` versions of the game's files. If your host supports precompressed files, it can serve those instead of the originals.
+
+If your host doesn't compress anything, set `TWODOG_PCK_GZ` to `true` in `godot/BTD5Restored.web/wwwroot/index.html` and publish again. The page will download the `.gz` files and decompress them itself. Leave this off if your host already compresses files. See [2dog's docs](https://2dog.dev/configuration/web#compression-in-the-page) for more info.
 
 ## Disclaimer
 
