@@ -6,6 +6,7 @@
         <OutputType>Exe</OutputType>
         <RuntimeIdentifier>browser-wasm</RuntimeIdentifier>
         <!-- This host's runtime: true is the experimental multithreaded one (serve with COOP/COEP headers) -->
+        <RunAOTCompilation>true</RunAOTCompilation> <!-- Probably helps a lot with BTD5 Restored's performance on web, only adds ~4.3 MB to .wasm (after brotli compression) -->
         <WasmEnableThreads>false</WasmEnableThreads>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
