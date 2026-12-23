@@ -1,7 +1,7 @@
 export const config = /*json-start*/{
   "mainAssemblyName": "BTD5Restored.web.dll",
   "resources": {
-    "hash": "sha256-pt2nIdrFIHtAj6uXNq++raOnzZtF30h7nMybDAOMEq8=",
+    "hash": "sha256-iyxeHXjS6U9gdK+re9J/XObeS9AyoT/0LMu/OqRJCzk=",
     "jsModuleNative": [
       {
         "name": "dotnet.native.js"
@@ -51,12 +51,12 @@ export const config = /*json-start*/{
       {
         "virtualPath": "BTD5Restored.wasm",
         "name": "BTD5Restored.wasm",
-        "hash": "sha256-uU3IFX0/6KQGekRZnf6utn/rxCxHPKwoaktjwbqRB4s="
+        "hash": "sha256-j0MYwfNbYGpVBpeVeMuQxf7yCAnYglzJ7iRXi/ykk6U="
       },
       {
         "virtualPath": "BTD5Restored.web.wasm",
         "name": "BTD5Restored.web.wasm",
-        "hash": "sha256-WdddXi1br0Q1eHhl1cyKBooQ+EF4v9IbsoFICP3/BiQ="
+        "hash": "sha256-ZwOM135pvkvm8Sc+CXlI8pioTSHZtOwukLj/wkF8K+s="
       },
       {
         "virtualPath": "GodotSharp.wasm",
