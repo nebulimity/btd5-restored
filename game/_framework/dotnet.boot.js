@@ -1,7 +1,7 @@
 export const config = /*json-start*/{
   "mainAssemblyName": "BTD5Restored.web.dll",
   "resources": {
-    "hash": "sha256-iyxeHXjS6U9gdK+re9J/XObeS9AyoT/0LMu/OqRJCzk=",
+    "hash": "sha256-QAEIFoeHXe2FqAmalT+w2/USxvj3w2sXKPxRWt4olj4=",
     "jsModuleNative": [
       {
         "name": "dotnet.native.js"
@@ -15,7 +15,7 @@ export const config = /*json-start*/{
     "wasmNative": [
       {
         "name": "dotnet.native.wasm",
-        "hash": "sha256-0i9zg6uWDemUSLmvx0+XgoRpOhzk4o0pdt3lNw1THHk="
+        "hash": "sha256-2noD0Hk6DMFA7WRMKBBZapQHEoejWoKRmF64b59kFy8="
       }
     ],
     "icu": [
@@ -37,31 +37,19 @@ export const config = /*json-start*/{
     ],
     "coreAssembly": [
       {
-        "virtualPath": "System.Private.CoreLib.wasm",
-        "name": "System.Private.CoreLib.wasm",
-        "hash": "sha256-rwbjRrTlZVbaxsHDIX4CP1aHuC9IUSxMYblNnP9msLk="
-      },
-      {
-        "virtualPath": "System.Runtime.InteropServices.JavaScript.wasm",
-        "name": "System.Runtime.InteropServices.JavaScript.wasm",
-        "hash": "sha256-SE+R3yNs5/LoR8T3d721o9i4hplrifV3o4ilWhWP0ag="
-      }
-    ],
-    "assembly": [
-      {
         "virtualPath": "BTD5Restored.wasm",
         "name": "BTD5Restored.wasm",
-        "hash": "sha256-j0MYwfNbYGpVBpeVeMuQxf7yCAnYglzJ7iRXi/ykk6U="
+        "hash": "sha256-D8np0lTbyG5gy80lLATvM2VK9vUObgkbt8zcAMoucfQ="
       },
       {
         "virtualPath": "BTD5Restored.web.wasm",
         "name": "BTD5Restored.web.wasm",
-        "hash": "sha256-ZwOM135pvkvm8Sc+CXlI8pioTSHZtOwukLj/wkF8K+s="
+        "hash": "sha256-i3/C3lv15w8ACFbLfT6NTCkLMOXyaJBRKsa4yiLl9gI="
       },
       {
         "virtualPath": "GodotSharp.wasm",
         "name": "GodotSharp.wasm",
-        "hash": "sha256-B6N7D9x3TrtM0+7UzXaao4g6gcZxu42f4O/KmFzDZIY="
+        "hash": "sha256-AVvQT22pGHpxCbms2sXjsBrXbooyR46pJW+SL3oFmlE="
       },
       {
         "virtualPath": "Microsoft.Win32.Primitives.wasm",
@@ -71,27 +59,27 @@ export const config = /*json-start*/{
       {
         "virtualPath": "Microsoft.Win32.Registry.wasm",
         "name": "Microsoft.Win32.Registry.wasm",
-        "hash": "sha256-0odEzLYriKSvj85t8JBKmqbR6S9HH3ikccRSqHOthLU="
+        "hash": "sha256-+PIbdRKK3P5SBy/DZxvPDNFDbg7oe2c8ozHEpy/Y7tE="
       },
       {
         "virtualPath": "System.Collections.Concurrent.wasm",
         "name": "System.Collections.Concurrent.wasm",
-        "hash": "sha256-+4GUiYbNAgQ9FZII9NtFsgmYMQa80o7kWXQH/EYbGb8="
+        "hash": "sha256-IQ4qGoBSsELIIIt301j1g5DY7Zn/Cz8tXft1BWTp8g0="
       },
       {
         "virtualPath": "System.Collections.wasm",
         "name": "System.Collections.wasm",
-        "hash": "sha256-3Uuj4ENWhnyPJ1A6YawCppPyEuxE2zemlIyV9mCOKQA="
+        "hash": "sha256-rkM/Yw++gRbiGKIoS43apE+rBlpsQkA4wtCdcnwEgGY="
       },
       {
         "virtualPath": "System.Collections.Immutable.wasm",
         "name": "System.Collections.Immutable.wasm",
-        "hash": "sha256-b2n49iPqCRsg/F92aUPsNgL6gxfh9gbhrqk7fuRsMVw="
+        "hash": "sha256-aVw55s94uVGYfB6F6HI+OXfZoezs6aHCBOsUGfDcBkU="
       },
       {
         "virtualPath": "System.Console.wasm",
         "name": "System.Console.wasm",
-        "hash": "sha256-Pyz1w+SCiMqHa8LEZlQwJmWT88Is8GuwJVrzTs4fuKQ="
+        "hash": "sha256-5O4R4/6my+5GhuvMvc6i2suR0f+ahuVoaQcKf7+A8Jo="
       },
       {
         "virtualPath": "System.Diagnostics.StackTrace.wasm",
@@ -101,32 +89,37 @@ export const config = /*json-start*/{
       {
         "virtualPath": "System.Diagnostics.TraceSource.wasm",
         "name": "System.Diagnostics.TraceSource.wasm",
-        "hash": "sha256-QnqGzgEOlqiIiAnTwDd//xa2Y6V6OAeAT0i8Y0jv5d4="
+        "hash": "sha256-YI2eNVGRsGYTpuS4fRqtxPAYQUOmTGxKxop9nWHfgRQ="
       },
       {
         "virtualPath": "System.IO.Pipelines.wasm",
         "name": "System.IO.Pipelines.wasm",
-        "hash": "sha256-A0WAupqr/wZdY560Fl96Duu7dE6Wo1wYoFDSGe2fjSw="
+        "hash": "sha256-/jcw8ElI5CrQjRc42GEcIh1E9oxh5SBgobUIxE5s1gU="
       },
       {
         "virtualPath": "System.IO.Pipes.wasm",
         "name": "System.IO.Pipes.wasm",
-        "hash": "sha256-azXTJbXfnX2rRdFcpXMDS/9/djV7rjzamM4gJPu0Rqw="
+        "hash": "sha256-O6LDh1bPH4JR+LrbIRLC+6GDWxXglOe0PojUXuQgIm0="
       },
       {
         "virtualPath": "System.Linq.wasm",
         "name": "System.Linq.wasm",
-        "hash": "sha256-V6t2d+hUU0Rs/z31hU5N0Hr7Bz3IB7ay/5rPNG/W6Hw="
+        "hash": "sha256-zQSj8biz820FwnA6JaF0uxEz6G70NF5xJxi2SaGfbbw="
       },
       {
         "virtualPath": "System.Memory.wasm",
         "name": "System.Memory.wasm",
-        "hash": "sha256-Tn6QUr3zN0j1HiYBpYpLJTQw0j7nVE3U9PEAP8qCj7c="
+        "hash": "sha256-KXo8wAZvaoAogb2upJfbWv0q0h5/PMezd8mdqYQDkWw="
+      },
+      {
+        "virtualPath": "System.Private.CoreLib.wasm",
+        "name": "System.Private.CoreLib.wasm",
+        "hash": "sha256-tDTUvGoNXqNZ2w/eK9zzz9L9Zhr2uah7pvGW2NWtQgc="
       },
       {
         "virtualPath": "System.Private.Uri.wasm",
         "name": "System.Private.Uri.wasm",
-        "hash": "sha256-1Mp0qZzbPubXw2fgqFvs0I337yCPQ9h9InqDQU4f0HM="
+        "hash": "sha256-WAx61STgf71AOhMq4k6vhyRAJbcjtVGtYq9A8VAojlI="
       },
       {
         "virtualPath": "System.Runtime.wasm",
@@ -139,6 +132,11 @@ export const config = /*json-start*/{
         "hash": "sha256-IcmC+O1ajIAHeDddhmN7uXhsaSoOE8MUMaINNX4wRO0="
       },
       {
+        "virtualPath": "System.Runtime.InteropServices.JavaScript.wasm",
+        "name": "System.Runtime.InteropServices.JavaScript.wasm",
+        "hash": "sha256-VmWTWrZMb89Dm0285IqSkEjMEZbZLdbHcmSAGJmSWAg="
+      },
+      {
         "virtualPath": "System.Runtime.Loader.wasm",
         "name": "System.Runtime.Loader.wasm",
         "hash": "sha256-aNSOQNjBYc2j5kbusIhCnfw5yc+Z/fts87lpJL5Lodw="
@@ -146,7 +144,7 @@ export const config = /*json-start*/{
       {
         "virtualPath": "System.Security.Cryptography.wasm",
         "name": "System.Security.Cryptography.wasm",
-        "hash": "sha256-dtfsEuGfIQIIpir1lq1KqZMbWU+2lxp/1zEHxlg8v7s="
+        "hash": "sha256-BXKf9P9e/FrRgqKfw8KAQaU5N7PH9bJTfSpH7yk4H0A="
       },
       {
         "virtualPath": "System.Text.Encoding.Extensions.wasm",
@@ -156,17 +154,17 @@ export const config = /*json-start*/{
       {
         "virtualPath": "System.Text.Encodings.Web.wasm",
         "name": "System.Text.Encodings.Web.wasm",
-        "hash": "sha256-oxgw/V50Gv3cHIySesXDkThZ39oihLuX79iiMz+uWkQ="
+        "hash": "sha256-munbQ8/vMvGkXUHp1owj0gqcuEjscqYB702koRGaRN4="
       },
       {
         "virtualPath": "System.Text.Json.wasm",
         "name": "System.Text.Json.wasm",
-        "hash": "sha256-Rgrsn662PoWPmpStwbaNCDFu9SkXiDT+cWS6kh1JVTE="
+        "hash": "sha256-nWFRGcJ07Frlvs9rjwarzG4W4ez8JvUU8j5FXIbmSzw="
       },
       {
         "virtualPath": "System.Text.RegularExpressions.wasm",
         "name": "System.Text.RegularExpressions.wasm",
-        "hash": "sha256-PDm0cni8Xgy50+/4VYEJDU9QdqvDSO+Lgtv40Z6Vb2E="
+        "hash": "sha256-o6c8twUGkwdGLOzS6dlN7uEkoNE+cqHlh7nR4WNaMZE="
       },
       {
         "virtualPath": "System.Threading.wasm",
@@ -181,9 +179,10 @@ export const config = /*json-start*/{
       {
         "virtualPath": "twodog.wasm",
         "name": "twodog.wasm",
-        "hash": "sha256-qvgUCi5g9Rl/AGe1Ye16o1bmBSq6GpH96TnLrMMRB0s="
+        "hash": "sha256-WLtY8eVuZkR0POl2UAm9g2ttxV5uxxODZMw/z02JhGo="
       }
-    ]
+    ],
+    "assembly": []
   },
   "debugLevel": 0,
   "globalizationMode": "sharded",
