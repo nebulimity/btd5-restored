@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://c4igkqwhdvy6x" path="res://assets/maps/monkey_lane/bottom_00.svg" id="1_52mav"]
 [ext_resource type="Texture2D" uid="uid://r6526ltjr55v" path="res://assets/maps/monkey_lane/bottom_01.png" id="2_ccgwf"]
-[ext_resource type="Texture2D" uid="uid://bvu3sb41udqbr" path="res://assets/maps/monkey_lane/track.png" id="3_23ykd"]
+[ext_resource type="Texture2D" uid="uid://d0q2bkg287acc" path="res://assets/maps/monkey_lane/track.png" id="3_ccgwf"]
 [ext_resource type="Texture2D" uid="uid://c40kw4wr0vvd7" path="res://assets/maps/monkey_lane/bottom_02_4888.png" id="4_7x0ig"]
 [ext_resource type="Texture2D" uid="uid://cx5n3fmg7yjfv" path="res://assets/maps/monkey_lane/bottom_03.png" id="5_pi5ch"]
 [ext_resource type="Texture2D" uid="uid://dtulndc0553sp" path="res://assets/maps/monkey_lane/bottom_04_4893.png" id="6_k201b"]
@@ -43,8 +43,6 @@
 [ext_resource type="Texture2D" uid="uid://cxjhq4pocinus" path="res://assets/maps/monkey_lane/bottom_08_0031.png" id="41_l27bo"]
 [ext_resource type="Texture2D" uid="uid://wie2r4k2pi7h" path="res://assets/maps/monkey_lane/bottom_08_0032.png" id="42_qjm78"]
 [ext_resource type="Texture2D" uid="uid://bdjlljrtsjoda" path="res://assets/maps/monkey_lane/bottom_09.svg" id="43_bl3ti"]
-[ext_resource type="Texture2D" uid="uid://bv6rftprndvn0" path="res://assets/maps/monkey_lane/bottom_10_Layer2.png" id="44_2yg77"]
-[ext_resource type="Texture2D" uid="uid://b2yj1p4husump" path="res://assets/maps/monkey_lane/bottom_11_Layer1.png" id="45_v3olh"]
 [ext_resource type="Texture2D" uid="uid://cn0hr8uobmw61" path="res://assets/maps/monkey_lane/top_00_0000.svg" id="46_1gu4f"]
 [ext_resource type="Texture2D" uid="uid://7r53ifn3hbpx" path="res://assets/maps/monkey_lane/top_00_0001.svg" id="47_gbbwd"]
 [ext_resource type="Texture2D" uid="uid://dspqcmjeynhmn" path="res://assets/maps/monkey_lane/top_00_0002.svg" id="48_3a6aj"]
@@ -187,6 +185,12 @@ animations = [{
 "speed": 30.0
 }]
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ftxny"]
+load_path = "res://.godot/imported/bottom_10_Layer2.png-870658920589d7c03f9368f03475e344.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_evycj"]
+load_path = "res://.godot/imported/bottom_11_Layer1.png-b78f6f7fce57fd80e3c4fe7dacc5ee40.ctex"
+
 [sub_resource type="SpriteFrames" id="sf35"]
 animations = [{
 "frames": [{
@@ -312,7 +316,7 @@ centered = false
 
 [node name="Track" type="Sprite2D" parent="bottom" unique_id=1013922288]
 scale = Vector2(0.25, 0.25)
-texture = ExtResource("3_23ykd")
+texture = ExtResource("3_ccgwf")
 centered = false
 
 [node name="bottom_02_4888" type="Sprite2D" parent="bottom" unique_id=194281076]
@@ -368,14 +372,14 @@ centered = false
 z_index = -3
 position = Vector2(206.25, 305)
 scale = Vector2(0.25, 0.25)
-texture = ExtResource("44_2yg77")
+texture = SubResource("CompressedTexture2D_ftxny")
 centered = false
 
 [node name="bottom_11_Layer1" type="Sprite2D" parent="." unique_id=2127172807]
 z_index = -1
 position = Vector2(414, 309.5)
 scale = Vector2(0.25, 0.25)
-texture = ExtResource("45_v3olh")
+texture = SubResource("CompressedTexture2D_evycj")
 centered = false
 
 [node name="top" type="Node2D" parent="." unique_id=1422066338]
