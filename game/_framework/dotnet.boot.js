@@ -1,7 +1,7 @@
 export const config = /*json-start*/{
   "mainAssemblyName": "BTD5Restored.web.dll",
   "resources": {
-    "hash": "sha256-QAEIFoeHXe2FqAmalT+w2/USxvj3w2sXKPxRWt4olj4=",
+    "hash": "sha256-MgVYQkA0OT3ZzASY1BOEk8tnHnhVRMps1vXhYFFtKIw=",
     "jsModuleNative": [
       {
         "name": "dotnet.native.js"
@@ -15,7 +15,7 @@ export const config = /*json-start*/{
     "wasmNative": [
       {
         "name": "dotnet.native.wasm",
-        "hash": "sha256-2noD0Hk6DMFA7WRMKBBZapQHEoejWoKRmF64b59kFy8="
+        "hash": "sha256-dzPuynix423SOSAA2I7CTgMa3i5p4ix5NDK+d6qQruM="
       }
     ],
     "icu": [
@@ -39,12 +39,12 @@ export const config = /*json-start*/{
       {
         "virtualPath": "BTD5Restored.wasm",
         "name": "BTD5Restored.wasm",
-        "hash": "sha256-D8np0lTbyG5gy80lLATvM2VK9vUObgkbt8zcAMoucfQ="
+        "hash": "sha256-3e7ebXEXeOvQ5PmtuuLFPeux6bIw4l8GNXI0KOkDcUM="
       },
       {
         "virtualPath": "BTD5Restored.web.wasm",
         "name": "BTD5Restored.web.wasm",
-        "hash": "sha256-i3/C3lv15w8ACFbLfT6NTCkLMOXyaJBRKsa4yiLl9gI="
+        "hash": "sha256-PiORezl+CNhLfjkLkDoTWzqQwRbb7ObfpZ35R8hUjzQ="
       },
       {
         "virtualPath": "GodotSharp.wasm",
