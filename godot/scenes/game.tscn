@@ -4463,7 +4463,7 @@ offset_bottom = 77.0
 script = ExtResource("51_weeiq")
 TowerName = NodePath("TowerName")
 PopCount = NodePath("PopCount/Count")
-Detail = NodePath("DetailView/Detail")
+Detail = NodePath("DetailView/DetailSmall")
 TargetLabelDefault = SubResource("LabelSettings_3x338")
 TargetLabelSelected = SubResource("LabelSettings_7gkqi")
 First = NodePath("First")
@@ -4513,8 +4513,8 @@ offset_right = 3.26
 offset_bottom = 0.96
 texture = ExtResource("38_pf7vy")
 
-[node name="Detail" type="Sprite2D" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/DetailView" unique_id=1778125575]
-position = Vector2(38.5, 36.5)
+[node name="DetailSmall" type="Sprite2D" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel/DetailView" unique_id=1778125575]
+position = Vector2(36.739998, 36.039978)
 texture = ExtResource("39_o8ni1")
 
 [node name="First" type="TextureButton" parent="UILayer/InGameMenu/BottomPanel/TowerSelectedPanel" unique_id=716624760]
