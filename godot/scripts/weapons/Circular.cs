@@ -3,31 +3,30 @@ using System;
 
 public class Circular : Standard
 {
-    public int count;
+    public int count { get; set; }
 
-	public override void Execute(Tower tower, Entity source, Entity target, Vec2 offset = null)
-	{
-        double STEP = 2.0*Math.PI / count;
+    public override void Execute(Tower tower, Entity source, Entity target, Vec2 offset = null)
+    {
+        double step = 2 * Math.PI / count; //_loc5_
+        int stepCount = 0; //_loc6_
 
-		int sequenceIndex;
-		Vec2 sequenceOffset;
-        for (int i = 0; i < count; i++) {
-            Projectile projectile = Pool<Projectile>.Get();
-            projectile.Initialize(Projectile);
-            projectile.Owner = tower;
-            projectile.X = source.X;
-            projectile.Y = source.Y;
+        Projectile proj = null; // _loc7_
 
-            projectile.Lifespan = Range / Power;
+        while (stepCount < count)
+        {
+            proj = Pool<Projectile>.Get();
+            proj.Initialize(Projectile);
 
-            projectile.Velocity.X = Power;
-            projectile.Velocity.Y = 0;
-            projectile.Velocity.Rotation = i*STEP;
-
-            projectile.Rotation = projectile.Velocity.Rotation;
-            projectile.Target = target as Bloon;
-
-            Main.Instance.Level.AddProjectile(projectile);
+            proj.Owner = tower;
+            proj.X = source.X;
+            proj.Y = source.Y;
+            proj.Lifespan = Range / Power;
+            proj.Velocity.X = Power;
+            proj.Velocity.Y = 0;
+            proj.Velocity.RotateBy(tower.Rotation + step * stepCount);
+            proj.Rotation = proj.Velocity.Rotation;
+            Main.Instance.Level.AddProjectile(proj);
+            stepCount++;
         }
-	}
+    }
 }
