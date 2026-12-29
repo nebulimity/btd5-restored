@@ -3,12 +3,11 @@ using System;
 
 public class Circular : Standard
 {
-    private const double STEP = 2.0*Math.PI / 8.0;
-
     public int count;
 
 	public override void Execute(Tower tower, Entity source, Entity target, Vec2 offset = null)
 	{
+        double STEP = 2.0*Math.PI / count;
 
 		int sequenceIndex;
 		Vec2 sequenceOffset;
