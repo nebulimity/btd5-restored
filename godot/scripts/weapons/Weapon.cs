@@ -3,6 +3,7 @@ using System.Text.Json.Serialization;
 [JsonPolymorphic(IgnoreUnrecognizedTypeDiscriminators = true)]
 [JsonDerivedType(typeof(Standard), "Standard")]
 [JsonDerivedType(typeof(Single), "Single")]
+[JsonDerivedType(typeof(Circular), "Circular")]
 public class Weapon
 {
 	public bool Proxied { get; set; }
