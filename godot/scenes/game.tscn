@@ -45,7 +45,10 @@
 [ext_resource type="Texture2D" uid="uid://cd5rmvpje5nqa" path="res://assets/ui/sfx/on/default.svg" id="28_js0lu"]
 [ext_resource type="Texture2D" uid="uid://8hsgmfjqk03u" path="res://assets/ui/sfx/on/outlined.svg" id="29_gxtfn"]
 [ext_resource type="BitMap" uid="uid://rcw0avyfk02a" path="res://assets/ui/save_button/mask.svg" id="31_nepv3"]
+[ext_resource type="Texture2D" uid="uid://cqclgwwflc7ru" path="res://assets/ui/tower_buttons/tack_tower/default.svg" id="34_7nv0b"]
 [ext_resource type="BitMap" uid="uid://dl5xgg2c5oxnc" path="res://assets/ui/sfx/mask.svg" id="35_7025r"]
+[ext_resource type="Texture2D" uid="uid://dnxn0lhjd44ih" path="res://assets/ui/tower_buttons/ninja_tower/default.svg" id="35_o8oq8"]
+[ext_resource type="Texture2D" uid="uid://cqls336tsosk3" path="res://assets/ui/tower_buttons/super_tower/default.svg" id="35_sxt1d"]
 [ext_resource type="Shader" uid="uid://hhv72h2rxkuo" path="res://shaders/adjust_color.gdshader" id="38_nepv3"]
 [ext_resource type="Texture2D" uid="uid://ba887eda0iv3b" path="res://assets/ui/upgrade_panel/background.svg" id="38_pf7vy"]
 [ext_resource type="Texture2D" uid="uid://qqpkgd4alwir" path="res://assets/play_ui/dart_monkey.svg" id="39_o8ni1"]
@@ -3606,7 +3609,7 @@ _modeValue = NodePath("BottomPanel/Default/ModeValue")
 _rbeValue = NodePath("BottomPanel/Default/RBEValue")
 TowerSelectedPanel = NodePath("BottomPanel/TowerSelectedPanel")
 DefaultPanel = NodePath("BottomPanel/Default")
-_towerButtons = [NodePath("SidePanel/TowerButtons/List/MarginContainer/GridContainer/DartTower")]
+_towerButtons = [NodePath("SidePanel/TowerButtons/List/MarginContainer/GridContainer/DartTower"), NodePath("SidePanel/TowerButtons/List/MarginContainer/GridContainer/NinjaMonkey"), NodePath("SidePanel/TowerButtons/List/MarginContainer/GridContainer/SuperTower"), NodePath("SidePanel/TowerButtons/List/MarginContainer/GridContainer/TackTower")]
 
 [node name="SidePanel" type="Control" parent="UILayer/InGameMenu" unique_id=1595776714]
 anchors_preset = 0
@@ -3801,27 +3804,20 @@ material = ExtResource("26_66xif")
 texture = ExtResource("15_264po")
 centered = false
 
-[node name="TackTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/TowerButtons/List/MarginContainer/GridContainer" unique_id=1876199226]
+[node name="TackTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/TowerButtons/List/MarginContainer/GridContainer" unique_id=1876199226 node_paths=PackedStringArray("_icon")]
 layout_mode = 2
 mouse_filter = 1
-disabled = true
 texture_normal = ExtResource("17_37s47")
 texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
+script = ExtResource("26_n8ral")
+_icon = NodePath("Icon")
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/TowerButtons/List/MarginContainer/GridContainer/TackTower" unique_id=82895329]
-layout_mode = 0
-offset_left = 10.0
-offset_top = -1.0
-offset_right = 35.5
-offset_bottom = 56.4
-mouse_filter = 1
-text = "?"
-label_settings = SubResource("LabelSettings_bt5mj")
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_smooth_scroll_default_mouse_filter_set = true
+[node name="Icon" type="Sprite2D" parent="UILayer/InGameMenu/SidePanel/TowerButtons/List/MarginContainer/GridContainer/TackTower" unique_id=738238968]
+material = ExtResource("26_66xif")
+texture = ExtResource("34_7nv0b")
+centered = false
 
 [node name="SniperMonkey" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/TowerButtons/List/MarginContainer/GridContainer" unique_id=1863157191]
 layout_mode = 2
@@ -3867,27 +3863,20 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="NinjaMonkey" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/TowerButtons/List/MarginContainer/GridContainer" unique_id=1965595735]
+[node name="NinjaMonkey" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/TowerButtons/List/MarginContainer/GridContainer" unique_id=1965595735 node_paths=PackedStringArray("_icon")]
 layout_mode = 2
 mouse_filter = 1
-disabled = true
 texture_normal = ExtResource("17_37s47")
 texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
+script = ExtResource("26_n8ral")
+_icon = NodePath("Icon")
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/TowerButtons/List/MarginContainer/GridContainer/NinjaMonkey" unique_id=1812318045]
-layout_mode = 0
-offset_left = 10.0
-offset_top = -1.0
-offset_right = 35.5
-offset_bottom = 56.4
-mouse_filter = 1
-text = "?"
-label_settings = SubResource("LabelSettings_bt5mj")
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_smooth_scroll_default_mouse_filter_set = true
+[node name="Icon" type="Sprite2D" parent="UILayer/InGameMenu/SidePanel/TowerButtons/List/MarginContainer/GridContainer/NinjaMonkey" unique_id=791364212]
+material = ExtResource("26_66xif")
+texture = ExtResource("35_o8oq8")
+centered = false
 
 [node name="BombTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/TowerButtons/List/MarginContainer/GridContainer" unique_id=2136775923]
 layout_mode = 2
@@ -3999,27 +3988,20 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="SuperTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/TowerButtons/List/MarginContainer/GridContainer" unique_id=2098169429]
+[node name="SuperTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/TowerButtons/List/MarginContainer/GridContainer" unique_id=2098169429 node_paths=PackedStringArray("_icon")]
 layout_mode = 2
 mouse_filter = 1
-disabled = true
 texture_normal = ExtResource("17_37s47")
 texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
+script = ExtResource("26_n8ral")
+_icon = NodePath("Icon")
 metadata/_smooth_scroll_default_mouse_filter_set = true
 
-[node name="Locked" type="Label" parent="UILayer/InGameMenu/SidePanel/TowerButtons/List/MarginContainer/GridContainer/SuperTower" unique_id=325142591]
-layout_mode = 0
-offset_left = 10.0
-offset_top = -1.0
-offset_right = 35.5
-offset_bottom = 56.4
-mouse_filter = 1
-text = "?"
-label_settings = SubResource("LabelSettings_bt5mj")
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_smooth_scroll_default_mouse_filter_set = true
+[node name="Icon" type="Sprite2D" parent="UILayer/InGameMenu/SidePanel/TowerButtons/List/MarginContainer/GridContainer/SuperTower" unique_id=1665551707]
+material = ExtResource("26_66xif")
+texture = ExtResource("35_sxt1d")
+centered = false
 
 [node name="WizardTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/TowerButtons/List/MarginContainer/GridContainer" unique_id=1001875812]
 layout_mode = 2
