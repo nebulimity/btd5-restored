@@ -3807,6 +3807,7 @@ centered = false
 [node name="TackTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/TowerButtons/List/MarginContainer/GridContainer" unique_id=1876199226 node_paths=PackedStringArray("_icon")]
 layout_mode = 2
 mouse_filter = 1
+mouse_default_cursor_shape = 2
 texture_normal = ExtResource("17_37s47")
 texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
@@ -3866,6 +3867,7 @@ metadata/_smooth_scroll_default_mouse_filter_set = true
 [node name="NinjaMonkey" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/TowerButtons/List/MarginContainer/GridContainer" unique_id=1965595735 node_paths=PackedStringArray("_icon")]
 layout_mode = 2
 mouse_filter = 1
+mouse_default_cursor_shape = 2
 texture_normal = ExtResource("17_37s47")
 texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
@@ -3991,6 +3993,7 @@ metadata/_smooth_scroll_default_mouse_filter_set = true
 [node name="SuperTower" type="TextureButton" parent="UILayer/InGameMenu/SidePanel/TowerButtons/List/MarginContainer/GridContainer" unique_id=2098169429 node_paths=PackedStringArray("_icon")]
 layout_mode = 2
 mouse_filter = 1
+mouse_default_cursor_shape = 2
 texture_normal = ExtResource("17_37s47")
 texture_hover = ExtResource("18_bt5mj")
 texture_click_mask = ExtResource("26_02fa5")
