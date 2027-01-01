@@ -198,15 +198,6 @@ public class Tower : Entity
             {
                 this.Def.Behavior.RoundStart.Execute(this);
             }
-            else
-            {
-                /* TODO: Add
-                if (this.Def.Behavior.RoundStart != null && this.Def.Behaviour.RoundStart is SwapForProjectile)
-                {
-                    this.Def.Behavior.RoundStart.Execute(this);
-                }
-                */
-            }
         }
     }
 
