@@ -60,8 +60,16 @@ public class Tower : Entity
     public double SmoothRotationFrom; // view only
     public bool SmoothRotation; // view only
     private const double RotationSnapThreshold = 25 * Math.PI / 180; // view only
+    private Level CurrentLevel;
 
     public event Action Modified;
+
+    public Tower() : base()
+    {
+        CurrentLevel = Main.Instance.Level;
+        CurrentLevel.RoundStarted += RoundStart;
+        CurrentLevel.RoundEnded += RoundEnd;
+    }
 
     public void Initialize(TowerDef def, bool updateBase = true, int seed = -1)
     {
@@ -183,6 +191,23 @@ public class Tower : Entity
         }
 
         Modified?.Invoke();
+
+        if (this.Def.Behavior != null)
+        {
+            if (this.Def.Behavior.RoundStart != null && CurrentLevel.IsRoundInProgress)
+            {
+                this.Def.Behavior.RoundStart.Execute(this);
+            }
+            else
+            {
+                /* TODO: Add
+                if (this.Def.Behavior.RoundStart != null && this.Def.Behaviour.RoundStart is SwapForProjectile)
+                {
+                    this.Def.Behavior.RoundStart.Execute(this);
+                }
+                */
+            }
+        }
     }
 
     public bool IsSubmerged // AS3: §8!1§
@@ -204,6 +229,35 @@ public class Tower : Entity
                 _submergedClip.Looping = false;
                 _submergedClip.Stop();
             }
+        }
+    }
+
+    private void RoundStart()
+    {
+        if (Scene == null)
+        {
+            return;
+        }
+
+        TowerBehaviorDef behaviour = this.Def.Behavior; // _loc2_
+        if (behaviour != null && behaviour.RoundStart != null && CurrentLevel.AllTowers.IndexOf(this) != -1)
+        {
+            behaviour.RoundStart.Execute(this);
+        }
+
+    }
+
+    private void RoundEnd()
+    {
+        if (Scene == null)
+        {
+            return;
+        }
+
+        TowerBehaviorDef behaviour = this.Def.Behavior; // _loc2_
+        if (behaviour != null && behaviour.RoundOver != null && CurrentLevel.AllTowers.IndexOf(this) != -1)
+        {
+            behaviour.RoundOver.Execute(this);
         }
     }
 
