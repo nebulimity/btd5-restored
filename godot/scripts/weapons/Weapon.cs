@@ -4,6 +4,7 @@ using System.Text.Json.Serialization;
 [JsonDerivedType(typeof(Standard), "Standard")]
 [JsonDerivedType(typeof(Single), "Single")]
 [JsonDerivedType(typeof(Circular), "Circular")]
+[JsonDerivedType(typeof(Instant), "Instant")]
 public class Weapon
 {
 	public bool Proxied { get; set; }
