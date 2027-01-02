@@ -60,8 +60,16 @@ public class Tower : Entity
     public double SmoothRotationFrom; // view only
     public bool SmoothRotation; // view only
     private const double RotationSnapThreshold = 25 * Math.PI / 180; // view only
+    private Level _level;
 
     public event Action Modified;
+
+    public Tower() : base()
+    {
+        _level = Main.Instance.Level;
+        _level.RoundStarted += RoundStart;
+        _level.RoundEnded += RoundEnd;
+    }
 
     public void Initialize(TowerDef def, bool updateBase = true, int seed = -1)
     {
@@ -173,6 +181,23 @@ public class Tower : Entity
             }
         }
 
+        if (Def.Behavior != null)
+        {
+            if (Def.Behavior.RoundStart != null && _level.IsRoundInProgress)
+            {
+                Def.Behavior.RoundStart.Execute(this);
+            }
+            else
+            {
+                /* TODO: Add
+                if (Def.Behavior.RoundStart != null && Def.Behavior.RoundStart is SwapForProjectile)
+                {
+                    Def.Behavior.RoundStart.Execute(this);
+                }
+                */
+            }
+        }
+
         TargetMask = 0;
         if (Def.TargetMask != null)
         {
@@ -204,6 +229,35 @@ public class Tower : Entity
                 _submergedClip.Looping = false;
                 _submergedClip.Stop();
             }
+        }
+    }
+
+    private void RoundStart()
+    {
+        if (Scene == null)
+        {
+            return;
+        }
+
+        TowerBehaviorDef behavior = Def.Behavior; // _loc2_
+        if (behavior != null && behavior.RoundStart != null)
+        {
+            behavior.RoundStart.Execute(this);
+        }
+
+    }
+
+    private void RoundEnd()
+    {
+        if (Scene == null)
+        {
+            return;
+        }
+
+        TowerBehaviorDef behavior = Def.Behavior; // _loc2_
+        if (behavior != null && behavior.RoundOver != null)
+        {
+            behavior.RoundOver.Execute(this);
         }
     }
 
@@ -450,5 +504,12 @@ public class Tower : Entity
     {
         PopCount += popCount;
         Modified?.Invoke();
+    }
+
+    public override void Destroy()
+    {
+        _level.RoundStarted -= RoundStart;
+        _level.RoundEnded -= RoundEnd;
+        base.Destroy();
     }
 }
