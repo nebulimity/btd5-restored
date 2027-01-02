@@ -505,4 +505,11 @@ public class Tower : Entity
         PopCount += popCount;
         Modified?.Invoke();
     }
+
+    public override void Destroy()
+    {
+        _level.RoundStarted -= RoundStart;
+        _level.RoundEnded -= RoundEnd;
+        base.Destroy();
+    }
 }
