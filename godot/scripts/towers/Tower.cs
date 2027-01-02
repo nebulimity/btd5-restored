@@ -181,17 +181,6 @@ public class Tower : Entity
             }
         }
 
-        TargetMask = 0;
-        if (Def.TargetMask != null)
-        {
-            foreach (var maskFlag in Def.TargetMask)
-            {
-                TargetMask |= maskFlag;
-            }
-        }
-
-        Modified?.Invoke();
-
         if (Def.Behavior != null)
         {
             if (Def.Behavior.RoundStart != null && _level.IsRoundInProgress)
@@ -208,6 +197,17 @@ public class Tower : Entity
                 */
             }
         }
+
+        TargetMask = 0;
+        if (Def.TargetMask != null)
+        {
+            foreach (var maskFlag in Def.TargetMask)
+            {
+                TargetMask |= maskFlag;
+            }
+        }
+
+        Modified?.Invoke();
     }
 
     public bool IsSubmerged // AS3: §8!1§
