@@ -240,7 +240,7 @@ public class Tower : Entity
         }
 
         TowerBehaviorDef behavior = Def.Behavior; // _loc2_
-        if (behavior != null && behavior.RoundStart != null && _level.AllTowers.IndexOf(this) != -1)
+        if (behavior != null && behavior.RoundStart != null)
         {
             behavior.RoundStart.Execute(this);
         }
@@ -255,7 +255,7 @@ public class Tower : Entity
         }
 
         TowerBehaviorDef behavior = Def.Behavior; // _loc2_
-        if (behavior != null && behavior.RoundOver != null && _level.AllTowers.IndexOf(this) != -1)
+        if (behavior != null && behavior.RoundOver != null)
         {
             behavior.RoundOver.Execute(this);
         }
