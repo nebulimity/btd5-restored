@@ -1,9 +1,5 @@
-using System.Collections.Generic;
-using System;
-
 public class Instant : Standard
 {
-
     private Vec2 tempAngle = new Vec2();
 
     public override void Execute(Tower tower, Entity source, Entity target, Vec2 offset = null)
@@ -37,8 +33,8 @@ public class Instant : Standard
         chosenBloon.HandleCollision(proj);
         proj.Destroy();
 
-        this.tempAngle.X = chosenBloon.X - tower.X;
-        this.tempAngle.Y = chosenBloon.Y - tower.Y;
+        tempAngle.X = chosenBloon.X - tower.X;
+        tempAngle.Y = chosenBloon.Y - tower.Y;
         tower.Rotation = tempAngle.Rotation;
     }
 }
