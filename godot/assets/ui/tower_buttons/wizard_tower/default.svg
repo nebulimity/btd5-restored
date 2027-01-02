@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   ffdec:objectType="frame"
+   height="47.65px"
+   width="49.9px"
+   version="1.1"
+   id="svg37"
+   sodipodi:docname="1.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:ffdec="https://www.free-decompiler.com/flash">
+  <sodipodi:namedview
+     id="namedview37"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="7.8409364"
+     inkscape:cx="18.110082"
+     inkscape:cy="18.556457"
+     inkscape:window-width="1512"
+     inkscape:window-height="810"
+     inkscape:window-x="0"
+     inkscape:window-y="38"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g5" />
+  <g
+     transform="matrix(1.0, 0.0, 0.0, 1.0, 1.8, 1.6)"
+     id="g5">
+    <filter
+       color-interpolation-filters="sRGB"
+       height="1.050721"
+       id="filter0"
+       width="1.0663908"
+       x="-0.017378994"
+       y="-0.023353107">
+      <feOffset
+         dx="1.41423199166404"
+         dy="1.4141951328419862"
+         in="SourceGraphic"
+         result="filterResult0"
+         id="feOffset1" />
+      <feColorMatrix
+         in="filterResult0"
+         result="filterResult1"
+         type="matrix"
+         values="0 0 0 0 0.0,0 0 0 0 0.0,0 0 0 0 0.0,0 0 0 1.0 0"
+         id="feColorMatrix1" />
+      <feColorMatrix
+         in="filterResult1"
+         result="filterResult2"
+         type="matrix"
+         values="1 0 0 0 0,0 1 0 0 0,0 0 1 0 0,0 0 0 0.19921875 0"
+         id="feColorMatrix2" />
+      <feComposite
+         in="SourceGraphic"
+         in2="filterResult2"
+         operator="over"
+         result="filterResult3"
+         id="feComposite2" />
+    </filter>
+    <use
+       ffdec:characterId="5111"
+       filter="url(#filter0)"
+       height="113.7"
+       transform="matrix(-0.35, 0.0, 0.0, -0.35, 21.9, 19.85)"
+       width="99.1"
+       xlink:href="#sprite0"
+       id="use2" />
+    <filter
+       color-interpolation-filters="sRGB"
+       height="1.3780563"
+       id="filter1"
+       width="1.6076254"
+       x="-0.30381269"
+       y="-0.18902815">
+      <feOffset
+         dx="0.0"
+         dy="0.0"
+         in="SourceGraphic"
+         result="filterResult4"
+         id="feOffset2" />
+      <feColorMatrix
+         in="filterResult4"
+         result="filterResult5"
+         type="matrix"
+         values="0 0 0 0 0.2,0 0 0 0 0.2,0 0 0 0 0.2,0 0 0 1.0 0"
+         id="feColorMatrix3" />
+      <feGaussianBlur
+         in="filterResult5"
+         result="filterResult6"
+         stdDeviation="0.816496580927726 0.816496580927726"
+         id="feGaussianBlur3" />
+      <feGaussianBlur
+         in="filterResult6"
+         result="filterResult7"
+         stdDeviation="0.816496580927726 0.816496580927726"
+         id="feGaussianBlur4" />
+      <feGaussianBlur
+         in="filterResult7"
+         result="filterResult8"
+         stdDeviation="0.816496580927726 0.816496580927726"
+         id="feGaussianBlur5" />
+      <feColorMatrix
+         in="filterResult8"
+         result="filterResult9"
+         type="matrix"
+         values="1 0 0 0 0,0 1 0 0 0,0 0 1 0 0,0 0 0 20.0 0"
+         id="feColorMatrix5" />
+      <feComposite
+         in="SourceGraphic"
+         in2="filterResult9"
+         operator="over"
+         result="filterResult10"
+         id="feComposite5" />
+    </filter>
+  </g>
+  <defs
+     id="defs37">
+    <g
+       id="shape0">
+      <path
+         d="M42.55 43.05 L1.45 44.5 -0.25 0.0 46.45 3.0 42.55 43.05"
+         fill="#ffffff"
+         fill-opacity="0.49803922"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path5" />
+      <path
+         d="M42.55 43.05 L1.45 44.5 -0.25 0.0 46.45 3.0 42.55 43.05 Z"
+         fill="none"
+         stroke="#000000"
+         stroke-linecap="butt"
+         stroke-linejoin="miter-clip"
+         stroke-miterlimit="3.0"
+         stroke-opacity="0.49803922"
+         stroke-width="2.0"
+         id="path6" />
+    </g>
+    <g
+       id="sprite0">
+      <use
+         ffdec:characterId="5107"
+         height="56.1"
+         transform="matrix(1.0682, 0.0, 0.0, 1.0682, -30.7, 10.45)"
+         width="41.45"
+         xlink:href="#shape1"
+         id="use6" />
+      <use
+         ffdec:characterId="5107"
+         height="56.1"
+         transform="matrix(-1.0682, 0.0, 0.0, 1.0682, 22.2, 10.45)"
+         width="41.45"
+         xlink:href="#shape1"
+         id="use7" />
+      <use
+         ffdec:characterId="5108"
+         height="91.95"
+         transform="matrix(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)"
+         width="91.15"
+         xlink:href="#shape2"
+         id="use8" />
+      <use
+         ffdec:characterId="5109"
+         height="68.15"
+         transform="matrix(1.0682, 0.0, 0.0, 1.0682, -3.35, -2.8)"
+         width="92.8"
+         xlink:href="#shape3"
+         id="use9" />
+      <use
+         ffdec:characterId="5110"
+         height="77.2"
+         transform="matrix(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)"
+         width="74.6"
+         xlink:href="#shape4"
+         id="use10" />
+    </g>
+    <g
+       id="shape1">
+      <path
+         d="M-3.35 -14.65 L3.4 -20.55 10.1 -12.1 5.95 -6.1 Q1.15 0.95 -1.35 6.35 -2.55 8.95 -3.25 13.4 L-4.15 20.2 Q-5.5 27.25 -10.6 26.15 -16.3 24.9 -15.8 13.3 -15.45 3.85 -12.3 -3.5 -10.4 -7.9 -3.35 -14.65"
+         fill="#bf7926"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path10" />
+      <path
+         d="M-3.1 -14.85 L3.65 -20.75 10.35 -12.3 6.2 -6.35 Q1.4 0.7 -1.1 6.1 -2.3 8.65 -2.95 13.05 -10.1 13.15 -15.6 14.95 L-15.55 13.05 Q-15.2 3.6 -12.05 -3.75 -10.15 -8.15 -3.1 -14.85"
+         fill="#70381f"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path11" />
+      <path
+         d="M-3.6 -14.4 Q-10.65 -7.65 -12.55 -3.25 -15.7 4.1 -16.05 13.55 L-16.1 15.45 Q-16.05 25.25 -10.85 26.4 -5.75 27.5 -4.4 20.45 L-3.5 13.65 -3.45 13.55 -3.1 11.6 -2.7 9.8 -1.6 6.6 Q0.9 1.2 5.7 -5.85 L9.85 -11.85 3.15 -20.3 -3.6 -14.4 Z"
+         fill="none"
+         stroke="#3c190a"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         stroke-width="3.0"
+         id="path12" />
+      <path
+         d="M2.65 -26.55 Q-20.45 -16.4 -19.2 12.15 -5.7 18.25 6.45 12.1 4.0 -14.2 19.2 -17.7 L2.65 -26.55"
+         fill="#62594e"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path13" />
+      <path
+         d="M2.65 -26.55 Q-20.45 -16.4 -19.2 12.15 -5.7 18.25 6.45 12.1 4.0 -14.2 19.2 -17.7 L2.65 -26.55 Z"
+         fill="none"
+         stroke="#1c1a17"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         stroke-width="3.0"
+         id="path14" />
+    </g>
+    <g
+       id="shape2">
+      <path
+         d="M26.4 -45.7 Q32.4 -40.1 35.9 -29.55 39.05 -20.15 39.05 -11.0 39.05 5.75 26.4 17.6 13.8 29.45 -4.0 29.45 -21.8 29.45 -34.5 17.6 -47.1 5.75 -47.1 -11.0 -47.1 -20.15 -43.95 -29.55 -40.45 -40.1 -34.5 -45.7 -21.8 -57.5 -4.0 -57.5 13.75 -57.5 26.4 -45.7 Z"
+         fill="none"
+         stroke="#1c1a17"
+         stroke-linecap="round"
+         stroke-linejoin="miter-clip"
+         stroke-miterlimit="3.0"
+         stroke-width="5.0"
+         id="path15" />
+      <path
+         d="M26.4 -45.7 Q32.4 -40.1 35.9 -29.55 39.05 -20.15 39.05 -11.0 39.05 5.75 26.4 17.6 13.8 29.45 -4.0 29.45 -21.8 29.45 -34.5 17.6 -47.1 5.75 -47.1 -11.0 -47.1 -20.15 -43.95 -29.55 -40.45 -40.1 -34.5 -45.7 -21.8 -57.5 -4.0 -57.5 13.75 -57.5 26.4 -45.7"
+         fill="#62594e"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path16" />
+      <path
+         d="M38.4 -10.15 L38.45 -7.95 Q38.45 5.25 29.15 15.1 L-3.9 -5.45 -37.95 15.5 Q-47.3 5.9 -47.65 -6.9 -46.45 -11.2 -44.75 -15.4 -32.3 -45.65 -3.1 -45.65 25.55 -45.65 37.0 -14.25 L38.4 -10.15"
+         fill="#413c35"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path17" />
+    </g>
+    <g
+       id="shape3">
+      <path
+         d="M-43.4 1.75 Q-43.3 -4.1 -41.55 -5.85 -40.3 -7.1 -34.5 -6.8 L-34.15 -7.65 Q-31.6 -15.45 -26.55 -20.5 -21.3 -25.75 -14.45 -28.45 -7.85 -31.1 -0.25 -31.1 7.35 -31.1 14.0 -28.45 20.8 -25.75 26.05 -20.5 31.1 -15.45 33.7 -7.65 L33.95 -6.75 Q40.2 -7.15 41.55 -5.85 43.3 -4.1 43.4 1.75 43.5 7.75 41.55 9.7 40.25 11.0 35.65 10.9 34.4 17.2 28.3 21.4 24.5 24.1 19.0 25.7 18.05 27.65 13.6 29.1 7.9 31.05 -0.25 31.05 -8.3 31.05 -14.05 29.1 -18.5 27.65 -19.5 25.7 -24.95 24.1 -28.8 21.4 -34.85 17.2 -36.15 10.9 -40.3 10.95 -41.55 9.7 -43.45 7.75 -43.4 1.75 Z"
+         fill="none"
+         stroke="#3c190a"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         stroke-width="6.0"
+         id="path18" />
+      <path
+         d="M32.9 -6.7 L26.0 -5.85 26.0 9.7 32.75 10.7 Q39.85 11.35 41.55 9.7 43.45 7.75 43.35 1.75 43.25 -4.1 41.55 -5.85 40.1 -7.25 32.9 -6.7"
+         fill="#70381f"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path19" />
+      <path
+         d="M41.9 7.9 Q41.8 2.05 40.05 0.3 38.65 -1.1 31.45 -0.55 L26.0 0.05 26.0 9.7 32.75 10.7 Q39.85 11.35 41.55 9.7 L41.9 9.25 41.9 7.9"
+         fill="#bf7926"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path20" />
+      <path
+         d="M-32.9 -6.7 L-26.0 -5.85 -26.0 9.7 -32.75 10.7 Q-39.85 11.35 -41.55 9.7 -43.45 7.75 -43.35 1.75 -43.25 -4.1 -41.55 -5.85 -40.1 -7.25 -32.9 -6.7"
+         fill="#70381f"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path21" />
+      <path
+         d="M-41.9 7.9 Q-41.8 2.05 -40.05 0.3 -38.65 -1.1 -31.45 -0.55 L-26.0 0.05 -26.0 9.7 -32.75 10.7 Q-39.85 11.35 -41.55 9.7 L-41.9 9.25 -41.9 7.9"
+         fill="#bf7926"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path22" />
+      <path
+         d="M14.05 -28.45 Q20.85 -25.75 26.1 -20.5 31.15 -15.45 33.75 -7.65 36.05 -0.65 36.05 7.35 36.05 16.05 28.35 21.4 18.95 28.0 -0.2 28.0 -19.35 28.0 -28.75 21.4 -36.45 16.05 -36.45 7.35 -36.45 -0.65 -34.15 -7.65 -31.55 -15.45 -26.5 -20.5 -21.25 -25.75 -14.45 -28.45 -7.8 -31.1 -0.2 -31.1 7.4 -31.1 14.05 -28.45"
+         fill="#70381f"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path23" />
+      <path
+         d="M14.05 -28.45 Q7.4 -31.1 -0.2 -31.1 -7.8 -31.1 -14.45 -28.45 -21.25 -25.75 -26.5 -20.5 -31.55 -15.45 -34.15 -7.65 -36.45 -0.65 -36.45 7.35 -36.45 16.05 -28.75 21.4 -19.35 28.0 -0.2 28.0 18.95 28.0 28.35 21.4 36.05 16.05 36.05 7.35 36.05 -0.65 33.75 -7.65 31.15 -15.45 26.1 -20.5 20.85 -25.75 14.05 -28.45 Z"
+         ffdec:has-small-stroke="true"
+         ffdec:original-stroke-width="1.0"
+         fill="none"
+         stroke="#3c190a"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         stroke-width="2.674894109867031"
+         id="path24" />
+      <path
+         d="M-8.55 -28.4 L-12.3 -27.2 Q-19.1 -24.65 -24.35 -19.65 -29.4 -14.8 -32.0 -7.4 -34.3 -0.7 -34.3 6.9 -34.3 15.2 -26.6 20.3 -22.5 23.0 -16.55 24.55 -24.25 18.45 -24.25 8.6 -24.25 -0.55 -21.95 -8.5 -19.35 -17.35 -14.3 -23.1 -11.65 -26.15 -8.55 -28.4"
+         fill="#54230d"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path25" />
+      <path
+         d="M32.35 14.1 Q28.45 20.25 20.5 23.15 L19.4 23.5 19.3 24.55 Q19.3 27.25 13.6 29.1 7.9 31.05 -0.2 31.05 -8.3 31.05 -14.05 29.1 -19.75 27.25 -19.75 24.55 L-19.85 23.55 -20.95 23.15 Q-24.85 21.6 -27.9 19.25 -30.8 17.05 -32.55 14.45 -30.9 13.35 -28.85 12.3 -24.75 10.2 -20.95 9.65 -17.35 9.1 -10.45 11.4 -2.9 13.9 -0.2 13.9 2.65 13.9 10.05 11.35 16.85 9.0 20.5 9.5 24.2 10.05 28.5 12.05 32.15 14.05 32.35 14.1"
+         fill="#a35d0d"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path26" />
+      <path
+         d="M19.4 16.6 Q18.2 16.6 17.3 17.5 16.45 18.35 16.45 19.6 16.45 20.8 17.3 21.7 18.2 22.55 19.4 22.55 20.65 22.55 21.5 21.7 22.4 20.8 22.4 19.6 22.4 18.35 21.5 17.5 20.65 16.6 19.4 16.6"
+         fill="#000000"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path27" />
+      <path
+         d="M-19.9 16.6 Q-21.1 16.6 -22.0 17.5 -22.85 18.35 -22.85 19.6 -22.85 20.8 -22.0 21.7 -21.1 22.55 -19.9 22.55 -18.65 22.55 -17.8 21.7 -16.9 20.8 -16.9 19.6 -16.9 18.35 -17.8 17.5 -18.65 16.6 -19.9 16.6"
+         fill="#000000"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path28" />
+      <path
+         d="M-19.65 23.45 Q-11.9 19.1 -1.3 18.6 11.5 19.05 19.15 23.55 L19.4 23.75 19.4 23.8 19.35 24.5 Q19.35 27.25 13.6 29.1 7.9 31.05 -0.25 31.05 -8.3 31.05 -14.05 29.1 -19.75 27.25 -19.75 24.5 L-19.9 23.6 -19.65 23.45"
+         fill="#bf7926"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path29" />
+    </g>
+    <g
+       id="shape4">
+      <path
+         d="M13.45 -49.5 Q28.15 -26.5 31.75 -18.25 33.75 -13.55 22.55 -5.6 11.35 2.3 -4.05 2.4 -19.55 2.4 -29.7 -5.5 -39.85 -13.4 -38.0 -18.25 -34.7 -26.8 -17.3 -49.7 L-0.5 -70.85 13.45 -49.5"
+         fill="#62594e"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path30" />
+      <path
+         d="M-9.1 -60.25 Q-22.85 -21.1 -26.65 -3.35 -28.3 -4.35 -29.8 -5.5 -39.95 -13.4 -38.05 -18.25 -34.75 -26.8 -17.35 -49.7 L-9.1 -60.25"
+         fill="#413c35"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path31" />
+      <path
+         d="M13.45 -49.5 Q28.15 -26.5 31.75 -18.25 33.75 -13.55 22.55 -5.6 11.35 2.3 -4.05 2.4 -19.55 2.4 -29.7 -5.5 -39.85 -13.4 -38.0 -18.25 -34.7 -26.8 -17.3 -49.7 L-0.5 -70.85 13.45 -49.5 Z"
+         fill="none"
+         stroke="#1c1a17"
+         stroke-linecap="round"
+         stroke-linejoin="miter-clip"
+         stroke-miterlimit="3.0"
+         stroke-width="3.0"
+         id="path32" />
+      <path
+         d="M-7.55 -32.5 Q-12.6 -31.15 -15.2 -26.6 -17.85 -22.05 -16.5 -17.0 -15.15 -11.95 -10.6 -9.35 -7.55 -7.55 -4.2 -7.65 L-5.4 -7.25 Q-12.0 -5.5 -18.0 -8.95 -23.95 -12.4 -25.8 -19.05 -27.6 -25.75 -24.15 -31.7 -20.7 -37.7 -14.0 -39.5 -7.3 -41.3 -1.35 -37.85 4.65 -34.4 6.4 -27.7 L6.7 -26.75 Q5.0 -29.55 2.05 -31.3 -2.5 -33.9 -7.55 -32.5"
+         fill="#ffbf1e"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path33" />
+      <path
+         d="M-25.8 -19.0 Q-27.6 -25.7 -24.1 -31.65 -21.35 -36.5 -16.45 -38.6 -21.05 -24.6 -23.8 -14.5 -25.1 -16.55 -25.8 -19.0"
+         fill="#cd960d"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path34" />
+      <path
+         d="M-2.75 -52.1 Q-3.65 -53.05 -3.65 -54.4 -3.65 -55.75 -2.75 -56.7 -1.8 -57.6 -0.45 -57.6 0.9 -57.6 1.85 -56.7 2.85 -55.75 2.85 -54.4 2.85 -53.05 1.85 -52.1 0.9 -51.1 -0.4 -51.1 -1.8 -51.1 -2.75 -52.1"
+         fill="#ffbf1e"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path35" />
+      <path
+         d="M6.75 -9.7 Q4.7 -11.8 4.7 -14.8 4.7 -17.8 6.75 -19.9 8.85 -22.0 11.8 -22.0 14.85 -22.0 16.9 -19.9 19.05 -17.8 19.05 -14.8 19.05 -11.8 16.9 -9.7 14.85 -7.65 11.85 -7.65 8.85 -7.65 6.75 -9.7"
+         fill="#ffbf1e"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path36" />
+    </g>
+    <g
+       id="sprite1">
+      <use
+         ffdec:characterId="5057"
+         height="31.1"
+         transform="matrix(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)"
+         width="19.35"
+         xlink:href="#shape5"
+         id="use36" />
+    </g>
+    <g
+       id="shape5">
+      <path
+         d="M7.1 23.35 L9.65 22.45 10.2 22.45 Q10.9 22.65 11.2 22.95 L12.15 23.8 12.7 24.5 12.7 29.6 Q12.7 30.15 12.1 30.45 10.75 31.1 8.05 31.1 7.15 31.1 6.05 29.7 5.0 28.4 5.0 27.35 5.0 26.1 5.3 25.3 5.75 24.05 7.1 23.35 M10.65 10.2 Q10.95 6.7 11.7 5.1 L11.2 5.1 9.3 6.2 6.65 7.95 Q3.15 10.3 2.25 10.3 1.3 10.3 0.6 8.8 0.0 7.5 0.0 6.4 L0.0 6.15 Q0.15 5.45 0.45 5.1 L2.95 1.95 Q4.85 0.0 6.45 0.0 L7.6 0.0 9.45 0.1 12.2 0.25 16.8 0.5 Q17.8 1.2 18.6 2.75 19.35 4.3 19.35 5.6 L19.35 6.15 18.6 9.2 17.8 12.3 Q17.55 13.45 15.95 14.0 L13.25 14.8 12.45 15.1 11.95 15.35 11.95 18.9 11.5 19.1 9.8 19.6 6.6 20.45 5.55 20.5 5.55 15.8 10.65 10.2"
+         fill="#cccccc"
+         fill-rule="evenodd"
+         stroke="none"
+         id="path37" />
+    </g>
+  </defs>
+</svg>
