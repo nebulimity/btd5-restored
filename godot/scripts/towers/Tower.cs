@@ -60,15 +60,15 @@ public class Tower : Entity
     public double SmoothRotationFrom; // view only
     public bool SmoothRotation; // view only
     private const double RotationSnapThreshold = 25 * Math.PI / 180; // view only
-    private Level CurrentLevel;
+    private Level _level;
 
     public event Action Modified;
 
     public Tower() : base()
     {
-        CurrentLevel = Main.Instance.Level;
-        CurrentLevel.RoundStarted += RoundStart;
-        CurrentLevel.RoundEnded += RoundEnd;
+        _level = Main.Instance.Level;
+        _level.RoundStarted += RoundStart;
+        _level.RoundEnded += RoundEnd;
     }
 
     public void Initialize(TowerDef def, bool updateBase = true, int seed = -1)
@@ -192,18 +192,18 @@ public class Tower : Entity
 
         Modified?.Invoke();
 
-        if (this.Def.Behavior != null)
+        if (Def.Behavior != null)
         {
-            if (this.Def.Behavior.RoundStart != null && CurrentLevel.IsRoundInProgress)
+            if (Def.Behavior.RoundStart != null && _level.IsRoundInProgress)
             {
-                this.Def.Behavior.RoundStart.Execute(this);
+                Def.Behavior.RoundStart.Execute(this);
             }
             else
             {
                 /* TODO: Add
-                if (this.Def.Behavior.RoundStart != null && this.Def.Behaviour.RoundStart is SwapForProjectile)
+                if (Def.Behavior.RoundStart != null && Def.Behavior.RoundStart is SwapForProjectile)
                 {
-                    this.Def.Behavior.RoundStart.Execute(this);
+                    Def.Behavior.RoundStart.Execute(this);
                 }
                 */
             }
@@ -239,10 +239,10 @@ public class Tower : Entity
             return;
         }
 
-        TowerBehaviorDef behaviour = this.Def.Behavior; // _loc2_
-        if (behaviour != null && behaviour.RoundStart != null && CurrentLevel.AllTowers.IndexOf(this) != -1)
+        TowerBehaviorDef behavior = Def.Behavior; // _loc2_
+        if (behavior != null && behavior.RoundStart != null && _level.AllTowers.IndexOf(this) != -1)
         {
-            behaviour.RoundStart.Execute(this);
+            behavior.RoundStart.Execute(this);
         }
 
     }
@@ -254,10 +254,10 @@ public class Tower : Entity
             return;
         }
 
-        TowerBehaviorDef behaviour = this.Def.Behavior; // _loc2_
-        if (behaviour != null && behaviour.RoundOver != null && CurrentLevel.AllTowers.IndexOf(this) != -1)
+        TowerBehaviorDef behavior = Def.Behavior; // _loc2_
+        if (behavior != null && behavior.RoundOver != null && _level.AllTowers.IndexOf(this) != -1)
         {
-            behaviour.RoundOver.Execute(this);
+            behavior.RoundOver.Execute(this);
         }
     }
 
