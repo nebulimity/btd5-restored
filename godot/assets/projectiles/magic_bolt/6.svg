@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns:ffdec="https://www.free-decompiler.com/flash" xmlns:xlink="http://www.w3.org/1999/xlink" ffdec:objectType="frame" height="30.6px" width="47.5px" xmlns="http://www.w3.org/2000/svg">
+  <g transform="matrix(1.0, 0.0, 0.0, 1.0, 33.1, 15.25)">
+    <use ffdec:characterId="1205" height="6.8" transform="matrix(0.3646, 0.0, 0.0, 0.3646, -27.6, -4.1)" width="6.8" xlink:href="#shape0"/>
+    <use ffdec:characterId="1205" height="6.8" transform="matrix(0.4435, 0.0, 0.0, 0.4435, -23.05, 8.35)" width="6.8" xlink:href="#shape1"/>
+    <use ffdec:characterId="1205" height="6.8" transform="matrix(0.4915, 0.0, 0.0, 0.4915, -20.0, 4.1)" width="6.8" xlink:href="#shape2"/>
+    <use ffdec:characterId="1205" height="6.8" transform="matrix(0.4829, 0.0, 0.0, 0.4829, -16.0, -10.0)" width="6.8" xlink:href="#shape3"/>
+    <use ffdec:characterId="1208" height="35.7" transform="matrix(0.8574, 0.0, 0.0, 0.8574, -0.05, 0.05)" width="33.8" xlink:href="#morphshape0"/>
+    <use ffdec:characterId="1207" height="15.45" transform="matrix(0.8574, 0.0, 0.0, 0.8574, -0.05, 0.05)" width="15.35" xlink:href="#shape4"/>
+  </g>
+  <defs>
+    <g id="shape0">
+      <path d="M2.05 2.05 Q1.2 2.9 0.0 2.9 -1.2 2.9 -2.05 2.05 -2.9 1.2 -2.9 0.0 -2.9 -1.2 -2.05 -2.05 -1.2 -2.9 0.0 -2.9 1.2 -2.9 2.05 -2.05 2.9 -1.2 2.9 0.0 2.9 1.2 2.05 2.05" fill="#ed6afc" fill-rule="evenodd" stroke="none"/>
+      <path d="M2.05 2.05 Q1.2 2.9 0.0 2.9 -1.2 2.9 -2.05 2.05 -2.9 1.2 -2.9 0.0 -2.9 -1.2 -2.05 -2.05 -1.2 -2.9 0.0 -2.9 1.2 -2.9 2.05 -2.05 2.9 -1.2 2.9 0.0 2.9 1.2 2.05 2.05 Z" ffdec:has-small-stroke="true" ffdec:original-stroke-width="1.0" fill="none" stroke="#fad2ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7425510545698026"/>
+    </g>
+    <g id="shape1">
+      <path d="M2.05 2.05 Q1.2 2.9 0.0 2.9 -1.2 2.9 -2.05 2.05 -2.9 1.2 -2.9 0.0 -2.9 -1.2 -2.05 -2.05 -1.2 -2.9 0.0 -2.9 1.2 -2.9 2.05 -2.05 2.9 -1.2 2.9 0.0 2.9 1.2 2.05 2.05" fill="#ed6afc" fill-rule="evenodd" stroke="none"/>
+      <path d="M2.05 2.05 Q1.2 2.9 0.0 2.9 -1.2 2.9 -2.05 2.05 -2.9 1.2 -2.9 0.0 -2.9 -1.2 -2.05 -2.05 -1.2 -2.9 0.0 -2.9 1.2 -2.9 2.05 -2.05 2.9 -1.2 2.9 0.0 2.9 1.2 2.05 2.05 Z" ffdec:has-small-stroke="true" ffdec:original-stroke-width="1.0" fill="none" stroke="#fad2ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2550409469410226"/>
+    </g>
+    <g id="shape2">
+      <path d="M2.05 2.05 Q1.2 2.9 0.0 2.9 -1.2 2.9 -2.05 2.05 -2.9 1.2 -2.9 0.0 -2.9 -1.2 -2.05 -2.05 -1.2 -2.9 0.0 -2.9 1.2 -2.9 2.05 -2.05 2.9 -1.2 2.9 0.0 2.9 1.2 2.05 2.05" fill="#ed6afc" fill-rule="evenodd" stroke="none"/>
+      <path d="M2.05 2.05 Q1.2 2.9 0.0 2.9 -1.2 2.9 -2.05 2.05 -2.9 1.2 -2.9 0.0 -2.9 -1.2 -2.05 -2.05 -1.2 -2.9 0.0 -2.9 1.2 -2.9 2.05 -2.05 2.9 -1.2 2.9 0.0 2.9 1.2 2.05 2.05 Z" ffdec:has-small-stroke="true" ffdec:original-stroke-width="1.0" fill="none" stroke="#fad2ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.03458445872528"/>
+    </g>
+    <g id="shape3">
+      <path d="M2.05 2.05 Q1.2 2.9 0.0 2.9 -1.2 2.9 -2.05 2.05 -2.9 1.2 -2.9 0.0 -2.9 -1.2 -2.05 -2.05 -1.2 -2.9 0.0 -2.9 1.2 -2.9 2.05 -2.05 2.9 -1.2 2.9 0.0 2.9 1.2 2.05 2.05" fill="#ed6afc" fill-rule="evenodd" stroke="none"/>
+      <path d="M2.05 2.05 Q1.2 2.9 0.0 2.9 -1.2 2.9 -2.05 2.05 -2.9 1.2 -2.9 0.0 -2.9 -1.2 -2.05 -2.05 -1.2 -2.9 0.0 -2.9 1.2 -2.9 2.05 -2.05 2.9 -1.2 2.9 0.0 2.9 1.2 2.05 2.05 Z" ffdec:has-small-stroke="true" ffdec:original-stroke-width="1.0" fill="none" stroke="#fad2ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.0709094356316755"/>
+    </g>
+    <g id="morphshape0">
+      <path d="M-13.4 -2.1 Q-9.7 2.8 -11.65 7.7 -4.75 9.0 -4.5 14.0 0.85 10.2 4.7 13.85 5.5 7.75 11.65 7.35 10.05 2.4 13.1 -2.6 8.6 -3.65 8.35 -11.15 2.7 -9.3 -0.3 -14.35 -3.0 -7.95 -8.9 -10.75 -6.85 -3.6 -13.3 -2.0" fill="#ed6afc" fill-rule="evenodd" stroke="none"/>
+      <path d="M-13.2 -1.9 Q-6.75 -3.5 -8.8 -10.65 -2.9 -7.85 -0.2 -14.25 2.8 -9.2 8.45 -11.05 8.7 -3.55 13.2 -2.5 10.15 2.5 11.75 7.45 5.6 7.85 4.8 13.95 0.95 10.3 -4.4 14.1 -4.65 9.1 -11.55 7.8 -9.6 2.9 -13.3 -2.0 -6.85 -3.6 -8.9 -10.75 -3.0 -7.95 -0.3 -14.35 2.7 -9.3 8.35 -11.15 8.6 -3.65 13.1 -2.6 10.05 2.4 11.65 7.35 5.5 7.75 4.7 13.85 0.85 10.2 -4.5 14.0 -4.75 9.0 -11.65 7.7 -9.7 2.8 -13.4 -2.1" ffdec:has-small-stroke="true" ffdec:original-stroke-width="1.0" fill="none" stroke="#fad2ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.1663492854473296"/>
+    </g>
+    <g id="shape4">
+      <path d="M7.45 0.55 Q7.45 5.7 2.55 7.35 -0.5 8.35 -3.25 6.7 -5.15 5.7 -6.1 3.8 -6.9 2.2 -6.9 0.5 -6.9 -1.3 -6.1 -2.7 -5.15 -4.65 -3.25 -5.65 -0.5 -7.3 2.55 -6.3 7.45 -4.65 7.45 0.55" fill="#a100b4" fill-rule="evenodd" stroke="none"/>
+      <path d="M7.45 0.55 Q7.45 5.7 2.55 7.35 -0.5 8.35 -3.25 6.7 -5.15 5.7 -6.1 3.8 -6.9 2.2 -6.9 0.5 -6.9 -1.3 -6.1 -2.7 -5.15 -4.65 -3.25 -5.65 -0.5 -7.3 2.55 -6.3 7.45 -4.65 7.45 0.55 Z" ffdec:has-small-stroke="true" ffdec:original-stroke-width="1.0" fill="none" stroke="#4f025f" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.1663492854473296"/>
+    </g>
+  </defs>
+</svg>
